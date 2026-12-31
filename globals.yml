@@ -1,0 +1,6 @@
+# Path configuration (override via env vars RASE_MODELS_DIR / RASE_STATS_DIR)
+data_dir: data
+results_dir: results
+models_root: models
+stats_dir: data/stats
+stats_reuse_dirs: []
