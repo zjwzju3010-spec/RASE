@@ -1,0 +1,32 @@
+{
+  "dataset_name": "Med-KU",
+  "domain": "medical",
+  "language": "en",
+  "split": "evaluation",
+  "stats": {
+    "cases": 190,
+    "cascade_train": 386,
+    "cascade_eval": 190,
+    "paraphrases": 380,
+    "locality": 950,
+    "undirected_edges": 77,
+    "connected_cases": 99
+  },
+  "sources": [
+    "MedCF",
+    "DrugMechDB (CC0 1.0)",
+    "ChEMBL"
+  ],
+  "license": "CC-BY-4.0",
+  "intended_use": "Academic research only; counterfactual edits must not be deployed for legal advice or clinical care.",
+  "files": {
+    "knowledge_units.json": "ce4ebefcdd63cf4ab7d3c68cbb741e9fe04306d903ed464399021a23cabb323e",
+    "legal_knowledge_graph.json": "ca8d46abbdd470fe9a91990531079ab1334063109bad4134dc5b52ef0efadd17",
+    "editing_cases.json": "152f63b8b2dfaa84ab719770c3410a166105babfa93a15ba98ba286e283c249b",
+    "cascade_train.json": "12cd8fcd53818f1edb8972dc5034237d35a79a80f10dc938ed95529d36ef8c80",
+    "cascade_test.json": "af26ad67c0ad68892ebe61919c151e8fb109ff1e11bac9f3f6a09b49f7b461f2",
+    "paraphrase_test.json": "1e6e743fbba7237f9aea4c33378865373dbb84b925f9c4f5471cce33d0c03146",
+    "locality_test.json": "8882933fc3716b77fd321568bfb67bf9dc293cf8a4fccf921f3904b1109e0281",
+    "sequential_orders.json": "08ae1a130c11b13e6b3316de989940cd59d460c9c3a466ec4248286a8a759f8c"
+  }
+}

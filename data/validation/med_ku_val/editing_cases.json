@@ -1,0 +1,789 @@
+{
+  "cases": [
+    {
+      "case_id": "MCE0003",
+      "numeric_id": 2,
+      "unit_id": "U_MCE0003",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Hydrocortisone?",
+        "subject": "Hydrocortisone",
+        "target_old": "medroxyprogesterone acetate",
+        "target_new": "acetazolamide"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1432].locality_target_ground_truth",
+        "original_split": "train",
+        "source_index": 1432,
+        "question_field": "locality_target_prompt",
+        "answer_field": "locality_target_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F06462",
+      "root_entity_id": "CHEMBL389621",
+      "old_entity_id": "CHEMBL717",
+      "new_entity_id": "CHEMBL20"
+    },
+    {
+      "case_id": "MCE0028",
+      "numeric_id": 27,
+      "unit_id": "U_MCE0028",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as the drug-interaction partner of Celecoxib?",
+        "subject": "Celecoxib",
+        "target_old": "tranylcypromine",
+        "target_new": "fluocinolone acetonide"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_interaction",
+      "relation_id": "drug_interaction",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[2141].locality_mapping_ground_truth",
+        "original_split": "train",
+        "source_index": 2141,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F02646",
+      "root_entity_id": "CHEMBL118",
+      "old_entity_id": "CHEMBL3989843",
+      "new_entity_id": "CHEMBL989"
+    },
+    {
+      "case_id": "MCE0037",
+      "numeric_id": 36,
+      "unit_id": "U_MCE0037",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Fluorometholone?",
+        "subject": "Fluorometholone",
+        "target_old": "medroxyprogesterone acetate",
+        "target_new": "dextroamphetamine"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1432].ground_truth",
+        "original_split": "train",
+        "source_index": 1432,
+        "question_field": "prompt",
+        "answer_field": "ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F05537",
+      "root_entity_id": "CHEMBL1200600",
+      "old_entity_id": "CHEMBL717",
+      "new_entity_id": "CHEMBL612"
+    },
+    {
+      "case_id": "MCE0042",
+      "numeric_id": 41,
+      "unit_id": "U_MCE0042",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Azelastine?",
+        "subject": "Azelastine",
+        "target_old": "loxapine",
+        "target_new": "montelukast"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1453].locality_tokenSem_ground_truth",
+        "original_split": "train",
+        "source_index": 1453,
+        "question_field": "locality_tokenSem_prompt",
+        "answer_field": "locality_tokenSem_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F01375",
+      "root_entity_id": "CHEMBL639",
+      "old_entity_id": "CHEMBL831",
+      "new_entity_id": "CHEMBL787"
+    },
+    {
+      "case_id": "MCE0043",
+      "numeric_id": 42,
+      "unit_id": "U_MCE0043",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Clofedanol?",
+        "subject": "Clofedanol",
+        "target_old": "diphenhydramine",
+        "target_new": "testosterone"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[49].locality_mapping_ground_truth",
+        "original_split": "train",
+        "source_index": 49,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F03189",
+      "root_entity_id": "CHEMBL1201313",
+      "old_entity_id": "CHEMBL657",
+      "new_entity_id": "CHEMBL386630"
+    },
+    {
+      "case_id": "MCE0055",
+      "numeric_id": 54,
+      "unit_id": "U_MCE0055",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Naloxone?",
+        "subject": "Naloxone",
+        "target_old": "naltrexone",
+        "target_new": "avanafil"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/test.json",
+        "sha256": "6c14f471352dab5af72322e12652580904f1ccc9327d6fba62338bf23c40a243",
+        "locator": "$[460].locality_tokenSem_ground_truth",
+        "original_split": "test",
+        "source_index": 460,
+        "question_field": "locality_tokenSem_prompt",
+        "answer_field": "locality_tokenSem_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F08637",
+      "root_entity_id": "CHEMBL80",
+      "old_entity_id": "CHEMBL19019",
+      "new_entity_id": "CHEMBL1963681"
+    },
+    {
+      "case_id": "MCE0062",
+      "numeric_id": 61,
+      "unit_id": "U_MCE0062",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Bisacodyl?",
+        "subject": "Bisacodyl",
+        "target_old": "chlorpheniramine",
+        "target_new": "mefenamic acid"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1468].ground_truth",
+        "original_split": "train",
+        "source_index": 1468,
+        "question_field": "prompt",
+        "answer_field": "ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F01799",
+      "root_entity_id": "CHEMBL942",
+      "old_entity_id": "CHEMBL505",
+      "new_entity_id": "CHEMBL686"
+    },
+    {
+      "case_id": "MCE0071",
+      "numeric_id": 70,
+      "unit_id": "U_MCE0071",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Naltrexone?",
+        "subject": "Naltrexone",
+        "target_old": "oxymorphone",
+        "target_new": "flunisolide"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/valid.json",
+        "sha256": "5f86243108eb3406144ef898c7b299b132b749d1720bafd296b627ba8a3245fc",
+        "locator": "$[751].locality_tokenSem_ground_truth",
+        "original_split": "valid",
+        "source_index": 751,
+        "question_field": "locality_tokenSem_prompt",
+        "answer_field": "locality_tokenSem_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F08648",
+      "root_entity_id": "CHEMBL19019",
+      "old_entity_id": "CHEMBL963",
+      "new_entity_id": "CHEMBL1512"
+    },
+    {
+      "case_id": "MCE0080",
+      "numeric_id": 79,
+      "unit_id": "U_MCE0080",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Clomipramine?",
+        "subject": "Clomipramine",
+        "target_old": "chlorpheniramine",
+        "target_new": "loxapine"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/valid.json",
+        "sha256": "5f86243108eb3406144ef898c7b299b132b749d1720bafd296b627ba8a3245fc",
+        "locator": "$[488].locality_struc_ground_truth",
+        "original_split": "valid",
+        "source_index": 488,
+        "question_field": "locality_struc_prompt",
+        "answer_field": "locality_struc_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F03209",
+      "root_entity_id": "CHEMBL415",
+      "old_entity_id": "CHEMBL505",
+      "new_entity_id": "CHEMBL831"
+    },
+    {
+      "case_id": "MCE0090",
+      "numeric_id": 89,
+      "unit_id": "U_MCE0090",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Tacrolimus?",
+        "subject": "Tacrolimus",
+        "target_old": "temsirolimus",
+        "target_new": "azelastine"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/valid.json",
+        "sha256": "5f86243108eb3406144ef898c7b299b132b749d1720bafd296b627ba8a3245fc",
+        "locator": "$[75].locality_tokenSem_ground_truth",
+        "original_split": "valid",
+        "source_index": 75,
+        "question_field": "locality_tokenSem_prompt",
+        "answer_field": "locality_tokenSem_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F12066",
+      "root_entity_id": "CHEMBL269732",
+      "old_entity_id": "CHEMBL1201182",
+      "new_entity_id": "CHEMBL639"
+    },
+    {
+      "case_id": "MCE0095",
+      "numeric_id": 94,
+      "unit_id": "U_MCE0095",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Floxuridine?",
+        "subject": "Floxuridine",
+        "target_old": "pentostatin",
+        "target_new": "hydrocortisone"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/test.json",
+        "sha256": "6c14f471352dab5af72322e12652580904f1ccc9327d6fba62338bf23c40a243",
+        "locator": "$[508].locality_target_ground_truth",
+        "original_split": "test",
+        "source_index": 508,
+        "question_field": "locality_target_prompt",
+        "answer_field": "locality_target_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F05442",
+      "root_entity_id": "CHEMBL917",
+      "old_entity_id": "CHEMBL1580",
+      "new_entity_id": "CHEMBL389621"
+    },
+    {
+      "case_id": "MCE0103",
+      "numeric_id": 102,
+      "unit_id": "U_MCE0103",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Meloxicam?",
+        "subject": "Meloxicam",
+        "target_old": "piroxicam",
+        "target_new": "tranylcypromine"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/test.json",
+        "sha256": "6c14f471352dab5af72322e12652580904f1ccc9327d6fba62338bf23c40a243",
+        "locator": "$[492].locality_target_ground_truth",
+        "original_split": "test",
+        "source_index": 492,
+        "question_field": "locality_target_prompt",
+        "answer_field": "locality_target_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F07903",
+      "root_entity_id": "CHEMBL599",
+      "old_entity_id": "CHEMBL527",
+      "new_entity_id": "CHEMBL3989843"
+    },
+    {
+      "case_id": "MCE0105",
+      "numeric_id": 104,
+      "unit_id": "U_MCE0105",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Phenelzine?",
+        "subject": "Phenelzine",
+        "target_old": "dextroamphetamine",
+        "target_new": "desloratadine"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1405].locality_struc_ground_truth",
+        "original_split": "train",
+        "source_index": 1405,
+        "question_field": "locality_struc_prompt",
+        "answer_field": "locality_struc_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F09878",
+      "root_entity_id": "CHEMBL1089",
+      "old_entity_id": "CHEMBL612",
+      "new_entity_id": "CHEMBL1172"
+    },
+    {
+      "case_id": "MCE0109",
+      "numeric_id": 108,
+      "unit_id": "U_MCE0109",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Idoxuridine?",
+        "subject": "Idoxuridine",
+        "target_old": "pentostatin",
+        "target_new": "tamsulosin"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/valid.json",
+        "sha256": "5f86243108eb3406144ef898c7b299b132b749d1720bafd296b627ba8a3245fc",
+        "locator": "$[804].locality_mapping_ground_truth",
+        "original_split": "valid",
+        "source_index": 804,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F06649",
+      "root_entity_id": "CHEMBL788",
+      "old_entity_id": "CHEMBL1580",
+      "new_entity_id": "CHEMBL836"
+    },
+    {
+      "case_id": "MCE0111",
+      "numeric_id": 110,
+      "unit_id": "U_MCE0111",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Flurandrenolide?",
+        "subject": "Flurandrenolide",
+        "target_old": "medroxyprogesterone acetate",
+        "target_new": "digoxin"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/test.json",
+        "sha256": "6c14f471352dab5af72322e12652580904f1ccc9327d6fba62338bf23c40a243",
+        "locator": "$[478].ground_truth",
+        "original_split": "test",
+        "source_index": 478,
+        "question_field": "prompt",
+        "answer_field": "ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F05591",
+      "root_entity_id": "CHEMBL1201012",
+      "old_entity_id": "CHEMBL717",
+      "new_entity_id": "CHEMBL1751"
+    },
+    {
+      "case_id": "MCE0115",
+      "numeric_id": 114,
+      "unit_id": "U_MCE0115",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as the drug-interaction partner of Butabarbital?",
+        "subject": "Butabarbital",
+        "target_old": "zanamivir",
+        "target_new": "eplerenone"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_interaction",
+      "relation_id": "drug_interaction",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1412].locality_mapping_ground_truth",
+        "original_split": "train",
+        "source_index": 1412,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F02023",
+      "root_entity_id": "CHEMBL449",
+      "old_entity_id": "CHEMBL222813",
+      "new_entity_id": "CHEMBL1095097"
+    },
+    {
+      "case_id": "MCE0129",
+      "numeric_id": 128,
+      "unit_id": "U_MCE0129",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as the drug-interaction partner of Norethisterone?",
+        "subject": "Norethisterone",
+        "target_old": "chlorpheniramine",
+        "target_new": "tazarotene"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_interaction",
+      "relation_id": "drug_interaction",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[2211].locality_mapping_ground_truth",
+        "original_split": "train",
+        "source_index": 2211,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F09047",
+      "root_entity_id": "CHEMBL1162",
+      "old_entity_id": "CHEMBL505",
+      "new_entity_id": "CHEMBL1657"
+    },
+    {
+      "case_id": "MCE0146",
+      "numeric_id": 145,
+      "unit_id": "U_MCE0146",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Dihydrocodeine?",
+        "subject": "Dihydrocodeine",
+        "target_old": "oxymorphone",
+        "target_new": "pentostatin"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/test.json",
+        "sha256": "6c14f471352dab5af72322e12652580904f1ccc9327d6fba62338bf23c40a243",
+        "locator": "$[466].locality_target_ground_truth",
+        "original_split": "test",
+        "source_index": 466,
+        "question_field": "locality_target_prompt",
+        "answer_field": "locality_target_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F04159",
+      "root_entity_id": "CHEMBL1595",
+      "old_entity_id": "CHEMBL963",
+      "new_entity_id": "CHEMBL1580"
+    },
+    {
+      "case_id": "MCE0149",
+      "numeric_id": 148,
+      "unit_id": "U_MCE0149",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as the drug-interaction partner of Methadone?",
+        "subject": "Methadone",
+        "target_old": "dextroamphetamine",
+        "target_new": "pemetrexed"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_interaction",
+      "relation_id": "drug_interaction",
+      "source": {
+        "file": "MedCF/test.json",
+        "sha256": "6c14f471352dab5af72322e12652580904f1ccc9327d6fba62338bf23c40a243",
+        "locator": "$[758].locality_mapping_ground_truth",
+        "original_split": "test",
+        "source_index": 758,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F08030",
+      "root_entity_id": "CHEMBL651",
+      "old_entity_id": "CHEMBL612",
+      "new_entity_id": "CHEMBL225072"
+    },
+    {
+      "case_id": "MCE0157",
+      "numeric_id": 156,
+      "unit_id": "U_MCE0157",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as the drug-interaction partner of Dihydroergotamine?",
+        "subject": "Dihydroergotamine",
+        "target_old": "desloratadine",
+        "target_new": "temsirolimus"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_interaction",
+      "relation_id": "drug_interaction",
+      "source": {
+        "file": "MedCF/valid.json",
+        "sha256": "5f86243108eb3406144ef898c7b299b132b749d1720bafd296b627ba8a3245fc",
+        "locator": "$[767].locality_mapping_ground_truth",
+        "original_split": "valid",
+        "source_index": 767,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F04161",
+      "root_entity_id": "CHEMBL1732",
+      "old_entity_id": "CHEMBL1172",
+      "new_entity_id": "CHEMBL1201182"
+    },
+    {
+      "case_id": "MCE0171",
+      "numeric_id": 170,
+      "unit_id": "U_MCE0171",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Cladribine?",
+        "subject": "Cladribine",
+        "target_old": "pentostatin",
+        "target_new": "piroxicam"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/test.json",
+        "sha256": "6c14f471352dab5af72322e12652580904f1ccc9327d6fba62338bf23c40a243",
+        "locator": "$[508].ground_truth",
+        "original_split": "test",
+        "source_index": 508,
+        "question_field": "prompt",
+        "answer_field": "ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F03119",
+      "root_entity_id": "CHEMBL1619",
+      "old_entity_id": "CHEMBL1580",
+      "new_entity_id": "CHEMBL527"
+    },
+    {
+      "case_id": "MCE0173",
+      "numeric_id": 172,
+      "unit_id": "U_MCE0173",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Alcaftadine?",
+        "subject": "Alcaftadine",
+        "target_old": "loratadine",
+        "target_new": "clomipramine"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[2321].locality_mapping_ground_truth",
+        "original_split": "train",
+        "source_index": 2321,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F00509",
+      "root_entity_id": "CHEMBL1201747",
+      "old_entity_id": "CHEMBL998",
+      "new_entity_id": "CHEMBL415"
+    },
+    {
+      "case_id": "MCE0186",
+      "numeric_id": 185,
+      "unit_id": "U_MCE0186",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Doxylamine?",
+        "subject": "Doxylamine",
+        "target_old": "chlorpheniramine",
+        "target_new": "latanoprost"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1468].locality_tokenSem_ground_truth",
+        "original_split": "train",
+        "source_index": 1468,
+        "question_field": "locality_tokenSem_prompt",
+        "answer_field": "locality_tokenSem_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F04458",
+      "root_entity_id": "CHEMBL1004",
+      "old_entity_id": "CHEMBL505",
+      "new_entity_id": "CHEMBL1051"
+    },
+    {
+      "case_id": "MCE0204",
+      "numeric_id": 203,
+      "unit_id": "U_MCE0204",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Prednicarbate?",
+        "subject": "Prednicarbate",
+        "target_old": "medroxyprogesterone acetate",
+        "target_new": "telmisartan"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/valid.json",
+        "sha256": "5f86243108eb3406144ef898c7b299b132b749d1720bafd296b627ba8a3245fc",
+        "locator": "$[477].ground_truth",
+        "original_split": "valid",
+        "source_index": 477,
+        "question_field": "prompt",
+        "answer_field": "ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F10374",
+      "root_entity_id": "CHEMBL1200386",
+      "old_entity_id": "CHEMBL717",
+      "new_entity_id": "CHEMBL1017"
+    },
+    {
+      "case_id": "MCE0211",
+      "numeric_id": 210,
+      "unit_id": "U_MCE0211",
+      "requested_rewrite": {
+        "prompt": "In this counterfactual case, which drug is designated as resembling Eplerenone?",
+        "subject": "Eplerenone",
+        "target_old": "medroxyprogesterone acetate",
+        "target_new": "epinastine"
+      },
+      "distractors": [],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "family": "drug_resemblance",
+      "relation_id": "drug_resemblance",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1432].locality_tokenSem_ground_truth",
+        "original_split": "train",
+        "source_index": 1432,
+        "question_field": "locality_tokenSem_prompt",
+        "answer_field": "locality_tokenSem_ground_truth"
+      },
+      "benchmark_split": "development",
+      "source_fact_id": "F04852",
+      "root_entity_id": "CHEMBL1095097",
+      "old_entity_id": "CHEMBL717",
+      "new_entity_id": "CHEMBL1106"
+    }
+  ],
+  "_meta": {
+    "dataset_name": "rase_medcf_drugmech_v2",
+    "domain": "medical",
+    "language": "en",
+    "counterfactual": true,
+    "recommended_templates": "plain",
+    "task": "source_grounded_relational_composition",
+    "source_database": "DrugMechDB pinned Git commit; ChEMBL parent identity resolution",
+    "clinical_expert_review": false,
+    "clinical_causality_claim": false,
+    "support_facts_are_fixed": true,
+    "label_screen_required": false,
+    "path_screen_required": true,
+    "support_provider": "drugmechdb",
+    "train_attribute": "first_protein_and_evidenced_path_node_types",
+    "test_attribute": "curated_therapeutic_path_disease",
+    "semantics": "Replace a designated focal link; query properties of its target. Never transfer mechanism or indication to the edited root drug.",
+    "evidence_scope": "Referenced DrugMechDB paths with directed reachability; first protein accession corroborated by ChEMBL phase4 direct mechanism target components; disease MeSH ID corroborated by ChEMBL phase4 indication with label references. Exact source node labels retained. Not independent clinical adjudication.",
+    "related_prompts_semantics": "exact training alias; never concatenate",
+    "limitations": [
+      "Not an official MedCF split or score",
+      "No clinician review; no assertion of uniquely complete medical answer sets",
+      "Mechanism-to-indication composition is not proof of clinical causality",
+      "Shared support entities within partitions require clustered uncertainty estimates",
+      "Source associations do not establish counterfactual answer propagation or helpful EMA transfer",
+      "Extra path-node labels are source-backed, not separately corroborated by ChEMBL or clinically re-adjudicated",
+      "Different attributes may share the same path and are not statistically independent examples"
+    ],
+    "indication_corroboration_required": true,
+    "protein_corroboration_required": true,
+    "partition": "development",
+    "path_node_extension_required": true,
+    "association_semantics": "Original MedCF drug resemblance/interaction pairs, exact root-name mapping, uniform undirected retrieval",
+    "variable_cascade_count": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "dataset_name": "Med-KU-Validation",
+  "domain": "medical",
+  "language": "en",
+  "split": "validation",
+  "stats": {
+    "cases": 25,
+    "cascade_train": 58,
+    "cascade_eval": 25,
+    "locality": 125
+  },
+  "license": "CC-BY-4.0",
+  "intended_use": "Academic research only; counterfactual edits must not be deployed for legal advice or clinical care.",
+  "files": {
+    "knowledge_units.json": "6fe19274b0ef18e5f2b5ec651efdd7735045c04975042e91726c4513ae7b2eba",
+    "legal_knowledge_graph.json": "486cbca92f94a5638803757c85de9b1a4b1307dcef92679032993b70cac7c594",
+    "editing_cases.json": "8e5c617de58a27f2ee0b83f13afe1582b1193d235e51129d840b5e78a4709b5c",
+    "cascade_train.json": "4543deb653db9d10ce32dd5583fc368d258a74b7aff625b90d862359de5047f0",
+    "cascade_test.json": "a23128eb6dc398d78653db45ef2d413791ffa76759dcb72b7936d4e56525d05d",
+    "paraphrase_test.json": "4fd7b2eaff207903688212699b9007e99ea1cd85582c35f22d6f73bc80392044",
+    "locality_test.json": "7c49b0fe850810c0a2e4a1d0b2eb883629015ec16e288e2ad7e5efaf758ba48c",
+    "sequential_orders.json": "2b9f21965f7428a838e8586e24f187c385fa5117fcc11d58ccdbeccbcb88bc9d"
+  }
+}

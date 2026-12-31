@@ -1,0 +1,2717 @@
+{
+  "_meta": {
+    "dataset_name": "rase_law_cf500_v4",
+    "domain": "legal",
+    "language": "zh",
+    "counterfactual": true,
+    "expert_review_performed": false,
+    "task": "explicit_synthetic_rule_application",
+    "cascade_per_case": 4,
+    "evaluation_scope": "Held-out applications of the same rule, not verified real amendments or unseen rule families",
+    "related_prompts_semantics": "training alias only; never concatenate",
+    "prior_experiment_cases": 36,
+    "partition": "development"
+  },
+  "cases": [
+    {
+      "case_id": "CF0001",
+      "unit_id": "CFU_XF-0146",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“生产、销售不符合标准的医用器材罪的量刑”的有期徒刑区间是什么？",
+        "subject": "生产、销售不符合标准的医用器材罪的量刑",
+        "target_old": "三年至十年有期徒刑",
+        "target_new": "五年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[247]",
+        "source_case_id": 247,
+        "source_unit": "XF-0146"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "生产、销售不符合标准的医用器材罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 0
+    },
+    {
+      "case_id": "CF0002",
+      "unit_id": "CFU_XF-0600",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“掩饰、隐瞒犯罪所得、犯罪所得收益罪的量刑”的有期徒刑区间是什么？",
+        "subject": "掩饰、隐瞒犯罪所得、犯罪所得收益罪的量刑",
+        "target_old": "五年至十年有期徒刑",
+        "target_new": "三年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[691]",
+        "source_case_id": 691,
+        "source_unit": "XF-0600"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "掩饰、隐瞒犯罪所得、犯罪所得收益罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 1
+    },
+    {
+      "case_id": "CF0003",
+      "unit_id": "CFU_XF-0938",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“战时自伤罪的量刑”的有期徒刑区间是什么？",
+        "subject": "战时自伤罪的量刑",
+        "target_old": "三年至十年有期徒刑",
+        "target_new": "五年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[1029]",
+        "source_case_id": 1029,
+        "source_unit": "XF-0938"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "战时自伤罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 2
+    },
+    {
+      "case_id": "CF0004",
+      "unit_id": "CFU_XF-0262",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“逃汇罪的量刑”的有期徒刑区间是什么？",
+        "subject": "逃汇罪的量刑",
+        "target_old": "五年至十年有期徒刑",
+        "target_new": "三年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[363]",
+        "source_case_id": 363,
+        "source_unit": "XF-0262"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "逃汇罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 3
+    },
+    {
+      "case_id": "CF0012",
+      "unit_id": "CFU_XF-0516",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“扰乱无线电通讯管理秩序罪的量刑”的有期徒刑区间是什么？",
+        "subject": "扰乱无线电通讯管理秩序罪的量刑",
+        "target_old": "五年至十年有期徒刑",
+        "target_new": "三年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[611]",
+        "source_case_id": 611,
+        "source_unit": "XF-0516"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "扰乱无线电通讯管理秩序罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 11
+    },
+    {
+      "case_id": "CF0018",
+      "unit_id": "CFU_XF-0060",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“过失损坏易燃易爆设备罪的量刑”的有期徒刑区间是什么？",
+        "subject": "过失损坏易燃易爆设备罪的量刑",
+        "target_old": "五年至十年有期徒刑",
+        "target_new": "三年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[161]",
+        "source_case_id": 161,
+        "source_unit": "XF-0060"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "过失损坏易燃易爆设备罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 17
+    },
+    {
+      "case_id": "CF0030",
+      "unit_id": "CFU_XF-0398",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“暴力取证罪的量刑”的有期徒刑区间是什么？",
+        "subject": "暴力取证罪的量刑",
+        "target_old": "五年至十年有期徒刑",
+        "target_new": "三年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[495]",
+        "source_case_id": 495,
+        "source_unit": "XF-0398"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "暴力取证罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 29
+    },
+    {
+      "case_id": "CF0031",
+      "unit_id": "CFU_XF-0762",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“破坏武器装备、军事设施、军事通信罪的量刑”的有期徒刑区间是什么？",
+        "subject": "破坏武器装备、军事设施、军事通信罪的量刑",
+        "target_old": "三年至十年有期徒刑",
+        "target_new": "五年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[853]",
+        "source_case_id": 853,
+        "source_unit": "XF-0762"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "破坏武器装备、军事设施、军事通信罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 30
+    },
+    {
+      "case_id": "CF0036",
+      "unit_id": "CFU_XF-0616",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“聚众持械劫狱罪的量刑”的有期徒刑区间是什么？",
+        "subject": "聚众持械劫狱罪的量刑",
+        "target_old": "五年至十年有期徒刑",
+        "target_new": "三年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[707]",
+        "source_case_id": 707,
+        "source_unit": "XF-0616"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "聚众持械劫狱罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 35
+    },
+    {
+      "case_id": "CF0037",
+      "unit_id": "CFU_XF-0604",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法处置查封、扣押、冻结的财产罪的量刑”的有期徒刑区间是什么？",
+        "subject": "非法处置查封、扣押、冻结的财产罪的量刑",
+        "target_old": "三年至十年有期徒刑",
+        "target_new": "五年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[695]",
+        "source_case_id": 695,
+        "source_unit": "XF-0604"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "非法处置查封、扣押、冻结的财产罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 36
+    },
+    {
+      "case_id": "CF0049",
+      "unit_id": "CFU_XF-0098",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法出租、出借枪支罪的量刑”的有期徒刑区间是什么？",
+        "subject": "非法出租、出借枪支罪的量刑",
+        "target_old": "三年至十年有期徒刑",
+        "target_new": "五年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[199]",
+        "source_case_id": 199,
+        "source_unit": "XF-0098"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "非法出租、出借枪支罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 48
+    },
+    {
+      "case_id": "CF0057",
+      "unit_id": "CFU_XF-0422",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“暴力干涉婚姻自由罪的量刑”的有期徒刑区间是什么？",
+        "subject": "暴力干涉婚姻自由罪的量刑",
+        "target_old": "三年至十年有期徒刑",
+        "target_new": "五年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[519]",
+        "source_case_id": 519,
+        "source_unit": "XF-0422"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "暴力干涉婚姻自由罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 56
+    },
+    {
+      "case_id": "CF0064",
+      "unit_id": "CFU_XF-0512",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法利用信息网络罪的量刑”的有期徒刑区间是什么？",
+        "subject": "非法利用信息网络罪的量刑",
+        "target_old": "五年至十年有期徒刑",
+        "target_new": "三年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[607]",
+        "source_case_id": 607,
+        "source_unit": "XF-0512"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "非法利用信息网络罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 63
+    },
+    {
+      "case_id": "CF0067",
+      "unit_id": "CFU_XF-0030",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“爆炸罪的量刑”的有期徒刑区间是什么？",
+        "subject": "爆炸罪的量刑",
+        "target_old": "三年至十年有期徒刑",
+        "target_new": "五年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[131]",
+        "source_case_id": 131,
+        "source_unit": "XF-0030"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "爆炸罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 66
+    },
+    {
+      "case_id": "CF0068",
+      "unit_id": "CFU_XF-0402",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“煽动民族仇恨、民族歧视罪的量刑”的有期徒刑区间是什么？",
+        "subject": "煽动民族仇恨、民族歧视罪的量刑",
+        "target_old": "五年至十年有期徒刑",
+        "target_new": "三年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[499]",
+        "source_case_id": 499,
+        "source_unit": "XF-0402"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "煽动民族仇恨、民族歧视罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 67
+    },
+    {
+      "case_id": "CF0072",
+      "unit_id": "CFU_XF-0814",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“行贿罪的量刑”的有期徒刑区间是什么？",
+        "subject": "行贿罪的量刑",
+        "target_old": "五年至十年有期徒刑",
+        "target_new": "三年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[905]",
+        "source_case_id": 905,
+        "source_unit": "XF-0814"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "行贿罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 71
+    },
+    {
+      "case_id": "CF0077",
+      "unit_id": "CFU_XF-0212",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“金融工作人员购买假币、以假币换取货币罪的量刑”的有期徒刑区间是什么？",
+        "subject": "金融工作人员购买假币、以假币换取货币罪的量刑",
+        "target_old": "三年至十年有期徒刑",
+        "target_new": "五年至十年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[313]",
+        "source_case_id": 313,
+        "source_unit": "XF-0212"
+      },
+      "family": "sentence_range",
+      "canonical_topic": "金融工作人员购买假币、以假币换取货币罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 76
+    },
+    {
+      "case_id": "CF0086",
+      "unit_id": "CFU_XF-0092",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“盗窃、抢夺枪支、弹药、爆炸物、危险物质罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "盗窃、抢夺枪支、弹药、爆炸物、危险物质罪的量刑",
+        "target_old": "三年有期徒刑",
+        "target_new": "五年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[193]",
+        "source_case_id": 193,
+        "source_unit": "XF-0092"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "盗窃、抢夺枪支、弹药、爆炸物、危险物质罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 85
+    },
+    {
+      "case_id": "CF0087",
+      "unit_id": "CFU_XF-0724",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法买卖、运输、携带、持有毒品原植物种子、幼苗罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "非法买卖、运输、携带、持有毒品原植物种子、幼苗罪的量刑",
+        "target_old": "五年有期徒刑",
+        "target_new": "三年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[815]",
+        "source_case_id": 815,
+        "source_unit": "XF-0724"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "非法买卖、运输、携带、持有毒品原植物种子、幼苗罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 86
+    },
+    {
+      "case_id": "CF0088",
+      "unit_id": "CFU_XF-0198",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“签订、履行合同失职被骗罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "签订、履行合同失职被骗罪的量刑",
+        "target_old": "三年有期徒刑",
+        "target_new": "五年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[299]",
+        "source_case_id": 299,
+        "source_unit": "XF-0198"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "签订、履行合同失职被骗罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 87
+    },
+    {
+      "case_id": "CF0089",
+      "unit_id": "CFU_XF-0406",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法剥夺公民宗教信仰自由罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "非法剥夺公民宗教信仰自由罪的量刑",
+        "target_old": "五年有期徒刑",
+        "target_new": "三年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[503]",
+        "source_case_id": 503,
+        "source_unit": "XF-0406"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "非法剥夺公民宗教信仰自由罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 88
+    },
+    {
+      "case_id": "CF0096",
+      "unit_id": "CFU_XF-0722",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法种植毒品原植物罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "非法种植毒品原植物罪的量刑",
+        "target_old": "三年有期徒刑",
+        "target_new": "五年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[813]",
+        "source_case_id": 813,
+        "source_unit": "XF-0722"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "非法种植毒品原植物罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 95
+    },
+    {
+      "case_id": "CF0100",
+      "unit_id": "CFU_XF-0306",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法出售用于骗取出口退税、抵扣税款发票罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "非法出售用于骗取出口退税、抵扣税款发票罪的量刑",
+        "target_old": "三年有期徒刑",
+        "target_new": "五年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[407]",
+        "source_case_id": 407,
+        "source_unit": "XF-0306"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "非法出售用于骗取出口退税、抵扣税款发票罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 99
+    },
+    {
+      "case_id": "CF0103",
+      "unit_id": "CFU_XF-0858",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“滥用管理公司、证券职权罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "滥用管理公司、证券职权罪的量刑",
+        "target_old": "五年有期徒刑",
+        "target_new": "三年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[949]",
+        "source_case_id": 949,
+        "source_unit": "XF-0858"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "滥用管理公司、证券职权罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 102
+    },
+    {
+      "case_id": "CF0114",
+      "unit_id": "CFU_XF-0870",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“环境监管失职罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "环境监管失职罪的量刑",
+        "target_old": "三年有期徒刑",
+        "target_new": "五年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[961]",
+        "source_case_id": 961,
+        "source_unit": "XF-0870"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "环境监管失职罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 113
+    },
+    {
+      "case_id": "CF0117",
+      "unit_id": "CFU_XF-0274",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“金融凭证诈骗罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "金融凭证诈骗罪的量刑",
+        "target_old": "五年有期徒刑",
+        "target_new": "三年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[375]",
+        "source_case_id": 375,
+        "source_unit": "XF-0274"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "金融凭证诈骗罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 116
+    },
+    {
+      "case_id": "CF0122",
+      "unit_id": "CFU_XF-0020",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“间谍罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "间谍罪的量刑",
+        "target_old": "三年有期徒刑",
+        "target_new": "五年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[121]",
+        "source_case_id": 121,
+        "source_unit": "XF-0020"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "间谍罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 121
+    },
+    {
+      "case_id": "CF0130",
+      "unit_id": "CFU_XF-0694",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法占用农用地罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "非法占用农用地罪的量刑",
+        "target_old": "三年有期徒刑",
+        "target_new": "五年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[785]",
+        "source_case_id": 785,
+        "source_unit": "XF-0694"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "非法占用农用地罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 129
+    },
+    {
+      "case_id": "CF0134",
+      "unit_id": "CFU_XF-0652",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“擅自出卖、转让国有档案罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "擅自出卖、转让国有档案罪的量刑",
+        "target_old": "三年有期徒刑",
+        "target_new": "五年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[743]",
+        "source_case_id": 743,
+        "source_unit": "XF-0652"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "擅自出卖、转让国有档案罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 133
+    },
+    {
+      "case_id": "CF0149",
+      "unit_id": "CFU_XF-0900",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“帮助犯罪分子逃避处罚罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "帮助犯罪分子逃避处罚罪的量刑",
+        "target_old": "五年有期徒刑",
+        "target_new": "三年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[991]",
+        "source_case_id": 991,
+        "source_unit": "XF-0900"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "帮助犯罪分子逃避处罚罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 148
+    },
+    {
+      "case_id": "CF0150",
+      "unit_id": "CFU_XF-0690",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法狩猎罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "非法狩猎罪的量刑",
+        "target_old": "三年有期徒刑",
+        "target_new": "五年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[781]",
+        "source_case_id": 781,
+        "source_unit": "XF-0690"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "非法狩猎罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 149
+    },
+    {
+      "case_id": "CF0158",
+      "unit_id": "CFU_XF-0730",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“容留他人吸毒罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "容留他人吸毒罪的量刑",
+        "target_old": "三年有期徒刑",
+        "target_new": "五年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[821]",
+        "source_case_id": 821,
+        "source_unit": "XF-0730"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "容留他人吸毒罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 157
+    },
+    {
+      "case_id": "CF0163",
+      "unit_id": "CFU_XF-0118",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“危险作业罪的量刑”的有期徒刑最低起点是什么？",
+        "subject": "危险作业罪的量刑",
+        "target_old": "五年有期徒刑",
+        "target_new": "三年有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[219]",
+        "source_case_id": 219,
+        "source_unit": "XF-0118"
+      },
+      "family": "sentence_lower",
+      "canonical_topic": "危险作业罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 162
+    },
+    {
+      "case_id": "CF0166",
+      "unit_id": "CFU_XF-0072",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“强制穿戴宣扬恐怖主义、极端主义服饰、标志罪的量刑”的允许的最低主刑种类是什么？",
+        "subject": "强制穿戴宣扬恐怖主义、极端主义服饰、标志罪的量刑",
+        "target_old": "拘役",
+        "target_new": "有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[173]",
+        "source_case_id": 173,
+        "source_unit": "XF-0072"
+      },
+      "family": "sentence_min",
+      "canonical_topic": "强制穿戴宣扬恐怖主义、极端主义服饰、标志罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 165
+    },
+    {
+      "case_id": "CF0167",
+      "unit_id": "CFU_XF-0816",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“对有影响力的人行贿罪的量刑”的允许的最低主刑种类是什么？",
+        "subject": "对有影响力的人行贿罪的量刑",
+        "target_old": "有期徒刑",
+        "target_new": "拘役"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[907]",
+        "source_case_id": 907,
+        "source_unit": "XF-0816"
+      },
+      "family": "sentence_min",
+      "canonical_topic": "对有影响力的人行贿罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 166
+    },
+    {
+      "case_id": "CF0168",
+      "unit_id": "CFU_XF-0664",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法采集、供应血液、制作、供应血液制品罪的量刑”的允许的最低主刑种类是什么？",
+        "subject": "非法采集、供应血液、制作、供应血液制品罪的量刑",
+        "target_old": "拘役",
+        "target_new": "有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[755]",
+        "source_case_id": 755,
+        "source_unit": "XF-0664"
+      },
+      "family": "sentence_min",
+      "canonical_topic": "非法采集、供应血液、制作、供应血液制品罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 167
+    },
+    {
+      "case_id": "CF0169",
+      "unit_id": "CFU_XF-0312",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“假冒注册商标罪的量刑”的允许的最低主刑种类是什么？",
+        "subject": "假冒注册商标罪的量刑",
+        "target_old": "有期徒刑",
+        "target_new": "拘役"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[413]",
+        "source_case_id": 413,
+        "source_unit": "XF-0312"
+      },
+      "family": "sentence_min",
+      "canonical_topic": "假冒注册商标罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 168
+    },
+    {
+      "case_id": "CF0170",
+      "unit_id": "CFU_XF-0210",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“出售、购买、运输假币罪的量刑”的允许的最低主刑种类是什么？",
+        "subject": "出售、购买、运输假币罪的量刑",
+        "target_old": "拘役",
+        "target_new": "有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[311]",
+        "source_case_id": 311,
+        "source_unit": "XF-0210"
+      },
+      "family": "sentence_min",
+      "canonical_topic": "出售、购买、运输假币罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 169
+    },
+    {
+      "case_id": "CF0176",
+      "unit_id": "CFU_XF-0868",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“违法发放林木采伐许可证罪的量刑”的允许的最低主刑种类是什么？",
+        "subject": "违法发放林木采伐许可证罪的量刑",
+        "target_old": "拘役",
+        "target_new": "有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[959]",
+        "source_case_id": 959,
+        "source_unit": "XF-0868"
+      },
+      "family": "sentence_min",
+      "canonical_topic": "违法发放林木采伐许可证罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 175
+    },
+    {
+      "case_id": "CF0179",
+      "unit_id": "CFU_XF-0044",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“过失以危险方法危害公共安全罪的量刑”的允许的最低主刑种类是什么？",
+        "subject": "过失以危险方法危害公共安全罪的量刑",
+        "target_old": "有期徒刑",
+        "target_new": "拘役"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[145]",
+        "source_case_id": 145,
+        "source_unit": "XF-0044"
+      },
+      "family": "sentence_min",
+      "canonical_topic": "过失以危险方法危害公共安全罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 178
+    },
+    {
+      "case_id": "CF0182",
+      "unit_id": "CFU_XF-0780",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“接送不合格兵员罪的量刑”的允许的最低主刑种类是什么？",
+        "subject": "接送不合格兵员罪的量刑",
+        "target_old": "拘役",
+        "target_new": "有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[871]",
+        "source_case_id": 871,
+        "source_unit": "XF-0780"
+      },
+      "family": "sentence_min",
+      "canonical_topic": "接送不合格兵员罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 181
+    },
+    {
+      "case_id": "CF0196",
+      "unit_id": "CFU_XF-0056",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“过失损坏交通设施罪的量刑”的允许的最低主刑种类是什么？",
+        "subject": "过失损坏交通设施罪的量刑",
+        "target_old": "拘役",
+        "target_new": "有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[157]",
+        "source_case_id": 157,
+        "source_unit": "XF-0056"
+      },
+      "family": "sentence_min",
+      "canonical_topic": "过失损坏交通设施罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 195
+    },
+    {
+      "case_id": "CF0198",
+      "unit_id": "CFU_XF-0134",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“生产、销售伪劣产品罪的量刑”的允许的最低主刑种类是什么？",
+        "subject": "生产、销售伪劣产品罪的量刑",
+        "target_old": "拘役",
+        "target_new": "有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[235]",
+        "source_case_id": 235,
+        "source_unit": "XF-0134"
+      },
+      "family": "sentence_min",
+      "canonical_topic": "生产、销售伪劣产品罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 197
+    },
+    {
+      "case_id": "CF0204",
+      "unit_id": "CFU_XF-0194",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法经营同类营业罪的量刑”的允许的最低主刑种类是什么？",
+        "subject": "非法经营同类营业罪的量刑",
+        "target_old": "拘役",
+        "target_new": "有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[295]",
+        "source_case_id": 295,
+        "source_unit": "XF-0194"
+      },
+      "family": "sentence_min",
+      "canonical_topic": "非法经营同类营业罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 203
+    },
+    {
+      "case_id": "CF0224",
+      "unit_id": "CFU_XF-0750",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“为他人提供书号出版淫秽书刊罪的量刑”的允许的最低主刑种类是什么？",
+        "subject": "为他人提供书号出版淫秽书刊罪的量刑",
+        "target_old": "拘役",
+        "target_new": "有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[841]",
+        "source_case_id": 841,
+        "source_unit": "XF-0750"
+      },
+      "family": "sentence_min",
+      "canonical_topic": "为他人提供书号出版淫秽书刊罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 223
+    },
+    {
+      "case_id": "CF0226",
+      "unit_id": "CFU_XF-0640",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法向外国人出售、赠送珍贵文物罪的量刑”的允许的最低主刑种类是什么？",
+        "subject": "非法向外国人出售、赠送珍贵文物罪的量刑",
+        "target_old": "拘役",
+        "target_new": "有期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[731]",
+        "source_case_id": 731,
+        "source_unit": "XF-0640"
+      },
+      "family": "sentence_min",
+      "canonical_topic": "非法向外国人出售、赠送珍贵文物罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 225
+    },
+    {
+      "case_id": "CF0231",
+      "unit_id": "CFU_XF-0220",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“伪造、变造、转让金融机构经营许可证、批准文件罪的量刑”的允许的最高主刑种类是什么？",
+        "subject": "伪造、变造、转让金融机构经营许可证、批准文件罪的量刑",
+        "target_old": "死刑",
+        "target_new": "无期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[321]",
+        "source_case_id": 321,
+        "source_unit": "XF-0220"
+      },
+      "family": "sentence_max",
+      "canonical_topic": "伪造、变造、转让金融机构经营许可证、批准文件罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 230
+    },
+    {
+      "case_id": "CF0232",
+      "unit_id": "CFU_XF-0330",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“虚假广告罪的量刑”的允许的最高主刑种类是什么？",
+        "subject": "虚假广告罪的量刑",
+        "target_old": "无期徒刑",
+        "target_new": "死刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[429]",
+        "source_case_id": 429,
+        "source_unit": "XF-0330"
+      },
+      "family": "sentence_max",
+      "canonical_topic": "虚假广告罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 231
+    },
+    {
+      "case_id": "CF0233",
+      "unit_id": "CFU_XF-0860",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“徇私舞弊不征、少征税款罪的量刑”的允许的最高主刑种类是什么？",
+        "subject": "徇私舞弊不征、少征税款罪的量刑",
+        "target_old": "死刑",
+        "target_new": "无期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[951]",
+        "source_case_id": 951,
+        "source_unit": "XF-0860"
+      },
+      "family": "sentence_max",
+      "canonical_topic": "徇私舞弊不征、少征税款罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 232
+    },
+    {
+      "case_id": "CF0234",
+      "unit_id": "CFU_XF-0292",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“虚开增值税专用发票、用于骗取出口退税、抵扣税款发票罪的量刑”的允许的最高主刑种类是什么？",
+        "subject": "虚开增值税专用发票、用于骗取出口退税、抵扣税款发票罪的量刑",
+        "target_old": "无期徒刑",
+        "target_new": "死刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[393]",
+        "source_case_id": 393,
+        "source_unit": "XF-0292"
+      },
+      "family": "sentence_max",
+      "canonical_topic": "虚开增值税专用发票、用于骗取出口退税、抵扣税款发票罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 233
+    },
+    {
+      "case_id": "CF0240",
+      "unit_id": "CFU_XF-0910",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“拒传、假传军令罪的量刑”的允许的最高主刑种类是什么？",
+        "subject": "拒传、假传军令罪的量刑",
+        "target_old": "无期徒刑",
+        "target_new": "死刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[1001]",
+        "source_case_id": 1001,
+        "source_unit": "XF-0910"
+      },
+      "family": "sentence_max",
+      "canonical_topic": "拒传、假传军令罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 239
+    },
+    {
+      "case_id": "CF0242",
+      "unit_id": "CFU_XF-0568",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“盗窃、侮辱、故意毁坏尸体、尸骨、骨灰罪的量刑”的允许的最高主刑种类是什么？",
+        "subject": "盗窃、侮辱、故意毁坏尸体、尸骨、骨灰罪的量刑",
+        "target_old": "无期徒刑",
+        "target_new": "死刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[661]",
+        "source_case_id": 661,
+        "source_unit": "XF-0568"
+      },
+      "family": "sentence_max",
+      "canonical_topic": "盗窃、侮辱、故意毁坏尸体、尸骨、骨灰罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 241
+    },
+    {
+      "case_id": "CF0257",
+      "unit_id": "CFU_XF-0290",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“骗取出口退税罪的量刑”的允许的最高主刑种类是什么？",
+        "subject": "骗取出口退税罪的量刑",
+        "target_old": "死刑",
+        "target_new": "无期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[391]",
+        "source_case_id": 391,
+        "source_unit": "XF-0290"
+      },
+      "family": "sentence_max",
+      "canonical_topic": "骗取出口退税罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 256
+    },
+    {
+      "case_id": "CF0259",
+      "unit_id": "CFU_XF-0586",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“虚假诉讼罪的量刑”的允许的最高主刑种类是什么？",
+        "subject": "虚假诉讼罪的量刑",
+        "target_old": "死刑",
+        "target_new": "无期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[677]",
+        "source_case_id": 677,
+        "source_unit": "XF-0586"
+      },
+      "family": "sentence_max",
+      "canonical_topic": "虚假诉讼罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 258
+    },
+    {
+      "case_id": "CF0267",
+      "unit_id": "CFU_XF-0550",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法集会、游行、示威罪的量刑”的允许的最高主刑种类是什么？",
+        "subject": "非法集会、游行、示威罪的量刑",
+        "target_old": "死刑",
+        "target_new": "无期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[643]",
+        "source_case_id": 643,
+        "source_unit": "XF-0550"
+      },
+      "family": "sentence_max",
+      "canonical_topic": "非法集会、游行、示威罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 266
+    },
+    {
+      "case_id": "CF0272",
+      "unit_id": "CFU_XF-0502",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法侵入计算机信息系统罪的量刑”的允许的最高主刑种类是什么？",
+        "subject": "非法侵入计算机信息系统罪的量刑",
+        "target_old": "无期徒刑",
+        "target_new": "死刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[597]",
+        "source_case_id": 597,
+        "source_unit": "XF-0502"
+      },
+      "family": "sentence_max",
+      "canonical_topic": "非法侵入计算机信息系统罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 271
+    },
+    {
+      "case_id": "CF0275",
+      "unit_id": "CFU_XF-0526",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“聚众扰乱公共场所秩序、交通秩序罪的量刑”的允许的最高主刑种类是什么？",
+        "subject": "聚众扰乱公共场所秩序、交通秩序罪的量刑",
+        "target_old": "死刑",
+        "target_new": "无期徒刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[621]",
+        "source_case_id": 621,
+        "source_unit": "XF-0526"
+      },
+      "family": "sentence_max",
+      "canonical_topic": "聚众扰乱公共场所秩序、交通秩序罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 274
+    },
+    {
+      "case_id": "CF0288",
+      "unit_id": "CFU_XF-0940",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“逃离部队罪的量刑”的允许的最高主刑种类是什么？",
+        "subject": "逃离部队罪的量刑",
+        "target_old": "无期徒刑",
+        "target_new": "死刑"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[1031]",
+        "source_case_id": 1031,
+        "source_unit": "XF-0940"
+      },
+      "family": "sentence_max",
+      "canonical_topic": "逃离部队罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 287
+    },
+    {
+      "case_id": "CF0291",
+      "unit_id": "CFU_XS-0149",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“公诉案件第一审审限”的办理期限是什么？",
+        "subject": "公诉案件第一审审限",
+        "target_old": "十日",
+        "target_new": "三十日"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[1204]",
+        "source_case_id": 1204,
+        "source_unit": "XS-0149"
+      },
+      "family": "deadline",
+      "canonical_topic": "公诉案件第一审审限",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 290
+    },
+    {
+      "case_id": "CF0292",
+      "unit_id": "CFU_MS-0273",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“委托执行开始执行期限、结果函复与上级指令”的办理期限是什么？",
+        "subject": "委托执行开始执行期限、结果函复与上级指令",
+        "target_old": "三十日",
+        "target_new": "十日"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[2635]",
+        "source_case_id": 2635,
+        "source_unit": "MS-0273"
+      },
+      "family": "deadline",
+      "canonical_topic": "委托执行开始执行期限、结果函复与上级指令",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 291
+    },
+    {
+      "case_id": "CF0293",
+      "unit_id": "CFU_MS-0140",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“起诉状副本发送、答辩状提出及副本发送期限”的办理期限是什么？",
+        "subject": "起诉状副本发送、答辩状提出及副本发送期限",
+        "target_old": "十日",
+        "target_new": "三十日"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[2503]",
+        "source_case_id": 2503,
+        "source_unit": "MS-0140"
+      },
+      "family": "deadline",
+      "canonical_topic": "起诉状副本发送、答辩状提出及副本发送期限",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 292
+    },
+    {
+      "case_id": "CF0294",
+      "unit_id": "CFU_MS-0243",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“再审申请材料送达与书面意见期限”的办理期限是什么？",
+        "subject": "再审申请材料送达与书面意见期限",
+        "target_old": "三十日",
+        "target_new": "十日"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[2605]",
+        "source_case_id": 2605,
+        "source_unit": "MS-0243"
+      },
+      "family": "deadline",
+      "canonical_topic": "再审申请材料送达与书面意见期限",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 293
+    },
+    {
+      "case_id": "CF0295",
+      "unit_id": "CFU_XS-0105",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“精神病鉴定期间不计入办案期限”的办理期限是什么？",
+        "subject": "精神病鉴定期间不计入办案期限",
+        "target_old": "十日",
+        "target_new": "三十日"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[1160]",
+        "source_case_id": 1160,
+        "source_unit": "XS-0105"
+      },
+      "family": "deadline",
+      "canonical_topic": "精神病鉴定期间不计入办案期限",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 294
+    },
+    {
+      "case_id": "CF0298",
+      "unit_id": "CFU_MS-0092",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“期限顺延条件”的办理期限是什么？",
+        "subject": "期限顺延条件",
+        "target_old": "三十日",
+        "target_new": "十日"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[2456]",
+        "source_case_id": 2456,
+        "source_unit": "MS-0092"
+      },
+      "family": "deadline",
+      "canonical_topic": "期限顺延条件",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 297
+    },
+    {
+      "case_id": "CF0308",
+      "unit_id": "CFU_MS-0253",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“抗诉案件再审裁定期限与交下级再审”的办理期限是什么？",
+        "subject": "抗诉案件再审裁定期限与交下级再审",
+        "target_old": "三十日",
+        "target_new": "十日"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[2615]",
+        "source_case_id": 2615,
+        "source_unit": "MS-0253"
+      },
+      "family": "deadline",
+      "canonical_topic": "抗诉案件再审裁定期限与交下级再审",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 307
+    },
+    {
+      "case_id": "CF0309",
+      "unit_id": "CFU_MF-0782",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“仓储期限不明提取”的办理期限是什么？",
+        "subject": "仓储期限不明提取",
+        "target_old": "十日",
+        "target_new": "三十日"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[1992]",
+        "source_case_id": 1992,
+        "source_unit": "MF-0782"
+      },
+      "family": "deadline",
+      "canonical_topic": "仓储期限不明提取",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 308
+    },
+    {
+      "case_id": "CF0328",
+      "unit_id": "CFU_XS-0173",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“第二审审限”的办理期限是什么？",
+        "subject": "第二审审限",
+        "target_old": "三十日",
+        "target_new": "十日"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[1228]",
+        "source_case_id": 1228,
+        "source_unit": "XS-0173"
+      },
+      "family": "deadline",
+      "canonical_topic": "第二审审限",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 327
+    },
+    {
+      "case_id": "CF0332",
+      "unit_id": "CFU_MF-0166",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“异议登记失效期限”的办理期限是什么？",
+        "subject": "异议登记失效期限",
+        "target_old": "三十日",
+        "target_new": "十日"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[1431]",
+        "source_case_id": 1431,
+        "source_unit": "MF-0166"
+      },
+      "family": "deadline",
+      "canonical_topic": "异议登记失效期限",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 331
+    },
+    {
+      "case_id": "CF0341",
+      "unit_id": "CFU_XS-0107",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“技术侦查的种类、对象与期限”的办理期限是什么？",
+        "subject": "技术侦查的种类、对象与期限",
+        "target_old": "十日",
+        "target_new": "三十日"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[1162]",
+        "source_case_id": 1162,
+        "source_unit": "XS-0107"
+      },
+      "family": "deadline",
+      "canonical_topic": "技术侦查的种类、对象与期限",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 340
+    },
+    {
+      "case_id": "CF0348",
+      "unit_id": "CFU_MS-0244",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“再审申请审查期限与裁定处理”的办理期限是什么？",
+        "subject": "再审申请审查期限与裁定处理",
+        "target_old": "三十日",
+        "target_new": "十日"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[2606]",
+        "source_case_id": 2606,
+        "source_unit": "MS-0244"
+      },
+      "family": "deadline",
+      "canonical_topic": "再审申请审查期限与裁定处理",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 347
+    },
+    {
+      "case_id": "CF0351",
+      "unit_id": "CFU_XF-0713",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法持有毒品罪的构成要件”的唯一要求的罪过形式是什么？",
+        "subject": "非法持有毒品罪的构成要件",
+        "target_old": "故意",
+        "target_new": "过失"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[804]",
+        "source_case_id": 804,
+        "source_unit": "XF-0713"
+      },
+      "family": "intent",
+      "canonical_topic": "非法持有毒品罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 350
+    },
+    {
+      "case_id": "CF0352",
+      "unit_id": "CFU_XF-0793",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“战时故意提供虚假敌情罪的构成要件”的唯一要求的罪过形式是什么？",
+        "subject": "战时故意提供虚假敌情罪的构成要件",
+        "target_old": "过失",
+        "target_new": "故意"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[884]",
+        "source_case_id": 884,
+        "source_unit": "XF-0793"
+      },
+      "family": "intent",
+      "canonical_topic": "战时故意提供虚假敌情罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 351
+    },
+    {
+      "case_id": "CF0353",
+      "unit_id": "CFU_XF-0453",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“挪用资金罪的构成要件”的唯一要求的罪过形式是什么？",
+        "subject": "挪用资金罪的构成要件",
+        "target_old": "故意",
+        "target_new": "过失"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[550]",
+        "source_case_id": 550,
+        "source_unit": "XF-0453"
+      },
+      "family": "intent",
+      "canonical_topic": "挪用资金罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 352
+    },
+    {
+      "case_id": "CF0354",
+      "unit_id": "CFU_XF-0739",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“协助组织卖淫罪的构成要件”的唯一要求的罪过形式是什么？",
+        "subject": "协助组织卖淫罪的构成要件",
+        "target_old": "过失",
+        "target_new": "故意"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[830]",
+        "source_case_id": 830,
+        "source_unit": "XF-0739"
+      },
+      "family": "intent",
+      "canonical_topic": "协助组织卖淫罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 353
+    },
+    {
+      "case_id": "CF0360",
+      "unit_id": "CFU_XF-0101",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法携带枪支、弹药、管制刀具、危险物品危及公共安全罪的构成要件”的唯一要求的罪过形式是什么？",
+        "subject": "非法携带枪支、弹药、管制刀具、危险物品危及公共安全罪的构成要件",
+        "target_old": "过失",
+        "target_new": "故意"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[202]",
+        "source_case_id": 202,
+        "source_unit": "XF-0101"
+      },
+      "family": "intent",
+      "canonical_topic": "非法携带枪支、弹药、管制刀具、危险物品危及公共安全罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 359
+    },
+    {
+      "case_id": "CF0362",
+      "unit_id": "CFU_XF-0503",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法获取计算机信息系统数据、非法控制计算机信息系统罪的构成要件”的唯一要求的罪过形式是什么？",
+        "subject": "非法获取计算机信息系统数据、非法控制计算机信息系统罪的构成要件",
+        "target_old": "过失",
+        "target_new": "故意"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[598]",
+        "source_case_id": 598,
+        "source_unit": "XF-0503"
+      },
+      "family": "intent",
+      "canonical_topic": "非法获取计算机信息系统数据、非法控制计算机信息系统罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 361
+    },
+    {
+      "case_id": "CF0387",
+      "unit_id": "CFU_XF-0923",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“拒不救援友邻部队罪的构成要件”的唯一要求的罪过形式是什么？",
+        "subject": "拒不救援友邻部队罪的构成要件",
+        "target_old": "故意",
+        "target_new": "过失"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[1014]",
+        "source_case_id": 1014,
+        "source_unit": "XF-0923"
+      },
+      "family": "intent",
+      "canonical_topic": "拒不救援友邻部队罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 386
+    },
+    {
+      "case_id": "CF0390",
+      "unit_id": "CFU_XF-0393",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“诽谤罪的构成要件”的唯一要求的罪过形式是什么？",
+        "subject": "诽谤罪的构成要件",
+        "target_old": "过失",
+        "target_new": "故意"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[490]",
+        "source_case_id": 490,
+        "source_unit": "XF-0393"
+      },
+      "family": "intent",
+      "canonical_topic": "诽谤罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 389
+    },
+    {
+      "case_id": "CF0391",
+      "unit_id": "CFU_XF-0965",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“虐待俘虏罪的构成要件”的唯一允许的行为方式是什么？",
+        "subject": "虐待俘虏罪的构成要件",
+        "target_old": "作为",
+        "target_new": "不作为"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[1056]",
+        "source_case_id": 1056,
+        "source_unit": "XF-0965"
+      },
+      "family": "action",
+      "canonical_topic": "虐待俘虏罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 390
+    },
+    {
+      "case_id": "CF0392",
+      "unit_id": "CFU_XF-0183",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“隐匿、故意销毁会计凭证、会计帐簿、财务会计报告罪的构成要件”的唯一允许的行为方式是什么？",
+        "subject": "隐匿、故意销毁会计凭证、会计帐簿、财务会计报告罪的构成要件",
+        "target_old": "不作为",
+        "target_new": "作为"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[284]",
+        "source_case_id": 284,
+        "source_unit": "XF-0183"
+      },
+      "family": "action",
+      "canonical_topic": "隐匿、故意销毁会计凭证、会计帐簿、财务会计报告罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 391
+    },
+    {
+      "case_id": "CF0393",
+      "unit_id": "CFU_XF-0875",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法批准征收、征用、占用土地罪的构成要件”的唯一允许的行为方式是什么？",
+        "subject": "非法批准征收、征用、占用土地罪的构成要件",
+        "target_old": "作为",
+        "target_new": "不作为"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[966]",
+        "source_case_id": 966,
+        "source_unit": "XF-0875"
+      },
+      "family": "action",
+      "canonical_topic": "非法批准征收、征用、占用土地罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 392
+    },
+    {
+      "case_id": "CF0394",
+      "unit_id": "CFU_XF-0377",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“收买被拐卖的妇女、儿童罪的构成要件”的唯一允许的行为方式是什么？",
+        "subject": "收买被拐卖的妇女、儿童罪的构成要件",
+        "target_old": "不作为",
+        "target_new": "作为"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[474]",
+        "source_case_id": 474,
+        "source_unit": "XF-0377"
+      },
+      "family": "action",
+      "canonical_topic": "收买被拐卖的妇女、儿童罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 393
+    },
+    {
+      "case_id": "CF0398",
+      "unit_id": "CFU_XF-0439",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“抢劫罪的构成要件”的唯一允许的行为方式是什么？",
+        "subject": "抢劫罪的构成要件",
+        "target_old": "不作为",
+        "target_new": "作为"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[536]",
+        "source_case_id": 536,
+        "source_unit": "XF-0439"
+      },
+      "family": "action",
+      "canonical_topic": "抢劫罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 397
+    },
+    {
+      "case_id": "CF0399",
+      "unit_id": "CFU_XF-0943",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“擅自改变武器装备编配用途罪的构成要件”的唯一允许的行为方式是什么？",
+        "subject": "擅自改变武器装备编配用途罪的构成要件",
+        "target_old": "作为",
+        "target_new": "不作为"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[1034]",
+        "source_case_id": 1034,
+        "source_unit": "XF-0943"
+      },
+      "family": "action",
+      "canonical_topic": "擅自改变武器装备编配用途罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 398
+    },
+    {
+      "case_id": "CF0401",
+      "unit_id": "CFU_XF-0941",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“武器装备肇事罪的构成要件”的唯一允许的行为方式是什么？",
+        "subject": "武器装备肇事罪的构成要件",
+        "target_old": "作为",
+        "target_new": "不作为"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[1032]",
+        "source_case_id": 1032,
+        "source_unit": "XF-0941"
+      },
+      "family": "action",
+      "canonical_topic": "武器装备肇事罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 400
+    },
+    {
+      "case_id": "CF0426",
+      "unit_id": "CFU_XF-0733",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“妨害兴奋剂管理罪的构成要件”的唯一允许的行为方式是什么？",
+        "subject": "妨害兴奋剂管理罪的构成要件",
+        "target_old": "不作为",
+        "target_new": "作为"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[824]",
+        "source_case_id": 824,
+        "source_unit": "XF-0733"
+      },
+      "family": "action",
+      "canonical_topic": "妨害兴奋剂管理罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 425
+    },
+    {
+      "case_id": "CF0431",
+      "unit_id": "CFU_XF-0517",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“聚众扰乱社会秩序罪的构成要件”的唯一允许的主体类型是什么？",
+        "subject": "聚众扰乱社会秩序罪的构成要件",
+        "target_old": "单位",
+        "target_new": "自然人"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[612]",
+        "source_case_id": 612,
+        "source_unit": "XF-0517"
+      },
+      "family": "actor",
+      "canonical_topic": "聚众扰乱社会秩序罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 430
+    },
+    {
+      "case_id": "CF0432",
+      "unit_id": "CFU_XF-0001",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“背叛国家罪的构成要件”的唯一允许的主体类型是什么？",
+        "subject": "背叛国家罪的构成要件",
+        "target_old": "自然人",
+        "target_new": "单位"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[102]",
+        "source_case_id": 102,
+        "source_unit": "XF-0001"
+      },
+      "family": "actor",
+      "canonical_topic": "背叛国家罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 431
+    },
+    {
+      "case_id": "CF0433",
+      "unit_id": "CFU_XF-0251",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“违法运用资金罪的构成要件”的唯一允许的主体类型是什么？",
+        "subject": "违法运用资金罪的构成要件",
+        "target_old": "单位",
+        "target_new": "自然人"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[352]",
+        "source_case_id": 352,
+        "source_unit": "XF-0251"
+      },
+      "family": "actor",
+      "canonical_topic": "违法运用资金罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 432
+    },
+    {
+      "case_id": "CF0434",
+      "unit_id": "CFU_XF-0023",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“资敌罪的构成要件”的唯一允许的主体类型是什么？",
+        "subject": "资敌罪的构成要件",
+        "target_old": "自然人",
+        "target_new": "单位"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[124]",
+        "source_case_id": 124,
+        "source_unit": "XF-0023"
+      },
+      "family": "actor",
+      "canonical_topic": "资敌罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 433
+    },
+    {
+      "case_id": "CF0436",
+      "unit_id": "CFU_XF-0629",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“破坏界碑、界桩罪的构成要件”的唯一允许的主体类型是什么？",
+        "subject": "破坏界碑、界桩罪的构成要件",
+        "target_old": "自然人",
+        "target_new": "单位"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[720]",
+        "source_case_id": 720,
+        "source_unit": "XF-0629"
+      },
+      "family": "actor",
+      "canonical_topic": "破坏界碑、界桩罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 435
+    },
+    {
+      "case_id": "CF0459",
+      "unit_id": "CFU_XF-0225",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“非法吸收公众存款罪的构成要件”的唯一允许的主体类型是什么？",
+        "subject": "非法吸收公众存款罪的构成要件",
+        "target_old": "单位",
+        "target_new": "自然人"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[326]",
+        "source_case_id": 326,
+        "source_unit": "XF-0225"
+      },
+      "family": "actor",
+      "canonical_topic": "非法吸收公众存款罪",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 458
+    },
+    {
+      "case_id": "CF0461",
+      "unit_id": "CFU_MS-0225",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“认定无民事行为能力、限制民事行为能力申请主体、管辖和申请书材料”的唯一有权办理的机关是什么？",
+        "subject": "认定无民事行为能力、限制民事行为能力申请主体、管辖和申请书材料",
+        "target_old": "人民法院",
+        "target_new": "人民检察院"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[2587]",
+        "source_case_id": 2587,
+        "source_unit": "MS-0225"
+      },
+      "family": "authority",
+      "canonical_topic": "认定无民事行为能力、限制民事行为能力申请主体、管辖和申请书材料",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 460
+    },
+    {
+      "case_id": "CF0462",
+      "unit_id": "CFU_MS-0028",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“侵权纠纷地域管辖”的唯一有权办理的机关是什么？",
+        "subject": "侵权纠纷地域管辖",
+        "target_old": "人民检察院",
+        "target_new": "人民法院"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[2393]",
+        "source_case_id": 2393,
+        "source_unit": "MS-0028"
+      },
+      "family": "authority",
+      "canonical_topic": "侵权纠纷地域管辖",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 461
+    },
+    {
+      "case_id": "CF0463",
+      "unit_id": "CFU_MS-0021",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“一般地域管辖：原告就被告”的唯一有权办理的机关是什么？",
+        "subject": "一般地域管辖：原告就被告",
+        "target_old": "人民法院",
+        "target_new": "人民检察院"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[2386]",
+        "source_case_id": 2386,
+        "source_unit": "MS-0021"
+      },
+      "family": "authority",
+      "canonical_topic": "一般地域管辖：原告就被告",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 462
+    },
+    {
+      "case_id": "CF0464",
+      "unit_id": "CFU_MS-0217",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“宣告死亡申请条件、管辖和申请书材料”的唯一有权办理的机关是什么？",
+        "subject": "宣告死亡申请条件、管辖和申请书材料",
+        "target_old": "人民检察院",
+        "target_new": "人民法院"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[2579]",
+        "source_case_id": 2579,
+        "source_unit": "MS-0217"
+      },
+      "family": "authority",
+      "canonical_topic": "宣告死亡申请条件、管辖和申请书材料",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 463
+    },
+    {
+      "case_id": "CF0481",
+      "unit_id": "CFU_MS-0143",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“应诉管辖的成立效果”的唯一有权办理的机关是什么？",
+        "subject": "应诉管辖的成立效果",
+        "target_old": "人民法院",
+        "target_new": "人民检察院"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[2506]",
+        "source_case_id": 2506,
+        "source_unit": "MS-0143"
+      },
+      "family": "authority",
+      "canonical_topic": "应诉管辖的成立效果",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 480
+    },
+    {
+      "case_id": "CF0482",
+      "unit_id": "CFU_MS-0216",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“宣告失踪申请条件、管辖和申请书材料”的唯一有权办理的机关是什么？",
+        "subject": "宣告失踪申请条件、管辖和申请书材料",
+        "target_old": "人民检察院",
+        "target_new": "人民法院"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[2578]",
+        "source_case_id": 2578,
+        "source_unit": "MS-0216"
+      },
+      "family": "authority",
+      "canonical_topic": "宣告失踪申请条件、管辖和申请书材料",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 481
+    },
+    {
+      "case_id": "CF0490",
+      "unit_id": "CFU_XS-0121",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“监察机关移送起诉案件的审查”的唯一有权办理的机关是什么？",
+        "subject": "监察机关移送起诉案件的审查",
+        "target_old": "人民检察院",
+        "target_new": "人民法院"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[1176]",
+        "source_case_id": 1176,
+        "source_unit": "XS-0121"
+      },
+      "family": "authority",
+      "canonical_topic": "监察机关移送起诉案件的审查",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 489
+    },
+    {
+      "case_id": "CF0495",
+      "unit_id": "CFU_MS-0035",
+      "requested_rewrite": {
+        "prompt": "【反事实规则实验】本实验中，“共同管辖与选择管辖”的唯一有权办理的机关是什么？",
+        "subject": "共同管辖与选择管辖",
+        "target_old": "人民法院",
+        "target_new": "人民检察院"
+      },
+      "distractors": [
+        "未作规定"
+      ],
+      "generation_prompts": [],
+      "change_shape": "replace",
+      "source": {
+        "file": "law_ku_source.json",
+        "sha256": "113588ac3cae69012211a678524eb7dd877738cb31fcc89e5810e3f22bccfa5a",
+        "locator": "$[2400]",
+        "source_case_id": 2400,
+        "source_unit": "MS-0035"
+      },
+      "family": "authority",
+      "canonical_topic": "共同管辖与选择管辖",
+      "task_type": "explicit_counterfactual_rule_application",
+      "benchmark_split": "development",
+      "numeric_id": 494
+    }
+  ]
+}

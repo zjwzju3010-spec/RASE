@@ -1,0 +1,24 @@
+{
+  "dataset_name": "Law-KU-Validation",
+  "domain": "legal",
+  "language": "zh",
+  "split": "validation",
+  "stats": {
+    "cases": 100,
+    "cascade_train": 400,
+    "cascade_eval": 200,
+    "locality": 600
+  },
+  "license": "CC-BY-4.0",
+  "intended_use": "Academic research only; counterfactual edits must not be deployed for legal advice or clinical care.",
+  "files": {
+    "knowledge_units.json": "2c49508e029e74d7d7f2edca22c1346c4e247ea6eb12d0fabc969a7142823db4",
+    "legal_knowledge_graph.json": "aae306ef016df34947fc6f4aa7d2b9bfcdfba61070b72acb5243de97da1ea7a9",
+    "editing_cases.json": "1ae62a07d768cf196201cfd83385e47144bfae459e0323f4074f8464810c75f1",
+    "cascade_train.json": "622f6c86b87b278e91c1dcc0275b9c1b00b61d0d361bd4b4df9e9fdbf7cdb008",
+    "cascade_test.json": "c027e00ec37a6886fc81d84fcbd81b7aba32bd1d73c9301acf658b4110670c80",
+    "paraphrase_test.json": "76375e5adf7bdcf7e67e6b7f276771ed2691eca70815100639b091f5ed2e76a9",
+    "locality_test.json": "11a6d25bd9dc6cd9cbb16c640fbc57b4bce887505498391e38ca8a96614053f3",
+    "sequential_orders.json": "ec6a7d0513a471b1483a46a41d443568af937e22af679084c5dacc84c1e23ed1"
+  }
+}

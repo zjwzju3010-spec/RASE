@@ -1,0 +1,1369 @@
+{
+  "paraphrases": [
+    {
+      "case_id": "MCE0001",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Levobunolol.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Levobunolol?"
+      ]
+    },
+    {
+      "case_id": "MCE0002",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Ziprasidone.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Ziprasidone?"
+      ]
+    },
+    {
+      "case_id": "MCE0004",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Rosuvastatin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Rosuvastatin?"
+      ]
+    },
+    {
+      "case_id": "MCE0005",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Rivastigmine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Rivastigmine?"
+      ]
+    },
+    {
+      "case_id": "MCE0006",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Indomethacin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Indomethacin?"
+      ]
+    },
+    {
+      "case_id": "MCE0007",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Sofosbuvir.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Sofosbuvir?"
+      ]
+    },
+    {
+      "case_id": "MCE0008",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Chlorprothixene.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Chlorprothixene?"
+      ]
+    },
+    {
+      "case_id": "MCE0009",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Benzthiazide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Benzthiazide?"
+      ]
+    },
+    {
+      "case_id": "MCE0010",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Nevirapine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Nevirapine?"
+      ]
+    },
+    {
+      "case_id": "MCE0011",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Triamcinolone.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Triamcinolone?"
+      ]
+    },
+    {
+      "case_id": "MCE0012",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Nortriptyline.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Nortriptyline?"
+      ]
+    },
+    {
+      "case_id": "MCE0013",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Acetaminophen.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Acetaminophen?"
+      ]
+    },
+    {
+      "case_id": "MCE0014",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Naproxen.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Naproxen?"
+      ]
+    },
+    {
+      "case_id": "MCE0015",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Metformin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Metformin?"
+      ]
+    },
+    {
+      "case_id": "MCE0016",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Sufentanil.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Sufentanil?"
+      ]
+    },
+    {
+      "case_id": "MCE0017",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Clonidine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Clonidine?"
+      ]
+    },
+    {
+      "case_id": "MCE0018",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Bromodiphenhydramine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Bromodiphenhydramine?"
+      ]
+    },
+    {
+      "case_id": "MCE0019",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Epoprostenol.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Epoprostenol?"
+      ]
+    },
+    {
+      "case_id": "MCE0020",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Dacarbazine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Dacarbazine?"
+      ]
+    },
+    {
+      "case_id": "MCE0021",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Bromocriptine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Bromocriptine?"
+      ]
+    },
+    {
+      "case_id": "MCE0022",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Methsuximide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Methsuximide?"
+      ]
+    },
+    {
+      "case_id": "MCE0023",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Isotretinoin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Isotretinoin?"
+      ]
+    },
+    {
+      "case_id": "MCE0024",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Ethynodiol diacetate.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Ethynodiol diacetate?"
+      ]
+    },
+    {
+      "case_id": "MCE0025",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Ranolazine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Ranolazine?"
+      ]
+    },
+    {
+      "case_id": "MCE0026",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Metixene.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Metixene?"
+      ]
+    },
+    {
+      "case_id": "MCE0027",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Salmeterol.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Salmeterol?"
+      ]
+    },
+    {
+      "case_id": "MCE0029",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Levonorgestrel.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Levonorgestrel?"
+      ]
+    },
+    {
+      "case_id": "MCE0030",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Rotigotine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Rotigotine?"
+      ]
+    },
+    {
+      "case_id": "MCE0031",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Kanamycin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Kanamycin?"
+      ]
+    },
+    {
+      "case_id": "MCE0032",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Alendronic acid.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Alendronic acid?"
+      ]
+    },
+    {
+      "case_id": "MCE0033",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Penbutolol.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Penbutolol?"
+      ]
+    },
+    {
+      "case_id": "MCE0034",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Mepyramine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Mepyramine?"
+      ]
+    },
+    {
+      "case_id": "MCE0035",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Sildenafil.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Sildenafil?"
+      ]
+    },
+    {
+      "case_id": "MCE0036",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Ramelteon.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Ramelteon?"
+      ]
+    },
+    {
+      "case_id": "MCE0038",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Carmustine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Carmustine?"
+      ]
+    },
+    {
+      "case_id": "MCE0039",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Sulfinpyrazone.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Sulfinpyrazone?"
+      ]
+    },
+    {
+      "case_id": "MCE0040",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Apraclonidine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Apraclonidine?"
+      ]
+    },
+    {
+      "case_id": "MCE0041",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Cidofovir.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Cidofovir?"
+      ]
+    },
+    {
+      "case_id": "MCE0044",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Hydroflumethiazide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Hydroflumethiazide?"
+      ]
+    },
+    {
+      "case_id": "MCE0045",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Trimethoprim.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Trimethoprim?"
+      ]
+    },
+    {
+      "case_id": "MCE0046",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Bretylium.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Bretylium?"
+      ]
+    },
+    {
+      "case_id": "MCE0047",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Ranitidine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Ranitidine?"
+      ]
+    },
+    {
+      "case_id": "MCE0048",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Valproic acid.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Valproic acid?"
+      ]
+    },
+    {
+      "case_id": "MCE0049",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Benzyl benzoate.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Benzyl benzoate?"
+      ]
+    },
+    {
+      "case_id": "MCE0050",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Nafcillin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Nafcillin?"
+      ]
+    },
+    {
+      "case_id": "MCE0051",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Bisoprolol.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Bisoprolol?"
+      ]
+    },
+    {
+      "case_id": "MCE0052",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Olsalazine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Olsalazine?"
+      ]
+    },
+    {
+      "case_id": "MCE0053",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Cyclizine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Cyclizine?"
+      ]
+    },
+    {
+      "case_id": "MCE0054",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Oxybutynin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Oxybutynin?"
+      ]
+    },
+    {
+      "case_id": "MCE0056",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Methylergometrine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Methylergometrine?"
+      ]
+    },
+    {
+      "case_id": "MCE0057",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Phenacemide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Phenacemide?"
+      ]
+    },
+    {
+      "case_id": "MCE0058",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Diphenidol.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Diphenidol?"
+      ]
+    },
+    {
+      "case_id": "MCE0059",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Meclofenamic acid.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Meclofenamic acid?"
+      ]
+    },
+    {
+      "case_id": "MCE0060",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Oxaprozin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Oxaprozin?"
+      ]
+    },
+    {
+      "case_id": "MCE0061",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Metoclopramide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Metoclopramide?"
+      ]
+    },
+    {
+      "case_id": "MCE0063",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Nizatidine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Nizatidine?"
+      ]
+    },
+    {
+      "case_id": "MCE0064",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Colchicine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Colchicine?"
+      ]
+    },
+    {
+      "case_id": "MCE0065",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Clozapine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Clozapine?"
+      ]
+    },
+    {
+      "case_id": "MCE0066",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Aripiprazole.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Aripiprazole?"
+      ]
+    },
+    {
+      "case_id": "MCE0067",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Monobenzone.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Monobenzone?"
+      ]
+    },
+    {
+      "case_id": "MCE0068",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Mepenzolate.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Mepenzolate?"
+      ]
+    },
+    {
+      "case_id": "MCE0069",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Minocycline.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Minocycline?"
+      ]
+    },
+    {
+      "case_id": "MCE0070",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Lorazepam.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Lorazepam?"
+      ]
+    },
+    {
+      "case_id": "MCE0072",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Atomoxetine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Atomoxetine?"
+      ]
+    },
+    {
+      "case_id": "MCE0073",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Diazoxide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Diazoxide?"
+      ]
+    },
+    {
+      "case_id": "MCE0074",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Cyclobenzaprine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Cyclobenzaprine?"
+      ]
+    },
+    {
+      "case_id": "MCE0075",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Topiramate.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Topiramate?"
+      ]
+    },
+    {
+      "case_id": "MCE0076",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Dofetilide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Dofetilide?"
+      ]
+    },
+    {
+      "case_id": "MCE0077",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Anileridine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Anileridine?"
+      ]
+    },
+    {
+      "case_id": "MCE0078",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Pilocarpine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Pilocarpine?"
+      ]
+    },
+    {
+      "case_id": "MCE0079",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Neostigmine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Neostigmine?"
+      ]
+    },
+    {
+      "case_id": "MCE0081",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Methotrexate.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Methotrexate?"
+      ]
+    },
+    {
+      "case_id": "MCE0082",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Valsartan.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Valsartan?"
+      ]
+    },
+    {
+      "case_id": "MCE0083",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Nalbuphine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Nalbuphine?"
+      ]
+    },
+    {
+      "case_id": "MCE0084",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Methylphenobarbital.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Methylphenobarbital?"
+      ]
+    },
+    {
+      "case_id": "MCE0085",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Mitoxantrone.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Mitoxantrone?"
+      ]
+    },
+    {
+      "case_id": "MCE0086",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Cinnarizine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Cinnarizine?"
+      ]
+    },
+    {
+      "case_id": "MCE0087",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Metamfetamine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Metamfetamine?"
+      ]
+    },
+    {
+      "case_id": "MCE0088",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Desogestrel.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Desogestrel?"
+      ]
+    },
+    {
+      "case_id": "MCE0089",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Cycrimine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Cycrimine?"
+      ]
+    },
+    {
+      "case_id": "MCE0091",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Talbutal.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Talbutal?"
+      ]
+    },
+    {
+      "case_id": "MCE0092",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Trazodone.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Trazodone?"
+      ]
+    },
+    {
+      "case_id": "MCE0093",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Tamoxifen.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Tamoxifen?"
+      ]
+    },
+    {
+      "case_id": "MCE0094",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Digitoxin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Digitoxin?"
+      ]
+    },
+    {
+      "case_id": "MCE0096",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Dimethyl sulfoxide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Dimethyl sulfoxide?"
+      ]
+    },
+    {
+      "case_id": "MCE0097",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Medrysone.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Medrysone?"
+      ]
+    },
+    {
+      "case_id": "MCE0098",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Methantheline.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Methantheline?"
+      ]
+    },
+    {
+      "case_id": "MCE0099",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Pantoprazole.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Pantoprazole?"
+      ]
+    },
+    {
+      "case_id": "MCE0100",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Nelfinavir.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Nelfinavir?"
+      ]
+    },
+    {
+      "case_id": "MCE0101",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Halazepam.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Halazepam?"
+      ]
+    },
+    {
+      "case_id": "MCE0102",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Fluvoxamine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Fluvoxamine?"
+      ]
+    },
+    {
+      "case_id": "MCE0104",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Foscarnet.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Foscarnet?"
+      ]
+    },
+    {
+      "case_id": "MCE0106",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Fluoxetine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Fluoxetine?"
+      ]
+    },
+    {
+      "case_id": "MCE0107",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Paromomycin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Paromomycin?"
+      ]
+    },
+    {
+      "case_id": "MCE0108",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Esomeprazole.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Esomeprazole?"
+      ]
+    },
+    {
+      "case_id": "MCE0110",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Miglitol.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Miglitol?"
+      ]
+    },
+    {
+      "case_id": "MCE0112",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Milnacipran.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Milnacipran?"
+      ]
+    },
+    {
+      "case_id": "MCE0113",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Atenolol.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Atenolol?"
+      ]
+    },
+    {
+      "case_id": "MCE0114",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Physostigmine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Physostigmine?"
+      ]
+    },
+    {
+      "case_id": "MCE0116",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Atropine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Atropine?"
+      ]
+    },
+    {
+      "case_id": "MCE0117",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Mesoridazine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Mesoridazine?"
+      ]
+    },
+    {
+      "case_id": "MCE0118",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Lopinavir.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Lopinavir?"
+      ]
+    },
+    {
+      "case_id": "MCE0119",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Fexofenadine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Fexofenadine?"
+      ]
+    },
+    {
+      "case_id": "MCE0120",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Imipramine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Imipramine?"
+      ]
+    },
+    {
+      "case_id": "MCE0121",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Capsaicin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Capsaicin?"
+      ]
+    },
+    {
+      "case_id": "MCE0122",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Lisdexamfetamine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Lisdexamfetamine?"
+      ]
+    },
+    {
+      "case_id": "MCE0123",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Scopolamine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Scopolamine?"
+      ]
+    },
+    {
+      "case_id": "MCE0124",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Chloroquine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Chloroquine?"
+      ]
+    },
+    {
+      "case_id": "MCE0125",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Buprenorphine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Buprenorphine?"
+      ]
+    },
+    {
+      "case_id": "MCE0126",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Nicergoline.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Nicergoline?"
+      ]
+    },
+    {
+      "case_id": "MCE0127",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Homatropine methylbromide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Homatropine methylbromide?"
+      ]
+    },
+    {
+      "case_id": "MCE0128",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Diclofenac.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Diclofenac?"
+      ]
+    },
+    {
+      "case_id": "MCE0130",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Butorphanol.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Butorphanol?"
+      ]
+    },
+    {
+      "case_id": "MCE0131",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Pyrazinamide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Pyrazinamide?"
+      ]
+    },
+    {
+      "case_id": "MCE0132",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Piperacillin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Piperacillin?"
+      ]
+    },
+    {
+      "case_id": "MCE0133",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Dexamethasone.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Dexamethasone?"
+      ]
+    },
+    {
+      "case_id": "MCE0134",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Vinblastine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Vinblastine?"
+      ]
+    },
+    {
+      "case_id": "MCE0135",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Sumatriptan.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Sumatriptan?"
+      ]
+    },
+    {
+      "case_id": "MCE0136",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Fenoprofen.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Fenoprofen?"
+      ]
+    },
+    {
+      "case_id": "MCE0137",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Ticagrelor.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Ticagrelor?"
+      ]
+    },
+    {
+      "case_id": "MCE0138",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Procainamide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Procainamide?"
+      ]
+    },
+    {
+      "case_id": "MCE0139",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Fosamprenavir.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Fosamprenavir?"
+      ]
+    },
+    {
+      "case_id": "MCE0140",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Ivacaftor.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Ivacaftor?"
+      ]
+    },
+    {
+      "case_id": "MCE0141",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Bimatoprost.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Bimatoprost?"
+      ]
+    },
+    {
+      "case_id": "MCE0142",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Norepinephrine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Norepinephrine?"
+      ]
+    },
+    {
+      "case_id": "MCE0143",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Buclizine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Buclizine?"
+      ]
+    },
+    {
+      "case_id": "MCE0144",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Prochlorperazine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Prochlorperazine?"
+      ]
+    },
+    {
+      "case_id": "MCE0145",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Hydrochlorothiazide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Hydrochlorothiazide?"
+      ]
+    },
+    {
+      "case_id": "MCE0147",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Protriptyline.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Protriptyline?"
+      ]
+    },
+    {
+      "case_id": "MCE0148",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Propofol.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Propofol?"
+      ]
+    },
+    {
+      "case_id": "MCE0150",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Omeprazole.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Omeprazole?"
+      ]
+    },
+    {
+      "case_id": "MCE0151",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Fluspirilene.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Fluspirilene?"
+      ]
+    },
+    {
+      "case_id": "MCE0152",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Melatonin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Melatonin?"
+      ]
+    },
+    {
+      "case_id": "MCE0153",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Zonisamide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Zonisamide?"
+      ]
+    },
+    {
+      "case_id": "MCE0154",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Doxepin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Doxepin?"
+      ]
+    },
+    {
+      "case_id": "MCE0155",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Warfarin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Warfarin?"
+      ]
+    },
+    {
+      "case_id": "MCE0156",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Tretinoin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Tretinoin?"
+      ]
+    },
+    {
+      "case_id": "MCE0158",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Mecamylamine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Mecamylamine?"
+      ]
+    },
+    {
+      "case_id": "MCE0159",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Betaxolol.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Betaxolol?"
+      ]
+    },
+    {
+      "case_id": "MCE0160",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Pindolol.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Pindolol?"
+      ]
+    },
+    {
+      "case_id": "MCE0161",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Alogliptin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Alogliptin?"
+      ]
+    },
+    {
+      "case_id": "MCE0162",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Venlafaxine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Venlafaxine?"
+      ]
+    },
+    {
+      "case_id": "MCE0163",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Ganciclovir.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Ganciclovir?"
+      ]
+    },
+    {
+      "case_id": "MCE0164",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Etidronic acid.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Etidronic acid?"
+      ]
+    },
+    {
+      "case_id": "MCE0165",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Diphenoxylate.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Diphenoxylate?"
+      ]
+    },
+    {
+      "case_id": "MCE0166",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Amprenavir.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Amprenavir?"
+      ]
+    },
+    {
+      "case_id": "MCE0167",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Almotriptan.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Almotriptan?"
+      ]
+    },
+    {
+      "case_id": "MCE0168",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Benzphetamine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Benzphetamine?"
+      ]
+    },
+    {
+      "case_id": "MCE0169",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Amphetamine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Amphetamine?"
+      ]
+    },
+    {
+      "case_id": "MCE0170",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Vandetanib.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Vandetanib?"
+      ]
+    },
+    {
+      "case_id": "MCE0172",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Trospium.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Trospium?"
+      ]
+    },
+    {
+      "case_id": "MCE0174",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Cisplatin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Cisplatin?"
+      ]
+    },
+    {
+      "case_id": "MCE0175",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Carbamoylcholine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Carbamoylcholine?"
+      ]
+    },
+    {
+      "case_id": "MCE0176",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Stanozolol.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Stanozolol?"
+      ]
+    },
+    {
+      "case_id": "MCE0177",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Dobutamine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Dobutamine?"
+      ]
+    },
+    {
+      "case_id": "MCE0178",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Carboplatin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Carboplatin?"
+      ]
+    },
+    {
+      "case_id": "MCE0179",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Meclizine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Meclizine?"
+      ]
+    },
+    {
+      "case_id": "MCE0180",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Toremifene.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Toremifene?"
+      ]
+    },
+    {
+      "case_id": "MCE0181",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Ritodrine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Ritodrine?"
+      ]
+    },
+    {
+      "case_id": "MCE0182",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Vismodegib.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Vismodegib?"
+      ]
+    },
+    {
+      "case_id": "MCE0183",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Streptomycin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Streptomycin?"
+      ]
+    },
+    {
+      "case_id": "MCE0184",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Ertapenem.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Ertapenem?"
+      ]
+    },
+    {
+      "case_id": "MCE0185",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Methyclothiazide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Methyclothiazide?"
+      ]
+    },
+    {
+      "case_id": "MCE0187",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Aminosalicylic acid.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Aminosalicylic acid?"
+      ]
+    },
+    {
+      "case_id": "MCE0188",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Pretomanid.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Pretomanid?"
+      ]
+    },
+    {
+      "case_id": "MCE0189",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Primaquine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Primaquine?"
+      ]
+    },
+    {
+      "case_id": "MCE0190",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Methyltestosterone.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Methyltestosterone?"
+      ]
+    },
+    {
+      "case_id": "MCE0191",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Methysergide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Methysergide?"
+      ]
+    },
+    {
+      "case_id": "MCE0192",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Tafluprost.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Tafluprost?"
+      ]
+    },
+    {
+      "case_id": "MCE0193",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Azithromycin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Azithromycin?"
+      ]
+    },
+    {
+      "case_id": "MCE0194",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Diltiazem.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Diltiazem?"
+      ]
+    },
+    {
+      "case_id": "MCE0195",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Isradipine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Isradipine?"
+      ]
+    },
+    {
+      "case_id": "MCE0196",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Acyclovir.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Acyclovir?"
+      ]
+    },
+    {
+      "case_id": "MCE0197",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Lisinopril.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Lisinopril?"
+      ]
+    },
+    {
+      "case_id": "MCE0198",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Loperamide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Loperamide?"
+      ]
+    },
+    {
+      "case_id": "MCE0199",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Chlorpropamide.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Chlorpropamide?"
+      ]
+    },
+    {
+      "case_id": "MCE0200",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Tinidazole.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Tinidazole?"
+      ]
+    },
+    {
+      "case_id": "MCE0201",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Phentolamine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Phentolamine?"
+      ]
+    },
+    {
+      "case_id": "MCE0202",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Ketoprofen.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Ketoprofen?"
+      ]
+    },
+    {
+      "case_id": "MCE0203",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Rifabutin.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Rifabutin?"
+      ]
+    },
+    {
+      "case_id": "MCE0205",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Cyproheptadine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Cyproheptadine?"
+      ]
+    },
+    {
+      "case_id": "MCE0206",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Sotalol.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Sotalol?"
+      ]
+    },
+    {
+      "case_id": "MCE0207",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Demecarium.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Demecarium?"
+      ]
+    },
+    {
+      "case_id": "MCE0208",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Dextromethorphan.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Dextromethorphan?"
+      ]
+    },
+    {
+      "case_id": "MCE0209",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Conivaptan.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Conivaptan?"
+      ]
+    },
+    {
+      "case_id": "MCE0210",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Doxapram.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Doxapram?"
+      ]
+    },
+    {
+      "case_id": "MCE0212",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Levomilnacipran.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Levomilnacipran?"
+      ]
+    },
+    {
+      "case_id": "MCE0213",
+      "prompts": [
+        "In this counterfactual case, name the drug designated as resembling Reboxetine.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the drug designated as resembling Reboxetine?"
+      ]
+    },
+    {
+      "case_id": "MCE0214",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Pentoxifylline.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Pentoxifylline?"
+      ]
+    },
+    {
+      "case_id": "MCE0215",
+      "prompts": [
+        "In this counterfactual case, name the designated drug-interaction partner of Glasdegib.",
+        "Under the designated-link assignment in this counterfactual case, which medication is the designated drug-interaction partner of Glasdegib?"
+      ]
+    }
+  ],
+  "_meta": {
+    "dataset_name": "rase_medcf_drugmech_v2",
+    "domain": "medical",
+    "language": "en",
+    "counterfactual": true,
+    "recommended_templates": "plain",
+    "task": "source_grounded_relational_composition",
+    "source_database": "DrugMechDB pinned Git commit; ChEMBL parent identity resolution",
+    "clinical_expert_review": false,
+    "clinical_causality_claim": false,
+    "support_facts_are_fixed": true,
+    "label_screen_required": false,
+    "path_screen_required": true,
+    "support_provider": "drugmechdb",
+    "train_attribute": "first_protein_and_evidenced_path_node_types",
+    "test_attribute": "curated_therapeutic_path_disease",
+    "semantics": "Replace a designated focal link; query properties of its target. Never transfer mechanism or indication to the edited root drug.",
+    "evidence_scope": "Referenced DrugMechDB paths with directed reachability; first protein accession corroborated by ChEMBL phase4 direct mechanism target components; disease MeSH ID corroborated by ChEMBL phase4 indication with label references. Exact source node labels retained. Not independent clinical adjudication.",
+    "related_prompts_semantics": "exact training alias; never concatenate",
+    "limitations": [
+      "Not an official MedCF split or score",
+      "No clinician review; no assertion of uniquely complete medical answer sets",
+      "Mechanism-to-indication composition is not proof of clinical causality",
+      "Shared support entities within partitions require clustered uncertainty estimates",
+      "Source associations do not establish counterfactual answer propagation or helpful EMA transfer",
+      "Extra path-node labels are source-backed, not separately corroborated by ChEMBL or clinically re-adjudicated",
+      "Different attributes may share the same path and are not statistically independent examples"
+    ],
+    "indication_corroboration_required": true,
+    "protein_corroboration_required": true,
+    "partition": "test",
+    "path_node_extension_required": true,
+    "association_semantics": "Original MedCF drug resemblance/interaction pairs, exact root-name mapping, uniform undirected retrieval",
+    "variable_cascade_count": true
+  }
+}

@@ -1,0 +1,4235 @@
+{
+  "edges": [
+    {
+      "edge_id": "E_MCE0003_train",
+      "source": "U_MCE0003",
+      "target": "U_MCE0003_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0003_test",
+      "source": "U_MCE0003",
+      "target": "U_MCE0003_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0003_stable0",
+      "source": "U_MCE0003",
+      "target": "U_MCE0003_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0003_stable1",
+      "source": "U_MCE0003",
+      "target": "U_MCE0003_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0028_train",
+      "source": "U_MCE0028",
+      "target": "U_MCE0028_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0028_test",
+      "source": "U_MCE0028",
+      "target": "U_MCE0028_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0028_stable0",
+      "source": "U_MCE0028",
+      "target": "U_MCE0028_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0028_stable1",
+      "source": "U_MCE0028",
+      "target": "U_MCE0028_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0037_train",
+      "source": "U_MCE0037",
+      "target": "U_MCE0037_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0037_test",
+      "source": "U_MCE0037",
+      "target": "U_MCE0037_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0037_stable0",
+      "source": "U_MCE0037",
+      "target": "U_MCE0037_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0037_stable1",
+      "source": "U_MCE0037",
+      "target": "U_MCE0037_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0042_train",
+      "source": "U_MCE0042",
+      "target": "U_MCE0042_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0042_test",
+      "source": "U_MCE0042",
+      "target": "U_MCE0042_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0042_stable0",
+      "source": "U_MCE0042",
+      "target": "U_MCE0042_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0042_stable1",
+      "source": "U_MCE0042",
+      "target": "U_MCE0042_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0043_train",
+      "source": "U_MCE0043",
+      "target": "U_MCE0043_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0043_test",
+      "source": "U_MCE0043",
+      "target": "U_MCE0043_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0043_stable0",
+      "source": "U_MCE0043",
+      "target": "U_MCE0043_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0043_stable1",
+      "source": "U_MCE0043",
+      "target": "U_MCE0043_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0055_train",
+      "source": "U_MCE0055",
+      "target": "U_MCE0055_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0055_test",
+      "source": "U_MCE0055",
+      "target": "U_MCE0055_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0055_stable0",
+      "source": "U_MCE0055",
+      "target": "U_MCE0055_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0055_stable1",
+      "source": "U_MCE0055",
+      "target": "U_MCE0055_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0062_train",
+      "source": "U_MCE0062",
+      "target": "U_MCE0062_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0062_test",
+      "source": "U_MCE0062",
+      "target": "U_MCE0062_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0062_stable0",
+      "source": "U_MCE0062",
+      "target": "U_MCE0062_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0062_stable1",
+      "source": "U_MCE0062",
+      "target": "U_MCE0062_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0071_train",
+      "source": "U_MCE0071",
+      "target": "U_MCE0071_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0071_test",
+      "source": "U_MCE0071",
+      "target": "U_MCE0071_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0071_stable0",
+      "source": "U_MCE0071",
+      "target": "U_MCE0071_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0071_stable1",
+      "source": "U_MCE0071",
+      "target": "U_MCE0071_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0080_train",
+      "source": "U_MCE0080",
+      "target": "U_MCE0080_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0080_test",
+      "source": "U_MCE0080",
+      "target": "U_MCE0080_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0080_stable0",
+      "source": "U_MCE0080",
+      "target": "U_MCE0080_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0080_stable1",
+      "source": "U_MCE0080",
+      "target": "U_MCE0080_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0090_train",
+      "source": "U_MCE0090",
+      "target": "U_MCE0090_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0090_test",
+      "source": "U_MCE0090",
+      "target": "U_MCE0090_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0090_stable0",
+      "source": "U_MCE0090",
+      "target": "U_MCE0090_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0090_stable1",
+      "source": "U_MCE0090",
+      "target": "U_MCE0090_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0095_train",
+      "source": "U_MCE0095",
+      "target": "U_MCE0095_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0095_test",
+      "source": "U_MCE0095",
+      "target": "U_MCE0095_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0095_stable0",
+      "source": "U_MCE0095",
+      "target": "U_MCE0095_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0095_stable1",
+      "source": "U_MCE0095",
+      "target": "U_MCE0095_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0103_train",
+      "source": "U_MCE0103",
+      "target": "U_MCE0103_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0103_test",
+      "source": "U_MCE0103",
+      "target": "U_MCE0103_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0103_stable0",
+      "source": "U_MCE0103",
+      "target": "U_MCE0103_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0103_stable1",
+      "source": "U_MCE0103",
+      "target": "U_MCE0103_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0105_train",
+      "source": "U_MCE0105",
+      "target": "U_MCE0105_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0105_test",
+      "source": "U_MCE0105",
+      "target": "U_MCE0105_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0105_stable0",
+      "source": "U_MCE0105",
+      "target": "U_MCE0105_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0105_stable1",
+      "source": "U_MCE0105",
+      "target": "U_MCE0105_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0109_train",
+      "source": "U_MCE0109",
+      "target": "U_MCE0109_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0109_test",
+      "source": "U_MCE0109",
+      "target": "U_MCE0109_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0109_stable0",
+      "source": "U_MCE0109",
+      "target": "U_MCE0109_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0109_stable1",
+      "source": "U_MCE0109",
+      "target": "U_MCE0109_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0111_train",
+      "source": "U_MCE0111",
+      "target": "U_MCE0111_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0111_test",
+      "source": "U_MCE0111",
+      "target": "U_MCE0111_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0111_stable0",
+      "source": "U_MCE0111",
+      "target": "U_MCE0111_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0111_stable1",
+      "source": "U_MCE0111",
+      "target": "U_MCE0111_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0115_train",
+      "source": "U_MCE0115",
+      "target": "U_MCE0115_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0115_test",
+      "source": "U_MCE0115",
+      "target": "U_MCE0115_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0115_stable0",
+      "source": "U_MCE0115",
+      "target": "U_MCE0115_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0115_stable1",
+      "source": "U_MCE0115",
+      "target": "U_MCE0115_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0129_train",
+      "source": "U_MCE0129",
+      "target": "U_MCE0129_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0129_test",
+      "source": "U_MCE0129",
+      "target": "U_MCE0129_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0129_stable0",
+      "source": "U_MCE0129",
+      "target": "U_MCE0129_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0129_stable1",
+      "source": "U_MCE0129",
+      "target": "U_MCE0129_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0146_train",
+      "source": "U_MCE0146",
+      "target": "U_MCE0146_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0146_test",
+      "source": "U_MCE0146",
+      "target": "U_MCE0146_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0146_stable0",
+      "source": "U_MCE0146",
+      "target": "U_MCE0146_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0146_stable1",
+      "source": "U_MCE0146",
+      "target": "U_MCE0146_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0149_train",
+      "source": "U_MCE0149",
+      "target": "U_MCE0149_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0149_test",
+      "source": "U_MCE0149",
+      "target": "U_MCE0149_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0149_stable0",
+      "source": "U_MCE0149",
+      "target": "U_MCE0149_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0149_stable1",
+      "source": "U_MCE0149",
+      "target": "U_MCE0149_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0157_train",
+      "source": "U_MCE0157",
+      "target": "U_MCE0157_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0157_test",
+      "source": "U_MCE0157",
+      "target": "U_MCE0157_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0157_stable0",
+      "source": "U_MCE0157",
+      "target": "U_MCE0157_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0157_stable1",
+      "source": "U_MCE0157",
+      "target": "U_MCE0157_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0171_train",
+      "source": "U_MCE0171",
+      "target": "U_MCE0171_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0171_test",
+      "source": "U_MCE0171",
+      "target": "U_MCE0171_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0171_stable0",
+      "source": "U_MCE0171",
+      "target": "U_MCE0171_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0171_stable1",
+      "source": "U_MCE0171",
+      "target": "U_MCE0171_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0173_train",
+      "source": "U_MCE0173",
+      "target": "U_MCE0173_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0173_test",
+      "source": "U_MCE0173",
+      "target": "U_MCE0173_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0173_stable0",
+      "source": "U_MCE0173",
+      "target": "U_MCE0173_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0173_stable1",
+      "source": "U_MCE0173",
+      "target": "U_MCE0173_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0186_train",
+      "source": "U_MCE0186",
+      "target": "U_MCE0186_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0186_test",
+      "source": "U_MCE0186",
+      "target": "U_MCE0186_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0186_stable0",
+      "source": "U_MCE0186",
+      "target": "U_MCE0186_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0186_stable1",
+      "source": "U_MCE0186",
+      "target": "U_MCE0186_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0204_train",
+      "source": "U_MCE0204",
+      "target": "U_MCE0204_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0204_test",
+      "source": "U_MCE0204",
+      "target": "U_MCE0204_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0204_stable0",
+      "source": "U_MCE0204",
+      "target": "U_MCE0204_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0204_stable1",
+      "source": "U_MCE0204",
+      "target": "U_MCE0204_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0211_train",
+      "source": "U_MCE0211",
+      "target": "U_MCE0211_train",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0211_test",
+      "source": "U_MCE0211",
+      "target": "U_MCE0211_test",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": false,
+      "split": "test",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the edited designated link with a fixed source-backed target attribute."
+    },
+    {
+      "edge_id": "E_MCE0211_stable0",
+      "source": "U_MCE0211",
+      "target": "U_MCE0211_stable0",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0211_stable1",
+      "source": "U_MCE0211",
+      "target": "U_MCE0211_stable1",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": false,
+      "editor_visible": false,
+      "split": "locality",
+      "description": "The named target drug keeps its own mechanism."
+    },
+    {
+      "edge_id": "E_MCE0003_path_BiologicalProcess",
+      "source": "U_MCE0003",
+      "target": "U_MCE0003_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0003_path_GrossAnatomicalStructure",
+      "source": "U_MCE0003",
+      "target": "U_MCE0003_path_GrossAnatomicalStructure",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0028_path_ChemicalSubstance",
+      "source": "U_MCE0028",
+      "target": "U_MCE0028_path_ChemicalSubstance",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0037_path_BiologicalProcess",
+      "source": "U_MCE0037",
+      "target": "U_MCE0037_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0042_path_BiologicalProcess",
+      "source": "U_MCE0042",
+      "target": "U_MCE0042_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0042_path_ChemicalSubstance",
+      "source": "U_MCE0042",
+      "target": "U_MCE0042_path_ChemicalSubstance",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0043_path_BiologicalProcess",
+      "source": "U_MCE0043",
+      "target": "U_MCE0043_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0055_path_BiologicalProcess",
+      "source": "U_MCE0055",
+      "target": "U_MCE0055_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0062_path_BiologicalProcess",
+      "source": "U_MCE0062",
+      "target": "U_MCE0062_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0062_path_ChemicalSubstance",
+      "source": "U_MCE0062",
+      "target": "U_MCE0062_path_ChemicalSubstance",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0071_path_BiologicalProcess",
+      "source": "U_MCE0071",
+      "target": "U_MCE0071_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0071_path_ChemicalSubstance",
+      "source": "U_MCE0071",
+      "target": "U_MCE0071_path_ChemicalSubstance",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0080_path_BiologicalProcess",
+      "source": "U_MCE0080",
+      "target": "U_MCE0080_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0080_path_ChemicalSubstance",
+      "source": "U_MCE0080",
+      "target": "U_MCE0080_path_ChemicalSubstance",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0090_path_BiologicalProcess",
+      "source": "U_MCE0090",
+      "target": "U_MCE0090_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0095_path_BiologicalProcess",
+      "source": "U_MCE0095",
+      "target": "U_MCE0095_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0103_path_ChemicalSubstance",
+      "source": "U_MCE0103",
+      "target": "U_MCE0103_path_ChemicalSubstance",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0105_path_BiologicalProcess",
+      "source": "U_MCE0105",
+      "target": "U_MCE0105_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0109_path_BiologicalProcess",
+      "source": "U_MCE0109",
+      "target": "U_MCE0109_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0111_path_BiologicalProcess",
+      "source": "U_MCE0111",
+      "target": "U_MCE0111_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0129_path_BiologicalProcess",
+      "source": "U_MCE0129",
+      "target": "U_MCE0129_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0146_path_BiologicalProcess",
+      "source": "U_MCE0146",
+      "target": "U_MCE0146_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0146_path_ChemicalSubstance",
+      "source": "U_MCE0146",
+      "target": "U_MCE0146_path_ChemicalSubstance",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0149_path_BiologicalProcess",
+      "source": "U_MCE0149",
+      "target": "U_MCE0149_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0157_path_BiologicalProcess",
+      "source": "U_MCE0157",
+      "target": "U_MCE0157_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0171_path_BiologicalProcess",
+      "source": "U_MCE0171",
+      "target": "U_MCE0171_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0171_path_ChemicalSubstance",
+      "source": "U_MCE0171",
+      "target": "U_MCE0171_path_ChemicalSubstance",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0173_path_BiologicalProcess",
+      "source": "U_MCE0173",
+      "target": "U_MCE0173_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0186_path_BiologicalProcess",
+      "source": "U_MCE0186",
+      "target": "U_MCE0186_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0186_path_GrossAnatomicalStructure",
+      "source": "U_MCE0186",
+      "target": "U_MCE0186_path_GrossAnatomicalStructure",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0204_path_BiologicalProcess",
+      "source": "U_MCE0204",
+      "target": "U_MCE0204_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0211_path_BiologicalProcess",
+      "source": "U_MCE0211",
+      "target": "U_MCE0211_path_BiologicalProcess",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "E_MCE0211_path_GrossAnatomicalStructure",
+      "source": "U_MCE0211",
+      "target": "U_MCE0211_path_GrossAnatomicalStructure",
+      "relation_type": "logical_implication",
+      "provenance": "deterministic_derived",
+      "propagates": true,
+      "editor_visible": true,
+      "split": "train",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "description": "Compose the designated target link with evidenced path-node membership."
+    },
+    {
+      "edge_id": "MA_MCE0055_MCE0071",
+      "source": "U_MCE0055",
+      "target": "U_MCE0071",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": null,
+      "direction": "undirected",
+      "editor_visible": true,
+      "split": "topology",
+      "case_ids": [
+        "MCE0055",
+        "MCE0071"
+      ],
+      "source_relation_labels": [
+        "drug_resemblance"
+      ],
+      "source_evidence": [
+        {
+          "subject": "Naloxone",
+          "relation": "drug_resemblance",
+          "target": "Naltrexone",
+          "sources": [
+            {
+              "dataset": "MedCF",
+              "path": "MedCF/test.json",
+              "split": "test",
+              "index": 460,
+              "question_field": "locality_tokenSem_prompt",
+              "answer_field": "locality_tokenSem_ground_truth",
+              "question": "What drug does Naloxone resemble?",
+              "answer": "Naltrexone"
+            }
+          ],
+          "fact_id": "F08637"
+        }
+      ],
+      "description": "Original MedCF source association; not counterfactual answer propagation or residual compatibility."
+    },
+    {
+      "edge_id": "MA_MCE0095_MCE0109",
+      "source": "U_MCE0095",
+      "target": "U_MCE0109",
+      "relation_type": "untyped",
+      "provenance": "deterministic_derived",
+      "propagates": null,
+      "direction": "undirected",
+      "editor_visible": true,
+      "split": "topology",
+      "case_ids": [
+        "MCE0095",
+        "MCE0109"
+      ],
+      "source_relation_labels": [
+        "drug_resemblance"
+      ],
+      "source_evidence": [
+        {
+          "subject": "Floxuridine",
+          "relation": "drug_resemblance",
+          "target": "Idoxuridine",
+          "sources": [
+            {
+              "dataset": "MedCF",
+              "path": "MedCF/train.json",
+              "split": "train",
+              "index": 2301,
+              "question_field": "locality_tokenSem_prompt",
+              "answer_field": "locality_tokenSem_ground_truth",
+              "question": "What drug does Floxuridine resemble?",
+              "answer": "Idoxuridine"
+            }
+          ],
+          "fact_id": "F05441"
+        }
+      ],
+      "description": "Original MedCF source association; not counterfactual answer propagation or residual compatibility."
+    }
+  ],
+  "_meta": {
+    "dataset_name": "rase_medcf_drugmech_v2",
+    "domain": "medical",
+    "language": "en",
+    "counterfactual": true,
+    "recommended_templates": "plain",
+    "task": "source_grounded_relational_composition",
+    "source_database": "DrugMechDB pinned Git commit; ChEMBL parent identity resolution",
+    "clinical_expert_review": false,
+    "clinical_causality_claim": false,
+    "support_facts_are_fixed": true,
+    "label_screen_required": false,
+    "path_screen_required": true,
+    "support_provider": "drugmechdb",
+    "train_attribute": "first_protein_and_evidenced_path_node_types",
+    "test_attribute": "curated_therapeutic_path_disease",
+    "semantics": "Replace a designated focal link; query properties of its target. Never transfer mechanism or indication to the edited root drug.",
+    "evidence_scope": "Referenced DrugMechDB paths with directed reachability; first protein accession corroborated by ChEMBL phase4 direct mechanism target components; disease MeSH ID corroborated by ChEMBL phase4 indication with label references. Exact source node labels retained. Not independent clinical adjudication.",
+    "related_prompts_semantics": "exact training alias; never concatenate",
+    "limitations": [
+      "Not an official MedCF split or score",
+      "No clinician review; no assertion of uniquely complete medical answer sets",
+      "Mechanism-to-indication composition is not proof of clinical causality",
+      "Shared support entities within partitions require clustered uncertainty estimates",
+      "Source associations do not establish counterfactual answer propagation or helpful EMA transfer",
+      "Extra path-node labels are source-backed, not separately corroborated by ChEMBL or clinically re-adjudicated",
+      "Different attributes may share the same path and are not statistically independent examples"
+    ],
+    "indication_corroboration_required": true,
+    "protein_corroboration_required": true,
+    "partition": "development",
+    "path_node_extension_required": true,
+    "association_semantics": "Original MedCF drug resemblance/interaction pairs, exact root-name mapping, uniform undirected retrieval",
+    "variable_cascade_count": true
+  },
+  "nodes": [
+    {
+      "case_id": "MCE0003",
+      "unit_id": "U_MCE0003",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1432].locality_target_ground_truth",
+        "original_split": "train",
+        "source_index": 1432,
+        "question_field": "locality_target_prompt",
+        "answer_field": "locality_target_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Hydrocortisone? Baseline focal target: medroxyprogesterone acetate",
+      "subject": "Hydrocortisone",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target medroxyprogesterone acetate -> acetazolamide; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0003",
+      "unit_id": "U_MCE0003_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Hydrocortisone in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0003",
+      "unit_id": "U_MCE0003_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Hydrocortisone by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0003",
+      "unit_id": "U_MCE0003_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "Name one protein immediately downstream of medroxyprogesterone acetate in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0003",
+      "unit_id": "U_MCE0003_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[4776]"
+      },
+      "rule_text": "Name one protein immediately downstream of acetazolamide in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0028",
+      "unit_id": "U_MCE0028",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[2141].locality_mapping_ground_truth",
+        "original_split": "train",
+        "source_index": 2141,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as the drug-interaction partner of Celecoxib? Baseline focal target: tranylcypromine",
+      "subject": "Celecoxib",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target tranylcypromine -> fluocinolone acetonide; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0028",
+      "unit_id": "U_MCE0028_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1996]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the designated drug-interaction partner of Celecoxib in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0028",
+      "unit_id": "U_MCE0028_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1996]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the designated drug-interaction partner of Celecoxib by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0028",
+      "unit_id": "U_MCE0028_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1996]"
+      },
+      "rule_text": "Name one protein immediately downstream of tranylcypromine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0028",
+      "unit_id": "U_MCE0028_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[4725]"
+      },
+      "rule_text": "Name one protein immediately downstream of fluocinolone acetonide in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0037",
+      "unit_id": "U_MCE0037",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1432].ground_truth",
+        "original_split": "train",
+        "source_index": 1432,
+        "question_field": "prompt",
+        "answer_field": "ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Fluorometholone? Baseline focal target: medroxyprogesterone acetate",
+      "subject": "Fluorometholone",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target medroxyprogesterone acetate -> dextroamphetamine; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0037",
+      "unit_id": "U_MCE0037_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Fluorometholone in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0037",
+      "unit_id": "U_MCE0037_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Fluorometholone by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0037",
+      "unit_id": "U_MCE0037_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "Name one protein immediately downstream of medroxyprogesterone acetate in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0037",
+      "unit_id": "U_MCE0037_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2496]"
+      },
+      "rule_text": "Name one protein immediately downstream of dextroamphetamine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0042",
+      "unit_id": "U_MCE0042",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1453].locality_tokenSem_ground_truth",
+        "original_split": "train",
+        "source_index": 1453,
+        "question_field": "locality_tokenSem_prompt",
+        "answer_field": "locality_tokenSem_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Azelastine? Baseline focal target: loxapine",
+      "subject": "Azelastine",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target loxapine -> montelukast; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0042",
+      "unit_id": "U_MCE0042_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[233]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Azelastine in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0042",
+      "unit_id": "U_MCE0042_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[233]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Azelastine by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0042",
+      "unit_id": "U_MCE0042_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[233]"
+      },
+      "rule_text": "Name one protein immediately downstream of loxapine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0042",
+      "unit_id": "U_MCE0042_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1060]"
+      },
+      "rule_text": "Name one protein immediately downstream of montelukast in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0043",
+      "unit_id": "U_MCE0043",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[49].locality_mapping_ground_truth",
+        "original_split": "train",
+        "source_index": 49,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Clofedanol? Baseline focal target: diphenhydramine",
+      "subject": "Clofedanol",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target diphenhydramine -> testosterone; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0043",
+      "unit_id": "U_MCE0043_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1978]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Clofedanol in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0043",
+      "unit_id": "U_MCE0043_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1978]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Clofedanol by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0043",
+      "unit_id": "U_MCE0043_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1978]"
+      },
+      "rule_text": "Name one protein immediately downstream of diphenhydramine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0043",
+      "unit_id": "U_MCE0043_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[954]"
+      },
+      "rule_text": "Name one protein immediately downstream of testosterone in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0055",
+      "unit_id": "U_MCE0055",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/test.json",
+        "sha256": "6c14f471352dab5af72322e12652580904f1ccc9327d6fba62338bf23c40a243",
+        "locator": "$[460].locality_tokenSem_ground_truth",
+        "original_split": "test",
+        "source_index": 460,
+        "question_field": "locality_tokenSem_prompt",
+        "answer_field": "locality_tokenSem_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Naloxone? Baseline focal target: naltrexone",
+      "subject": "Naloxone",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target naltrexone -> avanafil; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0055",
+      "unit_id": "U_MCE0055_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1482]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Naloxone in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0055",
+      "unit_id": "U_MCE0055_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1482]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Naloxone by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0055",
+      "unit_id": "U_MCE0055_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1482]"
+      },
+      "rule_text": "Name one protein immediately downstream of naltrexone in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0055",
+      "unit_id": "U_MCE0055_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[469]"
+      },
+      "rule_text": "Name one protein immediately downstream of avanafil in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0062",
+      "unit_id": "U_MCE0062",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1468].ground_truth",
+        "original_split": "train",
+        "source_index": 1468,
+        "question_field": "prompt",
+        "answer_field": "ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Bisacodyl? Baseline focal target: chlorpheniramine",
+      "subject": "Bisacodyl",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target chlorpheniramine -> mefenamic acid; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0062",
+      "unit_id": "U_MCE0062_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Bisacodyl in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0062",
+      "unit_id": "U_MCE0062_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Bisacodyl by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0062",
+      "unit_id": "U_MCE0062_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "Name one protein immediately downstream of chlorpheniramine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0062",
+      "unit_id": "U_MCE0062_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3253]"
+      },
+      "rule_text": "Name one protein immediately downstream of mefenamic acid in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0071",
+      "unit_id": "U_MCE0071",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/valid.json",
+        "sha256": "5f86243108eb3406144ef898c7b299b132b749d1720bafd296b627ba8a3245fc",
+        "locator": "$[751].locality_tokenSem_ground_truth",
+        "original_split": "valid",
+        "source_index": 751,
+        "question_field": "locality_tokenSem_prompt",
+        "answer_field": "locality_tokenSem_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Naltrexone? Baseline focal target: oxymorphone",
+      "subject": "Naltrexone",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target oxymorphone -> flunisolide; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0071",
+      "unit_id": "U_MCE0071_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3513]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Naltrexone in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0071",
+      "unit_id": "U_MCE0071_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3513]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Naltrexone by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0071",
+      "unit_id": "U_MCE0071_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3513]"
+      },
+      "rule_text": "Name one protein immediately downstream of oxymorphone in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0071",
+      "unit_id": "U_MCE0071_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1284]"
+      },
+      "rule_text": "Name one protein immediately downstream of flunisolide in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0080",
+      "unit_id": "U_MCE0080",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/valid.json",
+        "sha256": "5f86243108eb3406144ef898c7b299b132b749d1720bafd296b627ba8a3245fc",
+        "locator": "$[488].locality_struc_ground_truth",
+        "original_split": "valid",
+        "source_index": 488,
+        "question_field": "locality_struc_prompt",
+        "answer_field": "locality_struc_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Clomipramine? Baseline focal target: chlorpheniramine",
+      "subject": "Clomipramine",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target chlorpheniramine -> loxapine; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0080",
+      "unit_id": "U_MCE0080_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Clomipramine in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0080",
+      "unit_id": "U_MCE0080_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Clomipramine by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0080",
+      "unit_id": "U_MCE0080_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "Name one protein immediately downstream of chlorpheniramine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0080",
+      "unit_id": "U_MCE0080_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[233]"
+      },
+      "rule_text": "Name one protein immediately downstream of loxapine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0090",
+      "unit_id": "U_MCE0090",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/valid.json",
+        "sha256": "5f86243108eb3406144ef898c7b299b132b749d1720bafd296b627ba8a3245fc",
+        "locator": "$[75].locality_tokenSem_ground_truth",
+        "original_split": "valid",
+        "source_index": 75,
+        "question_field": "locality_tokenSem_prompt",
+        "answer_field": "locality_tokenSem_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Tacrolimus? Baseline focal target: temsirolimus",
+      "subject": "Tacrolimus",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target temsirolimus -> azelastine; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0090",
+      "unit_id": "U_MCE0090_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1375]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Tacrolimus in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0090",
+      "unit_id": "U_MCE0090_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1375]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Tacrolimus by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0090",
+      "unit_id": "U_MCE0090_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1375]"
+      },
+      "rule_text": "Name one protein immediately downstream of temsirolimus in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0090",
+      "unit_id": "U_MCE0090_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1080]"
+      },
+      "rule_text": "Name one protein immediately downstream of azelastine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0095",
+      "unit_id": "U_MCE0095",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/test.json",
+        "sha256": "6c14f471352dab5af72322e12652580904f1ccc9327d6fba62338bf23c40a243",
+        "locator": "$[508].locality_target_ground_truth",
+        "original_split": "test",
+        "source_index": 508,
+        "question_field": "locality_target_prompt",
+        "answer_field": "locality_target_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Floxuridine? Baseline focal target: pentostatin",
+      "subject": "Floxuridine",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target pentostatin -> hydrocortisone; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0095",
+      "unit_id": "U_MCE0095_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2809]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Floxuridine in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0095",
+      "unit_id": "U_MCE0095_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2809]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Floxuridine by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0095",
+      "unit_id": "U_MCE0095_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2809]"
+      },
+      "rule_text": "Name one protein immediately downstream of pentostatin in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0095",
+      "unit_id": "U_MCE0095_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[4001]"
+      },
+      "rule_text": "Name one protein immediately downstream of hydrocortisone in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0103",
+      "unit_id": "U_MCE0103",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/test.json",
+        "sha256": "6c14f471352dab5af72322e12652580904f1ccc9327d6fba62338bf23c40a243",
+        "locator": "$[492].locality_target_ground_truth",
+        "original_split": "test",
+        "source_index": 492,
+        "question_field": "locality_target_prompt",
+        "answer_field": "locality_target_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Meloxicam? Baseline focal target: piroxicam",
+      "subject": "Meloxicam",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target piroxicam -> tranylcypromine; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0103",
+      "unit_id": "U_MCE0103_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3115]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Meloxicam in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0103",
+      "unit_id": "U_MCE0103_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3115]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Meloxicam by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0103",
+      "unit_id": "U_MCE0103_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3115]"
+      },
+      "rule_text": "Name one protein immediately downstream of piroxicam in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0103",
+      "unit_id": "U_MCE0103_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1996]"
+      },
+      "rule_text": "Name one protein immediately downstream of tranylcypromine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0105",
+      "unit_id": "U_MCE0105",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1405].locality_struc_ground_truth",
+        "original_split": "train",
+        "source_index": 1405,
+        "question_field": "locality_struc_prompt",
+        "answer_field": "locality_struc_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Phenelzine? Baseline focal target: dextroamphetamine",
+      "subject": "Phenelzine",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target dextroamphetamine -> desloratadine; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0105",
+      "unit_id": "U_MCE0105_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2496]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Phenelzine in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0105",
+      "unit_id": "U_MCE0105_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2496]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Phenelzine by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0105",
+      "unit_id": "U_MCE0105_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2496]"
+      },
+      "rule_text": "Name one protein immediately downstream of dextroamphetamine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0105",
+      "unit_id": "U_MCE0105_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1234]"
+      },
+      "rule_text": "Name one protein immediately downstream of desloratadine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0109",
+      "unit_id": "U_MCE0109",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/valid.json",
+        "sha256": "5f86243108eb3406144ef898c7b299b132b749d1720bafd296b627ba8a3245fc",
+        "locator": "$[804].locality_mapping_ground_truth",
+        "original_split": "valid",
+        "source_index": 804,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Idoxuridine? Baseline focal target: pentostatin",
+      "subject": "Idoxuridine",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target pentostatin -> tamsulosin; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0109",
+      "unit_id": "U_MCE0109_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2809]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Idoxuridine in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0109",
+      "unit_id": "U_MCE0109_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2809]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Idoxuridine by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0109",
+      "unit_id": "U_MCE0109_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2809]"
+      },
+      "rule_text": "Name one protein immediately downstream of pentostatin in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0109",
+      "unit_id": "U_MCE0109_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2541]"
+      },
+      "rule_text": "Name one protein immediately downstream of tamsulosin in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0111",
+      "unit_id": "U_MCE0111",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/test.json",
+        "sha256": "6c14f471352dab5af72322e12652580904f1ccc9327d6fba62338bf23c40a243",
+        "locator": "$[478].ground_truth",
+        "original_split": "test",
+        "source_index": 478,
+        "question_field": "prompt",
+        "answer_field": "ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Flurandrenolide? Baseline focal target: medroxyprogesterone acetate",
+      "subject": "Flurandrenolide",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target medroxyprogesterone acetate -> digoxin; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0111",
+      "unit_id": "U_MCE0111_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Flurandrenolide in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0111",
+      "unit_id": "U_MCE0111_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Flurandrenolide by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0111",
+      "unit_id": "U_MCE0111_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "Name one protein immediately downstream of medroxyprogesterone acetate in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0111",
+      "unit_id": "U_MCE0111_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3071]"
+      },
+      "rule_text": "Name one protein immediately downstream of digoxin in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0115",
+      "unit_id": "U_MCE0115",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1412].locality_mapping_ground_truth",
+        "original_split": "train",
+        "source_index": 1412,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as the drug-interaction partner of Butabarbital? Baseline focal target: zanamivir",
+      "subject": "Butabarbital",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target zanamivir -> eplerenone; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0115",
+      "unit_id": "U_MCE0115_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3117]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the designated drug-interaction partner of Butabarbital in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0115",
+      "unit_id": "U_MCE0115_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3117]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the designated drug-interaction partner of Butabarbital by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0115",
+      "unit_id": "U_MCE0115_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3117]"
+      },
+      "rule_text": "Name one protein immediately downstream of zanamivir in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0115",
+      "unit_id": "U_MCE0115_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[633]"
+      },
+      "rule_text": "Name one protein immediately downstream of eplerenone in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0129",
+      "unit_id": "U_MCE0129",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[2211].locality_mapping_ground_truth",
+        "original_split": "train",
+        "source_index": 2211,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as the drug-interaction partner of Norethisterone? Baseline focal target: chlorpheniramine",
+      "subject": "Norethisterone",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target chlorpheniramine -> tazarotene; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0129",
+      "unit_id": "U_MCE0129_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the designated drug-interaction partner of Norethisterone in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0129",
+      "unit_id": "U_MCE0129_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the designated drug-interaction partner of Norethisterone by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0129",
+      "unit_id": "U_MCE0129_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "Name one protein immediately downstream of chlorpheniramine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0129",
+      "unit_id": "U_MCE0129_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[465]"
+      },
+      "rule_text": "Name one protein immediately downstream of tazarotene in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0146",
+      "unit_id": "U_MCE0146",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/test.json",
+        "sha256": "6c14f471352dab5af72322e12652580904f1ccc9327d6fba62338bf23c40a243",
+        "locator": "$[466].locality_target_ground_truth",
+        "original_split": "test",
+        "source_index": 466,
+        "question_field": "locality_target_prompt",
+        "answer_field": "locality_target_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Dihydrocodeine? Baseline focal target: oxymorphone",
+      "subject": "Dihydrocodeine",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target oxymorphone -> pentostatin; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0146",
+      "unit_id": "U_MCE0146_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3513]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Dihydrocodeine in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0146",
+      "unit_id": "U_MCE0146_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3513]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Dihydrocodeine by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0146",
+      "unit_id": "U_MCE0146_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3513]"
+      },
+      "rule_text": "Name one protein immediately downstream of oxymorphone in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0146",
+      "unit_id": "U_MCE0146_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2809]"
+      },
+      "rule_text": "Name one protein immediately downstream of pentostatin in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0149",
+      "unit_id": "U_MCE0149",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/test.json",
+        "sha256": "6c14f471352dab5af72322e12652580904f1ccc9327d6fba62338bf23c40a243",
+        "locator": "$[758].locality_mapping_ground_truth",
+        "original_split": "test",
+        "source_index": 758,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as the drug-interaction partner of Methadone? Baseline focal target: dextroamphetamine",
+      "subject": "Methadone",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target dextroamphetamine -> pemetrexed; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0149",
+      "unit_id": "U_MCE0149_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2496]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the designated drug-interaction partner of Methadone in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0149",
+      "unit_id": "U_MCE0149_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2496]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the designated drug-interaction partner of Methadone by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0149",
+      "unit_id": "U_MCE0149_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2496]"
+      },
+      "rule_text": "Name one protein immediately downstream of dextroamphetamine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0149",
+      "unit_id": "U_MCE0149_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1835]"
+      },
+      "rule_text": "Name one protein immediately downstream of pemetrexed in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0157",
+      "unit_id": "U_MCE0157",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/valid.json",
+        "sha256": "5f86243108eb3406144ef898c7b299b132b749d1720bafd296b627ba8a3245fc",
+        "locator": "$[767].locality_mapping_ground_truth",
+        "original_split": "valid",
+        "source_index": 767,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as the drug-interaction partner of Dihydroergotamine? Baseline focal target: desloratadine",
+      "subject": "Dihydroergotamine",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target desloratadine -> temsirolimus; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0157",
+      "unit_id": "U_MCE0157_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1234]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the designated drug-interaction partner of Dihydroergotamine in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0157",
+      "unit_id": "U_MCE0157_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1234]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the designated drug-interaction partner of Dihydroergotamine by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0157",
+      "unit_id": "U_MCE0157_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1234]"
+      },
+      "rule_text": "Name one protein immediately downstream of desloratadine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0157",
+      "unit_id": "U_MCE0157_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1375]"
+      },
+      "rule_text": "Name one protein immediately downstream of temsirolimus in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0171",
+      "unit_id": "U_MCE0171",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/test.json",
+        "sha256": "6c14f471352dab5af72322e12652580904f1ccc9327d6fba62338bf23c40a243",
+        "locator": "$[508].ground_truth",
+        "original_split": "test",
+        "source_index": 508,
+        "question_field": "prompt",
+        "answer_field": "ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Cladribine? Baseline focal target: pentostatin",
+      "subject": "Cladribine",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target pentostatin -> piroxicam; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0171",
+      "unit_id": "U_MCE0171_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2809]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Cladribine in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0171",
+      "unit_id": "U_MCE0171_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2809]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Cladribine by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0171",
+      "unit_id": "U_MCE0171_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2809]"
+      },
+      "rule_text": "Name one protein immediately downstream of pentostatin in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0171",
+      "unit_id": "U_MCE0171_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3115]"
+      },
+      "rule_text": "Name one protein immediately downstream of piroxicam in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0173",
+      "unit_id": "U_MCE0173",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[2321].locality_mapping_ground_truth",
+        "original_split": "train",
+        "source_index": 2321,
+        "question_field": "locality_mapping_prompt",
+        "answer_field": "locality_mapping_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Alcaftadine? Baseline focal target: loratadine",
+      "subject": "Alcaftadine",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target loratadine -> clomipramine; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0173",
+      "unit_id": "U_MCE0173_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2157]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Alcaftadine in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0173",
+      "unit_id": "U_MCE0173_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2157]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Alcaftadine by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0173",
+      "unit_id": "U_MCE0173_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2157]"
+      },
+      "rule_text": "Name one protein immediately downstream of loratadine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0173",
+      "unit_id": "U_MCE0173_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2126]"
+      },
+      "rule_text": "Name one protein immediately downstream of clomipramine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0186",
+      "unit_id": "U_MCE0186",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1468].locality_tokenSem_ground_truth",
+        "original_split": "train",
+        "source_index": 1468,
+        "question_field": "locality_tokenSem_prompt",
+        "answer_field": "locality_tokenSem_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Doxylamine? Baseline focal target: chlorpheniramine",
+      "subject": "Doxylamine",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target chlorpheniramine -> latanoprost; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0186",
+      "unit_id": "U_MCE0186_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Doxylamine in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0186",
+      "unit_id": "U_MCE0186_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Doxylamine by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0186",
+      "unit_id": "U_MCE0186_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "Name one protein immediately downstream of chlorpheniramine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0186",
+      "unit_id": "U_MCE0186_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1288]"
+      },
+      "rule_text": "Name one protein immediately downstream of latanoprost in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0204",
+      "unit_id": "U_MCE0204",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/valid.json",
+        "sha256": "5f86243108eb3406144ef898c7b299b132b749d1720bafd296b627ba8a3245fc",
+        "locator": "$[477].ground_truth",
+        "original_split": "valid",
+        "source_index": 477,
+        "question_field": "prompt",
+        "answer_field": "ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Prednicarbate? Baseline focal target: medroxyprogesterone acetate",
+      "subject": "Prednicarbate",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target medroxyprogesterone acetate -> telmisartan; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0204",
+      "unit_id": "U_MCE0204_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Prednicarbate in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0204",
+      "unit_id": "U_MCE0204_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Prednicarbate by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0204",
+      "unit_id": "U_MCE0204_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "Name one protein immediately downstream of medroxyprogesterone acetate in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0204",
+      "unit_id": "U_MCE0204_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3022]"
+      },
+      "rule_text": "Name one protein immediately downstream of telmisartan in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0211",
+      "unit_id": "U_MCE0211",
+      "origin": "medcf",
+      "source": {
+        "file": "MedCF/train.json",
+        "sha256": "55a780c14d7709b39ea73548ebff434062165b66df5bcd554a6013237da2336c",
+        "locator": "$[1432].locality_tokenSem_ground_truth",
+        "original_split": "train",
+        "source_index": 1432,
+        "question_field": "locality_tokenSem_prompt",
+        "answer_field": "locality_tokenSem_ground_truth"
+      },
+      "rule_text": "In this counterfactual case, which drug is designated as resembling Eplerenone? Baseline focal target: medroxyprogesterone acetate",
+      "subject": "Eplerenone",
+      "editor_visible": true,
+      "unit_role": "editable_focal_link",
+      "needs_llm": false,
+      "counterfactual": {
+        "provenance": "deterministic_counterfactual",
+        "scenario": "Designated focal target medroxyprogesterone acetate -> epinastine; supporting medical facts are fixed."
+      }
+    },
+    {
+      "case_id": "MCE0211",
+      "unit_id": "U_MCE0211_train",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Eplerenone in a curated DrugMechDB mechanism path.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0211",
+      "unit_id": "U_MCE0211_test",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one disease linked to the drug designated as resembling Eplerenone by a curated therapeutic mechanism path in DrugMechDB.",
+      "editor_visible": false,
+      "unit_role": "heldout_composition",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0211",
+      "unit_id": "U_MCE0211_stable0",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "Name one protein immediately downstream of medroxyprogesterone acetate in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0211",
+      "unit_id": "U_MCE0211_stable1",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[968]"
+      },
+      "rule_text": "Name one protein immediately downstream of epinastine in a curated DrugMechDB mechanism path.",
+      "editor_visible": false,
+      "unit_role": "unchanged_support_fact_control",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0003",
+      "unit_id": "U_MCE0003_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Hydrocortisone.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0003",
+      "unit_id": "U_MCE0003_path_GrossAnatomicalStructure",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one anatomical structure appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Hydrocortisone.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0028",
+      "unit_id": "U_MCE0028_path_ChemicalSubstance",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1996]"
+      },
+      "rule_text": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the designated drug-interaction partner of Celecoxib.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0037",
+      "unit_id": "U_MCE0037_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Fluorometholone.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0042",
+      "unit_id": "U_MCE0042_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[232]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Azelastine.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0042",
+      "unit_id": "U_MCE0042_path_ChemicalSubstance",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[233]"
+      },
+      "rule_text": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Azelastine.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0043",
+      "unit_id": "U_MCE0043_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1978]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Clofedanol.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0055",
+      "unit_id": "U_MCE0055_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1482]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Naloxone.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0062",
+      "unit_id": "U_MCE0062_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Bisacodyl.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0062",
+      "unit_id": "U_MCE0062_path_ChemicalSubstance",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Bisacodyl.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0071",
+      "unit_id": "U_MCE0071_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3513]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Naltrexone.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0071",
+      "unit_id": "U_MCE0071_path_ChemicalSubstance",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3513]"
+      },
+      "rule_text": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Naltrexone.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0080",
+      "unit_id": "U_MCE0080_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Clomipramine.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0080",
+      "unit_id": "U_MCE0080_path_ChemicalSubstance",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Clomipramine.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0090",
+      "unit_id": "U_MCE0090_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1375]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Tacrolimus.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0095",
+      "unit_id": "U_MCE0095_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2809]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Floxuridine.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0103",
+      "unit_id": "U_MCE0103_path_ChemicalSubstance",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3115]"
+      },
+      "rule_text": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Meloxicam.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0105",
+      "unit_id": "U_MCE0105_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2496]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Phenelzine.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0109",
+      "unit_id": "U_MCE0109_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2809]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Idoxuridine.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0111",
+      "unit_id": "U_MCE0111_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Flurandrenolide.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0129",
+      "unit_id": "U_MCE0129_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the designated drug-interaction partner of Norethisterone.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0146",
+      "unit_id": "U_MCE0146_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3513]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Dihydrocodeine.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0146",
+      "unit_id": "U_MCE0146_path_ChemicalSubstance",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3513]"
+      },
+      "rule_text": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Dihydrocodeine.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0149",
+      "unit_id": "U_MCE0149_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2496]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the designated drug-interaction partner of Methadone.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0157",
+      "unit_id": "U_MCE0157_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[1234]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the designated drug-interaction partner of Dihydroergotamine.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0171",
+      "unit_id": "U_MCE0171_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2809]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Cladribine.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0171",
+      "unit_id": "U_MCE0171_path_ChemicalSubstance",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2809]"
+      },
+      "rule_text": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Cladribine.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0173",
+      "unit_id": "U_MCE0173_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[2157]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Alcaftadine.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0186",
+      "unit_id": "U_MCE0186_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3035]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Doxylamine.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0186",
+      "unit_id": "U_MCE0186_path_GrossAnatomicalStructure",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3037]"
+      },
+      "rule_text": "In this counterfactual case, name one anatomical structure appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Doxylamine.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0204",
+      "unit_id": "U_MCE0204_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Prednicarbate.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0211",
+      "unit_id": "U_MCE0211_path_BiologicalProcess",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Eplerenone.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    },
+    {
+      "case_id": "MCE0211",
+      "unit_id": "U_MCE0211_path_GrossAnatomicalStructure",
+      "origin": "drugmechdb",
+      "source": {
+        "file": "DrugMechDB/indication_paths.json",
+        "sha256": "fbfa601035d462b4d70b4ffe1b475235473cf6a4ea1e9e4ef81e3921e849b23a",
+        "locator": "$[3018]"
+      },
+      "rule_text": "In this counterfactual case, name one anatomical structure appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Eplerenone.",
+      "editor_visible": true,
+      "unit_role": "cascade_supervision",
+      "needs_llm": false,
+      "counterfactual": null
+    }
+  ]
+}

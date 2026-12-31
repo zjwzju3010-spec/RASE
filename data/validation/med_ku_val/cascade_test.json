@@ -1,0 +1,845 @@
+{
+  "pairs": [
+    {
+      "case_id": "MCE0003",
+      "edge_id": "E_MCE0003_test",
+      "neighbor_unit": "U_MCE0003_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Hydrocortisone by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Hydrocortisone",
+      "target_old": "Endometriosis",
+      "target_new": "Angle-closure glaucoma",
+      "accepted_target_old": [
+        "Endometriosis"
+      ],
+      "accepted_target_new": [
+        "Angle-closure glaucoma",
+        "Anoxia due to high altitude",
+        "Edema"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03018I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM04776I",
+        "DM04777I",
+        "DM04775I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0003_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0028",
+      "edge_id": "E_MCE0028_test",
+      "neighbor_unit": "U_MCE0028_test",
+      "prompt": "In this counterfactual case, name one disease linked to the designated drug-interaction partner of Celecoxib by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Celecoxib",
+      "target_old": "Major depressive disorder",
+      "target_new": "Atopic dermatitis",
+      "accepted_target_old": [
+        "Major depressive disorder"
+      ],
+      "accepted_target_new": [
+        "Atopic dermatitis",
+        "Chloasma",
+        "Seborrheic dermatitis"
+      ],
+      "accepted_old_fact_ids": [
+        "DM01996I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM04725I",
+        "DM04730I",
+        "DM04722I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0028_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0037",
+      "edge_id": "E_MCE0037_test",
+      "neighbor_unit": "U_MCE0037_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Fluorometholone by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Fluorometholone",
+      "target_old": "Endometriosis",
+      "target_new": "Attention deficit hyperactivity disorder",
+      "accepted_target_old": [
+        "Endometriosis"
+      ],
+      "accepted_target_new": [
+        "Attention deficit hyperactivity disorder",
+        "Narcolepsy"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03018I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM02496I",
+        "DM02495I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0037_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0042",
+      "edge_id": "E_MCE0042_test",
+      "neighbor_unit": "U_MCE0042_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Azelastine by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Azelastine",
+      "target_old": "Bipolar disorder",
+      "target_new": "Allergic rhinitis",
+      "accepted_target_old": [
+        "Bipolar disorder",
+        "Schizophrenia"
+      ],
+      "accepted_target_new": [
+        "Allergic rhinitis"
+      ],
+      "accepted_old_fact_ids": [
+        "DM00233I",
+        "DM00232I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01060I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0042_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0043",
+      "edge_id": "E_MCE0043_test",
+      "neighbor_unit": "U_MCE0043_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Clofedanol by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Clofedanol",
+      "target_old": "Rhinitis, Allergic, Seasonal",
+      "target_new": "Klinefelter's syndrome, XXY",
+      "accepted_target_old": [
+        "Rhinitis, Allergic, Seasonal"
+      ],
+      "accepted_target_new": [
+        "Klinefelter's syndrome, XXY"
+      ],
+      "accepted_old_fact_ids": [
+        "DM01978I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM00954I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0043_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0055",
+      "edge_id": "E_MCE0055_test",
+      "neighbor_unit": "U_MCE0055_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Naloxone by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Naloxone",
+      "target_old": "Alcoholism",
+      "target_new": "Erectile Dysfunction",
+      "accepted_target_old": [
+        "Alcoholism"
+      ],
+      "accepted_target_new": [
+        "Erectile Dysfunction"
+      ],
+      "accepted_old_fact_ids": [
+        "DM01482I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM00469I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0055_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0062",
+      "edge_id": "E_MCE0062_test",
+      "neighbor_unit": "U_MCE0062_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Bisacodyl by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Bisacodyl",
+      "target_old": "Common cold",
+      "target_new": "Dysmenorrhea",
+      "accepted_target_old": [
+        "Common cold",
+        "Seasonal allergic rhinitis"
+      ],
+      "accepted_target_new": [
+        "Dysmenorrhea"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03035I",
+        "DM03037I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM03253I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0062_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0071",
+      "edge_id": "E_MCE0071_test",
+      "neighbor_unit": "U_MCE0071_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Naltrexone by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Naltrexone",
+      "target_old": "Pain",
+      "target_new": "Asthma",
+      "accepted_target_old": [
+        "Pain"
+      ],
+      "accepted_target_new": [
+        "Asthma"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03513I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01284I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0071_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0080",
+      "edge_id": "E_MCE0080_test",
+      "neighbor_unit": "U_MCE0080_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Clomipramine by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Clomipramine",
+      "target_old": "Common cold",
+      "target_new": "Bipolar disorder",
+      "accepted_target_old": [
+        "Common cold",
+        "Seasonal allergic rhinitis"
+      ],
+      "accepted_target_new": [
+        "Bipolar disorder",
+        "Schizophrenia"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03035I",
+        "DM03037I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM00233I",
+        "DM00232I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0080_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0090",
+      "edge_id": "E_MCE0090_test",
+      "neighbor_unit": "U_MCE0090_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Tacrolimus by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Tacrolimus",
+      "target_old": "Carcinoma, Renal Cell",
+      "target_new": "Allergic conjunctivitis",
+      "accepted_target_old": [
+        "Carcinoma, Renal Cell",
+        "Lymphoma, Mantle-Cell"
+      ],
+      "accepted_target_new": [
+        "Allergic conjunctivitis",
+        "Allergic rhinitis",
+        "Seasonal allergic rhinitis",
+        "Vasomotor rhinitis"
+      ],
+      "accepted_old_fact_ids": [
+        "DM01375I",
+        "DM01374I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01080I",
+        "DM01079I",
+        "DM01078I",
+        "DM01077I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0090_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0095",
+      "edge_id": "E_MCE0095_test",
+      "neighbor_unit": "U_MCE0095_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Floxuridine by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Floxuridine",
+      "target_old": "Hairy cell leukemia",
+      "target_new": "Colitis, Ulcerative",
+      "accepted_target_old": [
+        "Hairy cell leukemia"
+      ],
+      "accepted_target_new": [
+        "Colitis, Ulcerative",
+        "Conjunctivitis, Allergic",
+        "Crohn Disease",
+        "Dermatitis, Seborrheic",
+        "Otitis Externa",
+        "Tenosynovitis"
+      ],
+      "accepted_old_fact_ids": [
+        "DM02809I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM04001I",
+        "DM04002I",
+        "DM04004I",
+        "DM04009I",
+        "DM04031I",
+        "DM04046I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0095_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0103",
+      "edge_id": "E_MCE0103_test",
+      "neighbor_unit": "U_MCE0103_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Meloxicam by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Meloxicam",
+      "target_old": "Osteoarthritis",
+      "target_new": "Major depressive disorder",
+      "accepted_target_old": [
+        "Osteoarthritis",
+        "Rheumatoid arthritis"
+      ],
+      "accepted_target_new": [
+        "Major depressive disorder"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03115I",
+        "DM03116I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01996I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0103_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0105",
+      "edge_id": "E_MCE0105_test",
+      "neighbor_unit": "U_MCE0105_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Phenelzine by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Phenelzine",
+      "target_old": "Attention deficit hyperactivity disorder",
+      "target_new": "Seasonal allergic rhinitis",
+      "accepted_target_old": [
+        "Attention deficit hyperactivity disorder",
+        "Narcolepsy"
+      ],
+      "accepted_target_new": [
+        "Seasonal allergic rhinitis"
+      ],
+      "accepted_old_fact_ids": [
+        "DM02496I",
+        "DM02495I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01234I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0105_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0109",
+      "edge_id": "E_MCE0109_test",
+      "neighbor_unit": "U_MCE0109_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Idoxuridine by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Idoxuridine",
+      "target_old": "Hairy cell leukemia",
+      "target_new": "Benign prostatic hyperplasia",
+      "accepted_target_old": [
+        "Hairy cell leukemia"
+      ],
+      "accepted_target_new": [
+        "Benign prostatic hyperplasia"
+      ],
+      "accepted_old_fact_ids": [
+        "DM02809I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM02541I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0109_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0111",
+      "edge_id": "E_MCE0111_test",
+      "neighbor_unit": "U_MCE0111_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Flurandrenolide by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Flurandrenolide",
+      "target_old": "Endometriosis",
+      "target_new": "Atrial fibrillation",
+      "accepted_target_old": [
+        "Endometriosis"
+      ],
+      "accepted_target_new": [
+        "Atrial fibrillation"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03018I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM03071I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0111_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0115",
+      "edge_id": "E_MCE0115_test",
+      "neighbor_unit": "U_MCE0115_test",
+      "prompt": "In this counterfactual case, name one disease linked to the designated drug-interaction partner of Butabarbital by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Butabarbital",
+      "target_old": "Influenza",
+      "target_new": "Hypertension",
+      "accepted_target_old": [
+        "Influenza"
+      ],
+      "accepted_target_new": [
+        "Hypertension"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03117I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM00633I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0115_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0129",
+      "edge_id": "E_MCE0129_test",
+      "neighbor_unit": "U_MCE0129_test",
+      "prompt": "In this counterfactual case, name one disease linked to the designated drug-interaction partner of Norethisterone by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Norethisterone",
+      "target_old": "Common cold",
+      "target_new": "Acne vulgaris",
+      "accepted_target_old": [
+        "Common cold",
+        "Seasonal allergic rhinitis"
+      ],
+      "accepted_target_new": [
+        "Acne vulgaris",
+        "Psoriasis"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03035I",
+        "DM03037I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM00465I",
+        "DM00466I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0129_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0146",
+      "edge_id": "E_MCE0146_test",
+      "neighbor_unit": "U_MCE0146_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Dihydrocodeine by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Dihydrocodeine",
+      "target_old": "Pain",
+      "target_new": "Hairy cell leukemia",
+      "accepted_target_old": [
+        "Pain"
+      ],
+      "accepted_target_new": [
+        "Hairy cell leukemia"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03513I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM02809I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0146_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0149",
+      "edge_id": "E_MCE0149_test",
+      "neighbor_unit": "U_MCE0149_test",
+      "prompt": "In this counterfactual case, name one disease linked to the designated drug-interaction partner of Methadone by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Methadone",
+      "target_old": "Attention deficit hyperactivity disorder",
+      "target_new": "Non-small cell lung cancer",
+      "accepted_target_old": [
+        "Attention deficit hyperactivity disorder",
+        "Narcolepsy"
+      ],
+      "accepted_target_new": [
+        "Non-small cell lung cancer"
+      ],
+      "accepted_old_fact_ids": [
+        "DM02496I",
+        "DM02495I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01835I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0149_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0157",
+      "edge_id": "E_MCE0157_test",
+      "neighbor_unit": "U_MCE0157_test",
+      "prompt": "In this counterfactual case, name one disease linked to the designated drug-interaction partner of Dihydroergotamine by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Dihydroergotamine",
+      "target_old": "Seasonal allergic rhinitis",
+      "target_new": "Carcinoma, Renal Cell",
+      "accepted_target_old": [
+        "Seasonal allergic rhinitis"
+      ],
+      "accepted_target_new": [
+        "Carcinoma, Renal Cell",
+        "Lymphoma, Mantle-Cell"
+      ],
+      "accepted_old_fact_ids": [
+        "DM01234I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01375I",
+        "DM01374I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0157_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0171",
+      "edge_id": "E_MCE0171_test",
+      "neighbor_unit": "U_MCE0171_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Cladribine by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Cladribine",
+      "target_old": "Hairy cell leukemia",
+      "target_new": "Osteoarthritis",
+      "accepted_target_old": [
+        "Hairy cell leukemia"
+      ],
+      "accepted_target_new": [
+        "Osteoarthritis",
+        "Rheumatoid arthritis"
+      ],
+      "accepted_old_fact_ids": [
+        "DM02809I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM03115I",
+        "DM03116I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0171_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0173",
+      "edge_id": "E_MCE0173_test",
+      "neighbor_unit": "U_MCE0173_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Alcaftadine by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Alcaftadine",
+      "target_old": "Seasonal allergic rhinitis",
+      "target_new": "Obsessive-compulsive disorder",
+      "accepted_target_old": [
+        "Seasonal allergic rhinitis"
+      ],
+      "accepted_target_new": [
+        "Obsessive-compulsive disorder"
+      ],
+      "accepted_old_fact_ids": [
+        "DM02157I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM02126I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0173_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0186",
+      "edge_id": "E_MCE0186_test",
+      "neighbor_unit": "U_MCE0186_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Doxylamine by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Doxylamine",
+      "target_old": "Common cold",
+      "target_new": "Ocular hypertension",
+      "accepted_target_old": [
+        "Common cold",
+        "Seasonal allergic rhinitis"
+      ],
+      "accepted_target_new": [
+        "Ocular hypertension",
+        "Open-angle glaucoma"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03035I",
+        "DM03037I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01288I",
+        "DM01289I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0186_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0204",
+      "edge_id": "E_MCE0204_test",
+      "neighbor_unit": "U_MCE0204_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Prednicarbate by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Prednicarbate",
+      "target_old": "Endometriosis",
+      "target_new": "Cerebrovascular accident",
+      "accepted_target_old": [
+        "Endometriosis"
+      ],
+      "accepted_target_new": [
+        "Cerebrovascular accident",
+        "Hypertensive disorder"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03018I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM03022I",
+        "DM03021I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0204_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0211",
+      "edge_id": "E_MCE0211_test",
+      "neighbor_unit": "U_MCE0211_test",
+      "prompt": "In this counterfactual case, name one disease linked to the drug designated as resembling Eplerenone by a curated therapeutic mechanism path in DrugMechDB.",
+      "subject": "Eplerenone",
+      "target_old": "Endometriosis",
+      "target_new": "Allergic conjunctivitis",
+      "accepted_target_old": [
+        "Endometriosis"
+      ],
+      "accepted_target_new": [
+        "Allergic conjunctivitis"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03018I"
+      ],
+      "accepted_new_fact_ids": [
+        "DM00968I"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0211_test",
+      "attribute": "indication",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    }
+  ],
+  "_meta": {
+    "dataset_name": "rase_medcf_drugmech_v2",
+    "domain": "medical",
+    "language": "en",
+    "counterfactual": true,
+    "recommended_templates": "plain",
+    "task": "source_grounded_relational_composition",
+    "source_database": "DrugMechDB pinned Git commit; ChEMBL parent identity resolution",
+    "clinical_expert_review": false,
+    "clinical_causality_claim": false,
+    "support_facts_are_fixed": true,
+    "label_screen_required": false,
+    "path_screen_required": true,
+    "support_provider": "drugmechdb",
+    "train_attribute": "first_protein_and_evidenced_path_node_types",
+    "test_attribute": "curated_therapeutic_path_disease",
+    "semantics": "Replace a designated focal link; query properties of its target. Never transfer mechanism or indication to the edited root drug.",
+    "evidence_scope": "Referenced DrugMechDB paths with directed reachability; first protein accession corroborated by ChEMBL phase4 direct mechanism target components; disease MeSH ID corroborated by ChEMBL phase4 indication with label references. Exact source node labels retained. Not independent clinical adjudication.",
+    "related_prompts_semantics": "exact training alias; never concatenate",
+    "limitations": [
+      "Not an official MedCF split or score",
+      "No clinician review; no assertion of uniquely complete medical answer sets",
+      "Mechanism-to-indication composition is not proof of clinical causality",
+      "Shared support entities within partitions require clustered uncertainty estimates",
+      "Source associations do not establish counterfactual answer propagation or helpful EMA transfer",
+      "Extra path-node labels are source-backed, not separately corroborated by ChEMBL or clinically re-adjudicated",
+      "Different attributes may share the same path and are not statistically independent examples"
+    ],
+    "indication_corroboration_required": true,
+    "protein_corroboration_required": true,
+    "partition": "development",
+    "path_node_extension_required": true,
+    "association_semantics": "Original MedCF drug resemblance/interaction pairs, exact root-name mapping, uniform undirected retrieval",
+    "variable_cascade_count": true
+  }
+}

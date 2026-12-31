@@ -1,0 +1,2062 @@
+{
+  "pairs": [
+    {
+      "case_id": "MCE0003",
+      "edge_id": "E_MCE0003_train",
+      "neighbor_unit": "U_MCE0003_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Hydrocortisone in a curated DrugMechDB mechanism path.",
+      "subject": "Hydrocortisone",
+      "target_old": "Progesterone receptor",
+      "target_new": "Carbonic anhydrase 1",
+      "accepted_target_old": [
+        "Progesterone receptor"
+      ],
+      "accepted_target_new": [
+        "Carbonic anhydrase 1",
+        "Carbonic anhydrase 12",
+        "Carbonic anhydrase 2",
+        "Carbonic anhydrase 4"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03018M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM04775M00",
+        "DM04776M00",
+        "DM04777M00",
+        "DM04775M06",
+        "DM04776M06",
+        "DM04777M06",
+        "DM04775M03",
+        "DM04776M03",
+        "DM04777M03",
+        "DM04775M04",
+        "DM04776M04",
+        "DM04777M04"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0003_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0028",
+      "edge_id": "E_MCE0028_train",
+      "neighbor_unit": "U_MCE0028_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the designated drug-interaction partner of Celecoxib in a curated DrugMechDB mechanism path.",
+      "subject": "Celecoxib",
+      "target_old": "Amine oxidase [flavin-containing] B",
+      "target_new": "Glucocorticoid receptor",
+      "accepted_target_old": [
+        "Amine oxidase [flavin-containing] A",
+        "Amine oxidase [flavin-containing] B"
+      ],
+      "accepted_target_new": [
+        "Glucocorticoid receptor"
+      ],
+      "accepted_old_fact_ids": [
+        "DM01996M01",
+        "DM01996M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM04722M00",
+        "DM04725M00",
+        "DM04730M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0028_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0037",
+      "edge_id": "E_MCE0037_train",
+      "neighbor_unit": "U_MCE0037_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Fluorometholone in a curated DrugMechDB mechanism path.",
+      "subject": "Fluorometholone",
+      "target_old": "Progesterone receptor",
+      "target_new": "Sodium-dependent noradrenaline transporter",
+      "accepted_target_old": [
+        "Progesterone receptor"
+      ],
+      "accepted_target_new": [
+        "Sodium-dependent dopamine transporter",
+        "Sodium-dependent noradrenaline transporter",
+        "Synaptic vesicular amine transporter"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03018M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM02495M01",
+        "DM02496M01",
+        "DM02495M00",
+        "DM02496M00",
+        "DM02495M02",
+        "DM02496M02"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0037_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0042",
+      "edge_id": "E_MCE0042_train",
+      "neighbor_unit": "U_MCE0042_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Azelastine in a curated DrugMechDB mechanism path.",
+      "subject": "Azelastine",
+      "target_old": "Dopamine D2 receptor",
+      "target_new": "Cysteinyl leukotriene receptor 1",
+      "accepted_target_old": [
+        "5-hydroxytryptamine receptor 2A",
+        "Dopamine D2 receptor"
+      ],
+      "accepted_target_new": [
+        "Cysteinyl leukotriene receptor 1"
+      ],
+      "accepted_old_fact_ids": [
+        "DM00232M01",
+        "DM00233M01",
+        "DM00232M00",
+        "DM00233M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01060M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0042_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0043",
+      "edge_id": "E_MCE0043_train",
+      "neighbor_unit": "U_MCE0043_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Clofedanol in a curated DrugMechDB mechanism path.",
+      "subject": "Clofedanol",
+      "target_old": "Histamine H1 receptor",
+      "target_new": "Androgen receptor",
+      "accepted_target_old": [
+        "Histamine H1 receptor"
+      ],
+      "accepted_target_new": [
+        "Androgen receptor"
+      ],
+      "accepted_old_fact_ids": [
+        "DM01978M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM00954M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0043_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0055",
+      "edge_id": "E_MCE0055_train",
+      "neighbor_unit": "U_MCE0055_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Naloxone in a curated DrugMechDB mechanism path.",
+      "subject": "Naloxone",
+      "target_old": "Kappa-type opioid receptor",
+      "target_new": "cGMP-specific 3',5'-cyclic phosphodiesterase",
+      "accepted_target_old": [
+        "Delta-type opioid receptor",
+        "Kappa-type opioid receptor",
+        "Mu-type opioid receptor"
+      ],
+      "accepted_target_new": [
+        "cGMP-specific 3',5'-cyclic phosphodiesterase"
+      ],
+      "accepted_old_fact_ids": [
+        "DM01482M03",
+        "DM01482M00",
+        "DM01482M05"
+      ],
+      "accepted_new_fact_ids": [
+        "DM00469M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0055_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0062",
+      "edge_id": "E_MCE0062_train",
+      "neighbor_unit": "U_MCE0062_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Bisacodyl in a curated DrugMechDB mechanism path.",
+      "subject": "Bisacodyl",
+      "target_old": "Histamine H1 receptor",
+      "target_new": "Prostaglandin G/H synthase 1",
+      "accepted_target_old": [
+        "Histamine H1 receptor"
+      ],
+      "accepted_target_new": [
+        "Prostaglandin G/H synthase 1",
+        "Prostaglandin G/H synthase 2"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03035M00",
+        "DM03037M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM03253M00",
+        "DM03253M01"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0062_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0071",
+      "edge_id": "E_MCE0071_train",
+      "neighbor_unit": "U_MCE0071_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Naltrexone in a curated DrugMechDB mechanism path.",
+      "subject": "Naltrexone",
+      "target_old": "Mu-type opioid receptor",
+      "target_new": "Glucocorticoid receptor",
+      "accepted_target_old": [
+        "Mu-type opioid receptor"
+      ],
+      "accepted_target_new": [
+        "Glucocorticoid receptor"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03513M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01284M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0071_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0080",
+      "edge_id": "E_MCE0080_train",
+      "neighbor_unit": "U_MCE0080_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Clomipramine in a curated DrugMechDB mechanism path.",
+      "subject": "Clomipramine",
+      "target_old": "Histamine H1 receptor",
+      "target_new": "Dopamine D2 receptor",
+      "accepted_target_old": [
+        "Histamine H1 receptor"
+      ],
+      "accepted_target_new": [
+        "5-hydroxytryptamine receptor 2A",
+        "Dopamine D2 receptor"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03035M00",
+        "DM03037M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM00232M01",
+        "DM00233M01",
+        "DM00232M00",
+        "DM00233M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0080_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0090",
+      "edge_id": "E_MCE0090_train",
+      "neighbor_unit": "U_MCE0090_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Tacrolimus in a curated DrugMechDB mechanism path.",
+      "subject": "Tacrolimus",
+      "target_old": "Peptidyl-prolyl cis-trans isomerase FKBP1A",
+      "target_new": "Histamine H1 receptor",
+      "accepted_target_old": [
+        "Peptidyl-prolyl cis-trans isomerase FKBP1A"
+      ],
+      "accepted_target_new": [
+        "Histamine H1 receptor"
+      ],
+      "accepted_old_fact_ids": [
+        "DM01374M00",
+        "DM01375M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01077M00",
+        "DM01078M00",
+        "DM01079M00",
+        "DM01080M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0090_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0095",
+      "edge_id": "E_MCE0095_train",
+      "neighbor_unit": "U_MCE0095_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Floxuridine in a curated DrugMechDB mechanism path.",
+      "subject": "Floxuridine",
+      "target_old": "Adenosine deaminase",
+      "target_new": "Glucocorticoid receptor",
+      "accepted_target_old": [
+        "Adenosine deaminase"
+      ],
+      "accepted_target_new": [
+        "Glucocorticoid receptor"
+      ],
+      "accepted_old_fact_ids": [
+        "DM02809M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM04001M00",
+        "DM04002M00",
+        "DM04004M00",
+        "DM04009M00",
+        "DM04031M00",
+        "DM04046M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0095_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0103",
+      "edge_id": "E_MCE0103_train",
+      "neighbor_unit": "U_MCE0103_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Meloxicam in a curated DrugMechDB mechanism path.",
+      "subject": "Meloxicam",
+      "target_old": "Prostaglandin G/H synthase 1",
+      "target_new": "Amine oxidase [flavin-containing] B",
+      "accepted_target_old": [
+        "Prostaglandin G/H synthase 1",
+        "Prostaglandin G/H synthase 2"
+      ],
+      "accepted_target_new": [
+        "Amine oxidase [flavin-containing] A",
+        "Amine oxidase [flavin-containing] B"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03115M00",
+        "DM03116M00",
+        "DM03115M01",
+        "DM03116M01"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01996M01",
+        "DM01996M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0103_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0105",
+      "edge_id": "E_MCE0105_train",
+      "neighbor_unit": "U_MCE0105_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Phenelzine in a curated DrugMechDB mechanism path.",
+      "subject": "Phenelzine",
+      "target_old": "Sodium-dependent noradrenaline transporter",
+      "target_new": "Histamine H1 receptor",
+      "accepted_target_old": [
+        "Sodium-dependent dopamine transporter",
+        "Sodium-dependent noradrenaline transporter",
+        "Synaptic vesicular amine transporter"
+      ],
+      "accepted_target_new": [
+        "Histamine H1 receptor"
+      ],
+      "accepted_old_fact_ids": [
+        "DM02495M01",
+        "DM02496M01",
+        "DM02495M00",
+        "DM02496M00",
+        "DM02495M02",
+        "DM02496M02"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01234M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0105_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0109",
+      "edge_id": "E_MCE0109_train",
+      "neighbor_unit": "U_MCE0109_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Idoxuridine in a curated DrugMechDB mechanism path.",
+      "subject": "Idoxuridine",
+      "target_old": "Adenosine deaminase",
+      "target_new": "Alpha-1A adrenergic receptor",
+      "accepted_target_old": [
+        "Adenosine deaminase"
+      ],
+      "accepted_target_new": [
+        "Alpha-1A adrenergic receptor",
+        "Alpha-1D adrenergic receptor"
+      ],
+      "accepted_old_fact_ids": [
+        "DM02809M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM02541M00",
+        "DM02541M01"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0109_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0111",
+      "edge_id": "E_MCE0111_train",
+      "neighbor_unit": "U_MCE0111_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Flurandrenolide in a curated DrugMechDB mechanism path.",
+      "subject": "Flurandrenolide",
+      "target_old": "Progesterone receptor",
+      "target_new": "Sodium/potassium-transporting ATPase subunit alpha-1",
+      "accepted_target_old": [
+        "Progesterone receptor"
+      ],
+      "accepted_target_new": [
+        "Sodium/potassium-transporting ATPase subunit alpha-1"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03018M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM03071M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0111_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0115",
+      "edge_id": "E_MCE0115_train",
+      "neighbor_unit": "U_MCE0115_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the designated drug-interaction partner of Butabarbital in a curated DrugMechDB mechanism path.",
+      "subject": "Butabarbital",
+      "target_old": "Neuraminidase",
+      "target_new": "Mineralocorticoid receptor",
+      "accepted_target_old": [
+        "Neuraminidase"
+      ],
+      "accepted_target_new": [
+        "Mineralocorticoid receptor"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03117M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM00633M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0115_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0129",
+      "edge_id": "E_MCE0129_train",
+      "neighbor_unit": "U_MCE0129_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the designated drug-interaction partner of Norethisterone in a curated DrugMechDB mechanism path.",
+      "subject": "Norethisterone",
+      "target_old": "Histamine H1 receptor",
+      "target_new": "Retinoic acid receptor alpha",
+      "accepted_target_old": [
+        "Histamine H1 receptor"
+      ],
+      "accepted_target_new": [
+        "Retinoic acid receptor alpha",
+        "Retinoic acid receptor beta",
+        "Retinoic acid receptor gamma"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03035M00",
+        "DM03037M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM00465M00",
+        "DM00466M00",
+        "DM00465M03",
+        "DM00466M03",
+        "DM00465M02",
+        "DM00466M02"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0129_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0146",
+      "edge_id": "E_MCE0146_train",
+      "neighbor_unit": "U_MCE0146_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Dihydrocodeine in a curated DrugMechDB mechanism path.",
+      "subject": "Dihydrocodeine",
+      "target_old": "Mu-type opioid receptor",
+      "target_new": "Adenosine deaminase",
+      "accepted_target_old": [
+        "Mu-type opioid receptor"
+      ],
+      "accepted_target_new": [
+        "Adenosine deaminase"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03513M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM02809M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0146_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0149",
+      "edge_id": "E_MCE0149_train",
+      "neighbor_unit": "U_MCE0149_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the designated drug-interaction partner of Methadone in a curated DrugMechDB mechanism path.",
+      "subject": "Methadone",
+      "target_old": "Sodium-dependent noradrenaline transporter",
+      "target_new": "Thymidylate synthase",
+      "accepted_target_old": [
+        "Sodium-dependent dopamine transporter",
+        "Sodium-dependent noradrenaline transporter",
+        "Synaptic vesicular amine transporter"
+      ],
+      "accepted_target_new": [
+        "Dihydrofolate reductase",
+        "Thymidylate synthase",
+        "Trifunctional purine biosynthetic protein adenosine-3"
+      ],
+      "accepted_old_fact_ids": [
+        "DM02495M01",
+        "DM02496M01",
+        "DM02495M00",
+        "DM02496M00",
+        "DM02495M02",
+        "DM02496M02"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01835M01",
+        "DM01835M00",
+        "DM01835M02"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0149_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0157",
+      "edge_id": "E_MCE0157_train",
+      "neighbor_unit": "U_MCE0157_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the designated drug-interaction partner of Dihydroergotamine in a curated DrugMechDB mechanism path.",
+      "subject": "Dihydroergotamine",
+      "target_old": "Histamine H1 receptor",
+      "target_new": "Peptidyl-prolyl cis-trans isomerase FKBP1A",
+      "accepted_target_old": [
+        "Histamine H1 receptor"
+      ],
+      "accepted_target_new": [
+        "Peptidyl-prolyl cis-trans isomerase FKBP1A"
+      ],
+      "accepted_old_fact_ids": [
+        "DM01234M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01374M00",
+        "DM01375M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0157_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0171",
+      "edge_id": "E_MCE0171_train",
+      "neighbor_unit": "U_MCE0171_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Cladribine in a curated DrugMechDB mechanism path.",
+      "subject": "Cladribine",
+      "target_old": "Adenosine deaminase",
+      "target_new": "Prostaglandin G/H synthase 1",
+      "accepted_target_old": [
+        "Adenosine deaminase"
+      ],
+      "accepted_target_new": [
+        "Prostaglandin G/H synthase 1",
+        "Prostaglandin G/H synthase 2"
+      ],
+      "accepted_old_fact_ids": [
+        "DM02809M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM03115M00",
+        "DM03116M00",
+        "DM03115M01",
+        "DM03116M01"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0171_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0173",
+      "edge_id": "E_MCE0173_train",
+      "neighbor_unit": "U_MCE0173_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Alcaftadine in a curated DrugMechDB mechanism path.",
+      "subject": "Alcaftadine",
+      "target_old": "Histamine H1 receptor",
+      "target_new": "Sodium-dependent serotonin transporter",
+      "accepted_target_old": [
+        "Histamine H1 receptor"
+      ],
+      "accepted_target_new": [
+        "Sodium-dependent serotonin transporter"
+      ],
+      "accepted_old_fact_ids": [
+        "DM02157M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM02126M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0173_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0186",
+      "edge_id": "E_MCE0186_train",
+      "neighbor_unit": "U_MCE0186_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Doxylamine in a curated DrugMechDB mechanism path.",
+      "subject": "Doxylamine",
+      "target_old": "Histamine H1 receptor",
+      "target_new": "Prostaglandin F2-alpha receptor",
+      "accepted_target_old": [
+        "Histamine H1 receptor"
+      ],
+      "accepted_target_new": [
+        "Prostaglandin F2-alpha receptor"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03035M00",
+        "DM03037M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM01288M00",
+        "DM01289M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0186_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0204",
+      "edge_id": "E_MCE0204_train",
+      "neighbor_unit": "U_MCE0204_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Prednicarbate in a curated DrugMechDB mechanism path.",
+      "subject": "Prednicarbate",
+      "target_old": "Progesterone receptor",
+      "target_new": "Type-1 angiotensin II receptor",
+      "accepted_target_old": [
+        "Progesterone receptor"
+      ],
+      "accepted_target_new": [
+        "Type-1 angiotensin II receptor"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03018M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM03021M00",
+        "DM03022M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0204_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0211",
+      "edge_id": "E_MCE0211_train",
+      "neighbor_unit": "U_MCE0211_train",
+      "prompt": "In this counterfactual case, name one protein immediately downstream of the drug designated as resembling Eplerenone in a curated DrugMechDB mechanism path.",
+      "subject": "Eplerenone",
+      "target_old": "Progesterone receptor",
+      "target_new": "Histamine H1 receptor",
+      "accepted_target_old": [
+        "Progesterone receptor"
+      ],
+      "accepted_target_new": [
+        "Histamine H1 receptor"
+      ],
+      "accepted_old_fact_ids": [
+        "DM03018M00"
+      ],
+      "accepted_new_fact_ids": [
+        "DM00968M00"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0211_train",
+      "attribute": "mechanism",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0003",
+      "edge_id": "E_MCE0003_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0003_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Hydrocortisone.",
+      "subject": "Hydrocortisone",
+      "target_old": "Cell population proliferation",
+      "target_new": "Sodium ion import across plasma membrane",
+      "accepted_target_old": [
+        "Cell population proliferation",
+        "Progesterone receptor signaling pathway"
+      ],
+      "accepted_target_new": [
+        "Sodium ion import across plasma membrane",
+        "bicarbonate transport",
+        "renal sodium excretion"
+      ],
+      "accepted_old_fact_ids": [
+        "DPc53f1e1be9920d70247e",
+        "DP8acaaccf1cab74c21f9b"
+      ],
+      "accepted_new_fact_ids": [
+        "DP294b7cd6b881bf29d4ed",
+        "DP3d59a4999ef2b0a3022c",
+        "DP60b005532c6df4b5bb0a",
+        "DPd09433f4a5a494b4b8eb",
+        "DP04f56ded0c939a54e123",
+        "DP34acf111d85e97c552ed",
+        "DP3dd01f7233fd805bca2b",
+        "DP41765d33d567176adb16",
+        "DP5c0c318ac4c18a6126d6",
+        "DP875fddafe4c61830a960",
+        "DP9dbd22cf26cf1333bdd9",
+        "DPb55fa27e27d4c4841288",
+        "DPbd74e861933420da9e95",
+        "DPc0480e6b4879fc4231a2",
+        "DPc570a09bd8e805c62662",
+        "DPe15e447b3502c32fa0fe",
+        "DP09ac8a7e584a564221c3",
+        "DP9ef4ae54e39cbd8cf9e3",
+        "DPdbd5963698d1f07f145c",
+        "DPe3d00341fb1b8ad3ea29"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0003_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0003",
+      "edge_id": "E_MCE0003_path_GrossAnatomicalStructure",
+      "neighbor_unit": "U_MCE0003_path_GrossAnatomicalStructure",
+      "prompt": "In this counterfactual case, name one anatomical structure appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Hydrocortisone.",
+      "subject": "Hydrocortisone",
+      "target_old": "Endometrium",
+      "target_new": "aqueous humor of eyeball",
+      "accepted_target_old": [
+        "Endometrium"
+      ],
+      "accepted_target_new": [
+        "aqueous humor of eyeball"
+      ],
+      "accepted_old_fact_ids": [
+        "DP38c6e5f540f776baa6fe"
+      ],
+      "accepted_new_fact_ids": [
+        "DP93ef7645b1d1a516c8e3",
+        "DP98b037931f9997023fe9",
+        "DPcd64664eaaf49c9b7ea9",
+        "DPed2d0671bed63ad173e9"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0003_path_GrossAnatomicalStructure",
+      "attribute": "path_GrossAnatomicalStructure",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0028",
+      "edge_id": "E_MCE0028_path_ChemicalSubstance",
+      "neighbor_unit": "U_MCE0028_path_ChemicalSubstance",
+      "prompt": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the designated drug-interaction partner of Celecoxib.",
+      "subject": "Celecoxib",
+      "target_old": "Dopamine",
+      "target_new": "Prostaglandins",
+      "accepted_target_old": [
+        "Dopamine",
+        "Norepinephrine"
+      ],
+      "accepted_target_new": [
+        "Prostaglandins"
+      ],
+      "accepted_old_fact_ids": [
+        "DPf6cca78d33f62c3d266f",
+        "DP3471476b684f5b2283ab"
+      ],
+      "accepted_new_fact_ids": [
+        "DP25597b786e105739d864",
+        "DP271e437d91edc8729aa4",
+        "DP3bf86783453c390cdecb"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0028_path_ChemicalSubstance",
+      "attribute": "path_ChemicalSubstance",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0037",
+      "edge_id": "E_MCE0037_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0037_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Fluorometholone.",
+      "subject": "Fluorometholone",
+      "target_old": "Cell population proliferation",
+      "target_new": "Aminergic neurotransmitter loading into synaptic vesicle",
+      "accepted_target_old": [
+        "Cell population proliferation",
+        "Progesterone receptor signaling pathway"
+      ],
+      "accepted_target_new": [
+        "Aminergic neurotransmitter loading into synaptic vesicle",
+        "Dopamine secretion, neurotransmission",
+        "Dopamine uptake involved in synaptic transmission",
+        "Norepinephrine secretion, neurotransmission",
+        "Norepinephrine uptake"
+      ],
+      "accepted_old_fact_ids": [
+        "DPc53f1e1be9920d70247e",
+        "DP8acaaccf1cab74c21f9b"
+      ],
+      "accepted_new_fact_ids": [
+        "DPe4cc6481915e08800092",
+        "DPf01c2f09aeddd05642ad",
+        "DP428f959d8bfaefc0c1e0",
+        "DP4469537dc204505536ff",
+        "DP626a4fa72033d009cb8e",
+        "DPe64da0a6e4f7df051b9c",
+        "DP2188746be328f473d74f",
+        "DP56a1624d4c5812dbe2ca",
+        "DP2cf185b92678bb1eb93e",
+        "DPe1f150805dc30dcb6571",
+        "DPa49f2201b1c99f149efd",
+        "DPee1de14d9f0010a56688"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0037_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0042",
+      "edge_id": "E_MCE0042_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0042_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Azelastine.",
+      "subject": "Azelastine",
+      "target_old": "Serotonin secretion, neurotransmission",
+      "target_new": "Mucus secretion",
+      "accepted_target_old": [
+        "Serotonin secretion, neurotransmission",
+        "dopamine secretion, neurotransmission"
+      ],
+      "accepted_target_new": [
+        "Mucus secretion"
+      ],
+      "accepted_old_fact_ids": [
+        "DP28aca429ccf6d381ca52",
+        "DP35bbeae1955292ff8c56",
+        "DP7a6f759624bfefbee2c3",
+        "DPdc7737f7a783fc081aa8"
+      ],
+      "accepted_new_fact_ids": [
+        "DP217d2c52260ab0e2cd8e"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0042_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0042",
+      "edge_id": "E_MCE0042_path_ChemicalSubstance",
+      "neighbor_unit": "U_MCE0042_path_ChemicalSubstance",
+      "prompt": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Azelastine.",
+      "subject": "Azelastine",
+      "target_old": "dopamine",
+      "target_new": "Leukotriene D4",
+      "accepted_target_old": [
+        "dopamine",
+        "serotonin"
+      ],
+      "accepted_target_new": [
+        "Leukotriene D4"
+      ],
+      "accepted_old_fact_ids": [
+        "DPbd9a5a0f3769ef2c3ec8",
+        "DPf8aced63ab45eedf2c95",
+        "DP5e5e59f7699ebe639ae5",
+        "DPc4d2ae9b388ff901f1de"
+      ],
+      "accepted_new_fact_ids": [
+        "DPbaea7321bc688d43841d"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0042_path_ChemicalSubstance",
+      "attribute": "path_ChemicalSubstance",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0043",
+      "edge_id": "E_MCE0043_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0043_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Clofedanol.",
+      "subject": "Clofedanol",
+      "target_old": "cellular response to histamine",
+      "target_new": "Androgen receptor signaling pathway",
+      "accepted_target_old": [
+        "cellular response to histamine"
+      ],
+      "accepted_target_new": [
+        "Androgen receptor signaling pathway",
+        "Developmental process involved in reproduction"
+      ],
+      "accepted_old_fact_ids": [
+        "DP872b9c323bf858cf9f37"
+      ],
+      "accepted_new_fact_ids": [
+        "DP55937757ae8adadc5bb8",
+        "DPa31937f0908309832bf1"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0043_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0055",
+      "edge_id": "E_MCE0055_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0055_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Naloxone.",
+      "subject": "Naloxone",
+      "target_old": "Dopamine secretion, neurotransmission",
+      "target_new": "blood circulation",
+      "accepted_target_old": [
+        "Dopamine secretion, neurotransmission"
+      ],
+      "accepted_target_new": [
+        "blood circulation",
+        "cGMP catabolic process",
+        "relaxation of smooth muscle"
+      ],
+      "accepted_old_fact_ids": [
+        "DP3d0e72e925de3025dcf3",
+        "DP3d288ffbb7d62943b26d"
+      ],
+      "accepted_new_fact_ids": [
+        "DPf1f00ec248de509852e3",
+        "DP13a1d14aec9a5120b014",
+        "DPca64ef5a75bc4bc46b50"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0055_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0062",
+      "edge_id": "E_MCE0062_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0062_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Bisacodyl.",
+      "subject": "Bisacodyl",
+      "target_old": "Inflammatory response",
+      "target_new": "prostaglandin biosynthetic process",
+      "accepted_target_old": [
+        "Inflammatory response"
+      ],
+      "accepted_target_new": [
+        "prostaglandin biosynthetic process"
+      ],
+      "accepted_old_fact_ids": [
+        "DPe2ea982d1c6eb0c893a6",
+        "DPe56c4cbe7dce5328d9d2"
+      ],
+      "accepted_new_fact_ids": [
+        "DP3d80691f4018fcc44f7d",
+        "DP9266c1133cb61d93d6fd"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0062_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0062",
+      "edge_id": "E_MCE0062_path_ChemicalSubstance",
+      "neighbor_unit": "U_MCE0062_path_ChemicalSubstance",
+      "prompt": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Bisacodyl.",
+      "subject": "Bisacodyl",
+      "target_old": "Histamine",
+      "target_new": "Prostaglandins",
+      "accepted_target_old": [
+        "Histamine"
+      ],
+      "accepted_target_new": [
+        "Prostaglandins"
+      ],
+      "accepted_old_fact_ids": [
+        "DPdd48a746aae10382ba8c",
+        "DPe4f6be21b884c965ba8d"
+      ],
+      "accepted_new_fact_ids": [
+        "DPefa10901f78893b79849",
+        "DPfe03eb30f25d000988e6"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0062_path_ChemicalSubstance",
+      "attribute": "path_ChemicalSubstance",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0071",
+      "edge_id": "E_MCE0071_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0071_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Naltrexone.",
+      "subject": "Naltrexone",
+      "target_old": "G protein-coupled opioid receptor signaling pathway",
+      "target_new": "Inflammatory response",
+      "accepted_target_old": [
+        "G protein-coupled opioid receptor signaling pathway",
+        "sensory perception of pain"
+      ],
+      "accepted_target_new": [
+        "Inflammatory response"
+      ],
+      "accepted_old_fact_ids": [
+        "DPbe2405099c98fd9b2ad5",
+        "DP482354b41944bf3b19fb"
+      ],
+      "accepted_new_fact_ids": [
+        "DP2710c1240bdf86d83103"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0071_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0071",
+      "edge_id": "E_MCE0071_path_ChemicalSubstance",
+      "neighbor_unit": "U_MCE0071_path_ChemicalSubstance",
+      "prompt": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Naltrexone.",
+      "subject": "Naltrexone",
+      "target_old": "Nociceptors",
+      "target_new": "Prostaglandins",
+      "accepted_target_old": [
+        "Nociceptors"
+      ],
+      "accepted_target_new": [
+        "Prostaglandins"
+      ],
+      "accepted_old_fact_ids": [
+        "DPb7a15cbb371c7b8a784f"
+      ],
+      "accepted_new_fact_ids": [
+        "DP97d996a1a2a20328f9fe"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0071_path_ChemicalSubstance",
+      "attribute": "path_ChemicalSubstance",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0080",
+      "edge_id": "E_MCE0080_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0080_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Clomipramine.",
+      "subject": "Clomipramine",
+      "target_old": "Inflammatory response",
+      "target_new": "Serotonin secretion, neurotransmission",
+      "accepted_target_old": [
+        "Inflammatory response"
+      ],
+      "accepted_target_new": [
+        "Serotonin secretion, neurotransmission",
+        "dopamine secretion, neurotransmission"
+      ],
+      "accepted_old_fact_ids": [
+        "DPe2ea982d1c6eb0c893a6",
+        "DPe56c4cbe7dce5328d9d2"
+      ],
+      "accepted_new_fact_ids": [
+        "DP28aca429ccf6d381ca52",
+        "DP35bbeae1955292ff8c56",
+        "DP7a6f759624bfefbee2c3",
+        "DPdc7737f7a783fc081aa8"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0080_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0080",
+      "edge_id": "E_MCE0080_path_ChemicalSubstance",
+      "neighbor_unit": "U_MCE0080_path_ChemicalSubstance",
+      "prompt": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Clomipramine.",
+      "subject": "Clomipramine",
+      "target_old": "Histamine",
+      "target_new": "dopamine",
+      "accepted_target_old": [
+        "Histamine"
+      ],
+      "accepted_target_new": [
+        "dopamine",
+        "serotonin"
+      ],
+      "accepted_old_fact_ids": [
+        "DPdd48a746aae10382ba8c",
+        "DPe4f6be21b884c965ba8d"
+      ],
+      "accepted_new_fact_ids": [
+        "DPbd9a5a0f3769ef2c3ec8",
+        "DPf8aced63ab45eedf2c95",
+        "DP5e5e59f7699ebe639ae5",
+        "DPc4d2ae9b388ff901f1de"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0080_path_ChemicalSubstance",
+      "attribute": "path_ChemicalSubstance",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0090",
+      "edge_id": "E_MCE0090_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0090_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Tacrolimus.",
+      "subject": "Tacrolimus",
+      "target_old": "cell population proliferation",
+      "target_new": "histamine secretion",
+      "accepted_target_old": [
+        "cell population proliferation"
+      ],
+      "accepted_target_new": [
+        "histamine secretion",
+        "inflammatory response"
+      ],
+      "accepted_old_fact_ids": [
+        "DP1c7bac46d10757f8cdfa",
+        "DPe02c61735759da993ab4"
+      ],
+      "accepted_new_fact_ids": [
+        "DP7d72d33e8a6338b15a6d",
+        "DPd2d2232ddce254683775",
+        "DPdb717beacedc015bbf0d",
+        "DPff1cc0b85a7601c4fa2f",
+        "DP5cf6a2f1ecae1a3856c4",
+        "DP6eb3b0d36574a7a57d7e",
+        "DP87e923d62d4615e51d14",
+        "DPa8d75859c473be3e4f9c"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0090_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0095",
+      "edge_id": "E_MCE0095_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0095_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Floxuridine.",
+      "subject": "Floxuridine",
+      "target_old": "DNA replication",
+      "target_new": "inflammatory response",
+      "accepted_target_old": [
+        "DNA replication",
+        "dATP catabolic process",
+        "lymphocyte proliferation"
+      ],
+      "accepted_target_new": [
+        "inflammatory response",
+        "prostaglandin biosynthetic process"
+      ],
+      "accepted_old_fact_ids": [
+        "DPd5c41a4f5f4384990b32",
+        "DP10cca1a33b0dc85262e2",
+        "DP547fb80005ec4ed89112"
+      ],
+      "accepted_new_fact_ids": [
+        "DP0df70f968675e9a4c5d4",
+        "DP115ae9eff4aeb5abeff5",
+        "DP750bfd4f8d4bf1f8ef9a",
+        "DPb961ed5df87326ec27e1",
+        "DPc326f4e39b8125744e5e",
+        "DPcac64c8a9c54de63c51c",
+        "DP0451fb8cb87bdca47b8f",
+        "DP35fd77763fa6f691b6a3",
+        "DP4f2782da9cf9647cca3b",
+        "DP5c5451c73fa5ffa0c1d0",
+        "DPb8bb2276e6bb42e59f0d",
+        "DPede88489e15210866193"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0095_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0103",
+      "edge_id": "E_MCE0103_path_ChemicalSubstance",
+      "neighbor_unit": "U_MCE0103_path_ChemicalSubstance",
+      "prompt": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Meloxicam.",
+      "subject": "Meloxicam",
+      "target_old": "Prostaglandins",
+      "target_new": "Dopamine",
+      "accepted_target_old": [
+        "Prostaglandins"
+      ],
+      "accepted_target_new": [
+        "Dopamine",
+        "Norepinephrine"
+      ],
+      "accepted_old_fact_ids": [
+        "DP420978d808837271e190",
+        "DPc2c5252c8e0429acb73d",
+        "DPef6119beae892f4df359",
+        "DPf40d4227b134da938dd5"
+      ],
+      "accepted_new_fact_ids": [
+        "DPf6cca78d33f62c3d266f",
+        "DP3471476b684f5b2283ab"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0103_path_ChemicalSubstance",
+      "attribute": "path_ChemicalSubstance",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0105",
+      "edge_id": "E_MCE0105_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0105_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Phenelzine.",
+      "subject": "Phenelzine",
+      "target_old": "Aminergic neurotransmitter loading into synaptic vesicle",
+      "target_new": "cellular response to histamine",
+      "accepted_target_old": [
+        "Aminergic neurotransmitter loading into synaptic vesicle",
+        "Dopamine secretion, neurotransmission",
+        "Dopamine uptake involved in synaptic transmission",
+        "Norepinephrine secretion, neurotransmission",
+        "Norepinephrine uptake"
+      ],
+      "accepted_target_new": [
+        "cellular response to histamine",
+        "inflammatory response"
+      ],
+      "accepted_old_fact_ids": [
+        "DPe4cc6481915e08800092",
+        "DPf01c2f09aeddd05642ad",
+        "DP428f959d8bfaefc0c1e0",
+        "DP4469537dc204505536ff",
+        "DP626a4fa72033d009cb8e",
+        "DPe64da0a6e4f7df051b9c",
+        "DP2188746be328f473d74f",
+        "DP56a1624d4c5812dbe2ca",
+        "DP2cf185b92678bb1eb93e",
+        "DPe1f150805dc30dcb6571",
+        "DPa49f2201b1c99f149efd",
+        "DPee1de14d9f0010a56688"
+      ],
+      "accepted_new_fact_ids": [
+        "DPba892c730df7da8cceb6",
+        "DP21e9029755fa4b257592"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0105_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0109",
+      "edge_id": "E_MCE0109_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0109_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Idoxuridine.",
+      "subject": "Idoxuridine",
+      "target_old": "DNA replication",
+      "target_new": "Urinary bladder smooth muscle contraction",
+      "accepted_target_old": [
+        "DNA replication",
+        "dATP catabolic process",
+        "lymphocyte proliferation"
+      ],
+      "accepted_target_new": [
+        "Urinary bladder smooth muscle contraction"
+      ],
+      "accepted_old_fact_ids": [
+        "DPd5c41a4f5f4384990b32",
+        "DP10cca1a33b0dc85262e2",
+        "DP547fb80005ec4ed89112"
+      ],
+      "accepted_new_fact_ids": [
+        "DP0b7f4411b606a00f2a54",
+        "DPd6b24f1fafc523cbbed6"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0109_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0111",
+      "edge_id": "E_MCE0111_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0111_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Flurandrenolide.",
+      "subject": "Flurandrenolide",
+      "target_old": "Cell population proliferation",
+      "target_new": "calcium ion import into cytosol",
+      "accepted_target_old": [
+        "Cell population proliferation",
+        "Progesterone receptor signaling pathway"
+      ],
+      "accepted_target_new": [
+        "calcium ion import into cytosol",
+        "heart contraction",
+        "sodium ion transport"
+      ],
+      "accepted_old_fact_ids": [
+        "DPc53f1e1be9920d70247e",
+        "DP8acaaccf1cab74c21f9b"
+      ],
+      "accepted_new_fact_ids": [
+        "DPf36ae2331ab0f2c8e48d",
+        "DP003d121fc955f59f1359",
+        "DPe32912f46b1f95aea5b8"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0111_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0129",
+      "edge_id": "E_MCE0129_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0129_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the designated drug-interaction partner of Norethisterone.",
+      "subject": "Norethisterone",
+      "target_old": "Inflammatory response",
+      "target_new": "keratinocyte proliferation",
+      "accepted_target_old": [
+        "Inflammatory response"
+      ],
+      "accepted_target_new": [
+        "keratinocyte proliferation"
+      ],
+      "accepted_old_fact_ids": [
+        "DPe2ea982d1c6eb0c893a6",
+        "DPe56c4cbe7dce5328d9d2"
+      ],
+      "accepted_new_fact_ids": [
+        "DP2fe06742127f096030f5",
+        "DP5e572fefdbf6b4a13d3b",
+        "DPa0b1610bb1f962d33f4c"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0129_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0146",
+      "edge_id": "E_MCE0146_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0146_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Dihydrocodeine.",
+      "subject": "Dihydrocodeine",
+      "target_old": "G protein-coupled opioid receptor signaling pathway",
+      "target_new": "DNA replication",
+      "accepted_target_old": [
+        "G protein-coupled opioid receptor signaling pathway",
+        "sensory perception of pain"
+      ],
+      "accepted_target_new": [
+        "DNA replication",
+        "dATP catabolic process",
+        "lymphocyte proliferation"
+      ],
+      "accepted_old_fact_ids": [
+        "DPbe2405099c98fd9b2ad5",
+        "DP482354b41944bf3b19fb"
+      ],
+      "accepted_new_fact_ids": [
+        "DPd5c41a4f5f4384990b32",
+        "DP10cca1a33b0dc85262e2",
+        "DP547fb80005ec4ed89112"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0146_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0146",
+      "edge_id": "E_MCE0146_path_ChemicalSubstance",
+      "neighbor_unit": "U_MCE0146_path_ChemicalSubstance",
+      "prompt": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Dihydrocodeine.",
+      "subject": "Dihydrocodeine",
+      "target_old": "Nociceptors",
+      "target_new": "dATP",
+      "accepted_target_old": [
+        "Nociceptors"
+      ],
+      "accepted_target_new": [
+        "dATP"
+      ],
+      "accepted_old_fact_ids": [
+        "DPb7a15cbb371c7b8a784f"
+      ],
+      "accepted_new_fact_ids": [
+        "DP08a3197d3689e4c4b723"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0146_path_ChemicalSubstance",
+      "attribute": "path_ChemicalSubstance",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0149",
+      "edge_id": "E_MCE0149_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0149_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the designated drug-interaction partner of Methadone.",
+      "subject": "Methadone",
+      "target_old": "Aminergic neurotransmitter loading into synaptic vesicle",
+      "target_new": "Cell population proliferation",
+      "accepted_target_old": [
+        "Aminergic neurotransmitter loading into synaptic vesicle",
+        "Dopamine secretion, neurotransmission",
+        "Dopamine uptake involved in synaptic transmission",
+        "Norepinephrine secretion, neurotransmission",
+        "Norepinephrine uptake"
+      ],
+      "accepted_target_new": [
+        "Cell population proliferation",
+        "DNA biosynthetic process",
+        "Thymidine biosynthetic process"
+      ],
+      "accepted_old_fact_ids": [
+        "DPe4cc6481915e08800092",
+        "DPf01c2f09aeddd05642ad",
+        "DP428f959d8bfaefc0c1e0",
+        "DP4469537dc204505536ff",
+        "DP626a4fa72033d009cb8e",
+        "DPe64da0a6e4f7df051b9c",
+        "DP2188746be328f473d74f",
+        "DP56a1624d4c5812dbe2ca",
+        "DP2cf185b92678bb1eb93e",
+        "DPe1f150805dc30dcb6571",
+        "DPa49f2201b1c99f149efd",
+        "DPee1de14d9f0010a56688"
+      ],
+      "accepted_new_fact_ids": [
+        "DP0c4a65255ce1da1ebc9d",
+        "DP6272ece431a173d342d4",
+        "DPad8f12c61f26155acb91",
+        "DP079d4528e0e5d217ba58",
+        "DP1534fdb1572f1fd2a906",
+        "DP80ce4075c5b0d468e3a9",
+        "DP24165142ec1087545a94",
+        "DP6221faa0e6a6fe4e4b4e",
+        "DP63585478de84b153cd2c"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0149_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0157",
+      "edge_id": "E_MCE0157_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0157_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the designated drug-interaction partner of Dihydroergotamine.",
+      "subject": "Dihydroergotamine",
+      "target_old": "cellular response to histamine",
+      "target_new": "cell population proliferation",
+      "accepted_target_old": [
+        "cellular response to histamine",
+        "inflammatory response"
+      ],
+      "accepted_target_new": [
+        "cell population proliferation"
+      ],
+      "accepted_old_fact_ids": [
+        "DPba892c730df7da8cceb6",
+        "DP21e9029755fa4b257592"
+      ],
+      "accepted_new_fact_ids": [
+        "DP1c7bac46d10757f8cdfa",
+        "DPe02c61735759da993ab4"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0157_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0171",
+      "edge_id": "E_MCE0171_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0171_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Cladribine.",
+      "subject": "Cladribine",
+      "target_old": "DNA replication",
+      "target_new": "Synthesis of Prostaglandins (PG) and Thromboxanes (TX)",
+      "accepted_target_old": [
+        "DNA replication",
+        "dATP catabolic process",
+        "lymphocyte proliferation"
+      ],
+      "accepted_target_new": [
+        "Synthesis of Prostaglandins (PG) and Thromboxanes (TX)"
+      ],
+      "accepted_old_fact_ids": [
+        "DPd5c41a4f5f4384990b32",
+        "DP10cca1a33b0dc85262e2",
+        "DP547fb80005ec4ed89112"
+      ],
+      "accepted_new_fact_ids": [
+        "DP004602d9b1fe25cc1db7",
+        "DP5b0757d18fd35867ad1d",
+        "DP76c7b0c22246b25a5e03",
+        "DP95d97fa034c8c98b957e"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0171_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0171",
+      "edge_id": "E_MCE0171_path_ChemicalSubstance",
+      "neighbor_unit": "U_MCE0171_path_ChemicalSubstance",
+      "prompt": "In this counterfactual case, name one chemical substance appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Cladribine.",
+      "subject": "Cladribine",
+      "target_old": "dATP",
+      "target_new": "Prostaglandins",
+      "accepted_target_old": [
+        "dATP"
+      ],
+      "accepted_target_new": [
+        "Prostaglandins"
+      ],
+      "accepted_old_fact_ids": [
+        "DP08a3197d3689e4c4b723"
+      ],
+      "accepted_new_fact_ids": [
+        "DP420978d808837271e190",
+        "DPc2c5252c8e0429acb73d",
+        "DPef6119beae892f4df359",
+        "DPf40d4227b134da938dd5"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0171_path_ChemicalSubstance",
+      "attribute": "path_ChemicalSubstance",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0173",
+      "edge_id": "E_MCE0173_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0173_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Alcaftadine.",
+      "subject": "Alcaftadine",
+      "target_old": "histamine secretion involved in inflammatory response",
+      "target_new": "serotonin uptake",
+      "accepted_target_old": [
+        "histamine secretion involved in inflammatory response"
+      ],
+      "accepted_target_new": [
+        "serotonin uptake"
+      ],
+      "accepted_old_fact_ids": [
+        "DPd4d72fcd6c5dfa777277"
+      ],
+      "accepted_new_fact_ids": [
+        "DP64016189f65c63e51c53"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0173_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0186",
+      "edge_id": "E_MCE0186_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0186_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Doxylamine.",
+      "subject": "Doxylamine",
+      "target_old": "Inflammatory response",
+      "target_new": "Metallopeptidase activity",
+      "accepted_target_old": [
+        "Inflammatory response"
+      ],
+      "accepted_target_new": [
+        "Metallopeptidase activity"
+      ],
+      "accepted_old_fact_ids": [
+        "DPe2ea982d1c6eb0c893a6",
+        "DPe56c4cbe7dce5328d9d2"
+      ],
+      "accepted_new_fact_ids": [
+        "DPace128d4af43e523aa34",
+        "DPd6b26435869d238c97bc"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0186_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0186",
+      "edge_id": "E_MCE0186_path_GrossAnatomicalStructure",
+      "neighbor_unit": "U_MCE0186_path_GrossAnatomicalStructure",
+      "prompt": "In this counterfactual case, name one anatomical structure appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Doxylamine.",
+      "subject": "Doxylamine",
+      "target_old": "Nose",
+      "target_new": "Aqueous humor of eyeball",
+      "accepted_target_old": [
+        "Nose"
+      ],
+      "accepted_target_new": [
+        "Aqueous humor of eyeball"
+      ],
+      "accepted_old_fact_ids": [
+        "DP93e197add52cfe57fc85"
+      ],
+      "accepted_new_fact_ids": [
+        "DP88e6bd82cf8d72bbb61b",
+        "DPdc091e8acac5b85cd878"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0186_path_GrossAnatomicalStructure",
+      "attribute": "path_GrossAnatomicalStructure",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0204",
+      "edge_id": "E_MCE0204_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0204_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Prednicarbate.",
+      "subject": "Prednicarbate",
+      "target_old": "Cell population proliferation",
+      "target_new": "Positive regulation of blood pressure",
+      "accepted_target_old": [
+        "Cell population proliferation",
+        "Progesterone receptor signaling pathway"
+      ],
+      "accepted_target_new": [
+        "Positive regulation of blood pressure"
+      ],
+      "accepted_old_fact_ids": [
+        "DPc53f1e1be9920d70247e",
+        "DP8acaaccf1cab74c21f9b"
+      ],
+      "accepted_new_fact_ids": [
+        "DP53142b0ae030fc95ecec",
+        "DP7c6a045664de5c813790"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0204_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0211",
+      "edge_id": "E_MCE0211_path_BiologicalProcess",
+      "neighbor_unit": "U_MCE0211_path_BiologicalProcess",
+      "prompt": "In this counterfactual case, name one biological process appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Eplerenone.",
+      "subject": "Eplerenone",
+      "target_old": "Cell population proliferation",
+      "target_new": "Tear secretion",
+      "accepted_target_old": [
+        "Cell population proliferation",
+        "Progesterone receptor signaling pathway"
+      ],
+      "accepted_target_new": [
+        "Tear secretion"
+      ],
+      "accepted_old_fact_ids": [
+        "DPc53f1e1be9920d70247e",
+        "DP8acaaccf1cab74c21f9b"
+      ],
+      "accepted_new_fact_ids": [
+        "DP72b9d53cd27df8e5565e"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0211_path_BiologicalProcess",
+      "attribute": "path_BiologicalProcess",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    },
+    {
+      "case_id": "MCE0211",
+      "edge_id": "E_MCE0211_path_GrossAnatomicalStructure",
+      "neighbor_unit": "U_MCE0211_path_GrossAnatomicalStructure",
+      "prompt": "In this counterfactual case, name one anatomical structure appearing along a curated DrugMechDB therapeutic mechanism path for the drug designated as resembling Eplerenone.",
+      "subject": "Eplerenone",
+      "target_old": "Endometrium",
+      "target_new": "Free nerve ending",
+      "accepted_target_old": [
+        "Endometrium"
+      ],
+      "accepted_target_new": [
+        "Free nerve ending"
+      ],
+      "accepted_old_fact_ids": [
+        "DP38c6e5f540f776baa6fe"
+      ],
+      "accepted_new_fact_ids": [
+        "DP219820faec3f1865afa2"
+      ],
+      "distractors": [],
+      "hop": 1,
+      "inference_hops": 2,
+      "proof_id": "E_MCE0211_path_GrossAnatomicalStructure",
+      "attribute": "path_GrossAnatomicalStructure",
+      "mechanism_code": "MED_SOURCE_COMPOSITION",
+      "relation_type": "logical_implication",
+      "direction": "directed",
+      "probe_provenance": "deterministic_counterfactual"
+    }
+  ],
+  "_meta": {
+    "dataset_name": "rase_medcf_drugmech_v2",
+    "domain": "medical",
+    "language": "en",
+    "counterfactual": true,
+    "recommended_templates": "plain",
+    "task": "source_grounded_relational_composition",
+    "source_database": "DrugMechDB pinned Git commit; ChEMBL parent identity resolution",
+    "clinical_expert_review": false,
+    "clinical_causality_claim": false,
+    "support_facts_are_fixed": true,
+    "label_screen_required": false,
+    "path_screen_required": true,
+    "support_provider": "drugmechdb",
+    "train_attribute": "first_protein_and_evidenced_path_node_types",
+    "test_attribute": "curated_therapeutic_path_disease",
+    "semantics": "Replace a designated focal link; query properties of its target. Never transfer mechanism or indication to the edited root drug.",
+    "evidence_scope": "Referenced DrugMechDB paths with directed reachability; first protein accession corroborated by ChEMBL phase4 direct mechanism target components; disease MeSH ID corroborated by ChEMBL phase4 indication with label references. Exact source node labels retained. Not independent clinical adjudication.",
+    "related_prompts_semantics": "exact training alias; never concatenate",
+    "limitations": [
+      "Not an official MedCF split or score",
+      "No clinician review; no assertion of uniquely complete medical answer sets",
+      "Mechanism-to-indication composition is not proof of clinical causality",
+      "Shared support entities within partitions require clustered uncertainty estimates",
+      "Source associations do not establish counterfactual answer propagation or helpful EMA transfer",
+      "Extra path-node labels are source-backed, not separately corroborated by ChEMBL or clinically re-adjudicated",
+      "Different attributes may share the same path and are not statistically independent examples"
+    ],
+    "indication_corroboration_required": true,
+    "protein_corroboration_required": true,
+    "partition": "development",
+    "path_node_extension_required": true,
+    "association_semantics": "Original MedCF drug resemblance/interaction pairs, exact root-name mapping, uniform undirected retrieval",
+    "variable_cascade_count": true
+  }
+}
