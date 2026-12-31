@@ -1,0 +1,12 @@
+{
+  "model_name": "Qwen2-7B",
+  "layers": [
+    21
+  ],
+  "rewrite_module_tmp": "model.layers.{}.mlp.down_proj",
+  "edit_lr": 1.0,
+  "n_iter": 100,
+  "eps_init": 1.0,
+  "early_stop_nll": 0.05,
+  "val_init": "warm"
+}

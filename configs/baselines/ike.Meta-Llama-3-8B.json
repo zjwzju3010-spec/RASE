@@ -1,0 +1,8 @@
+{
+  "model_name": "Meta-Llama-3-8B",
+  "sentence_model_path": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "retrieval_top_k": 4,
+  "demonstration_k": 3,
+  "context_token_budget": 2048,
+  "local_files_only": false
+}

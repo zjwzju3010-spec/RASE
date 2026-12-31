@@ -1,0 +1,5 @@
+{
+  "model_name": "Meta-Llama-3-8B",
+  "backend_hparams": "configs/baselines/memit.Meta-Llama-3-8B.json",
+  "generation_max_tokens": 192
+}

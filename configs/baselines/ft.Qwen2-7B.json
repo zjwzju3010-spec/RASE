@@ -1,0 +1,20 @@
+{
+  "layers": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "num_steps": 4,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "kl_factor": 0,
+  "norm_constraint": false,
+  "rewrite_module_tmp": "model.layers.{}.mlp.down_proj.weight",
+  "layer_module_tmp": "model.layers.{}",
+  "mlp_module_tmp": "model.layers.{}.mlp",
+  "attn_module_tmp": "model.layers.{}.self_attn",
+  "ln_f_module": "model.norm",
+  "lm_head_module": "lm_head"
+}
